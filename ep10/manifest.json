@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep10",
+ "order": 10,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Umzug in eine neue Wohnung",
+ "titleAr": "الانتقال إلى شقة جديدة",
+ "durationSeconds": 816.68,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17548112,
+   "sha256": "ebca12458fd0acef1d75d1d3960c1d0137e059ec88d4e331aadf5fd2eef75562"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12305557,
+   "sha256": "dcfa3e76ca3e61f6f9576915b2148d690c69482e5aeab53e746477fde045a8bc"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10099553,
+   "sha256": "cb8b1f43c3a263746bcda684c0c4efd2c8300dd882e68cefac6f67657c78ff3f"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 200,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "404edc44",
+  "prefix": "de-a1-ep10"
+ },
+ "arVtt": "ep10.ar.vtt",
+ "arVttBytes": 17371,
+ "arVttSha256": "406740492d773dc9925e5832fb1047da2876b3d25ed01c4bba505465915e7f30",
+ "arabicLatinLines": []
+}

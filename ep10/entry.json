@@ -1,0 +1,1634 @@
+{
+ "id": "de-a1-ep10",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 10,
+ "titleEn": "Umzug in eine neue Wohnung",
+ "titleAr": "الانتقال إلى شقة جديدة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 816.68,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen bei «Deutsch Einfach», dem Podcast, der dir Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بكم في «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.0
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A1, Folge zehn.",
+   "ar": "هذا المستوى المبتدئ الأول، الحلقة العاشرة.",
+   "start": 7.35,
+   "end": 10.71
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Heute zieht Anna um. Sie bekommt den Schlüssel, trägt Kisten und richtet ihre neue Wohnung ein.",
+   "ar": "اليوم تنتقل آنا. تستلم المفتاح، وتحمل الصناديق، وترتّب شقتها الجديدة.",
+   "start": 11.06,
+   "end": 18.86
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Höre das Gespräch, dann höre noch einmal und sprich laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 19.21,
+   "end": 24.65
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Wir benutzen einfache Wörter: die Wohnung, das Zimmer, die Küche, die Kiste, tragen und umziehen.",
+   "ar": "سنستخدم كلمات بسيطة: الشقة، والغرفة، والمطبخ، والصندوق، والحمل، والانتقال.",
+   "start": 25.0,
+   "end": 34.92
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Viele dieser Wörter kennst du schon aus deinen täglichen Videos.",
+   "ar": "أنتم تعرفون كثيراً من هذه الكلمات من خلال فيديوهاتكم اليومية.",
+   "start": 35.27,
+   "end": 39.91
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 40.26,
+   "end": 45.82
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn wichtige Sätze.",
+   "ar": "وفي النهاية نراجع معاً عشر جمل أساسية.",
+   "start": 46.17,
+   "end": 50.49
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Bist du bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 50.84,
+   "end": 53.56
+  },
+  {
+   "n": 10,
+   "speaker": "Vermieterin",
+   "en": "Guten Morgen. Hier ist der Schlüssel.",
+   "ar": "صباح الخير. هذا هو المفتاح.",
+   "start": 54.56,
+   "end": 57.36
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Guten Morgen, Frau Wolf. Vielen Dank.",
+   "ar": "صباح الخير يا سيدة فولف. شكراً جزيلاً.",
+   "start": 57.71,
+   "end": 60.59
+  },
+  {
+   "n": 12,
+   "speaker": "Vermieterin",
+   "en": "Die Wohnung ist im dritten Stock. Es gibt einen Aufzug.",
+   "ar": "الشقة في الطابق الثالث. هناك مصعد.",
+   "start": 60.94,
+   "end": 65.06
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Das ist gut. Ich habe viele Kisten.",
+   "ar": "هذا جيد. عندي صناديق كثيرة.",
+   "start": 65.41,
+   "end": 68.45
+  },
+  {
+   "n": 14,
+   "speaker": "Vermieterin",
+   "en": "Die Wohnung hat zwei Zimmer, eine Küche und ein Bad.",
+   "ar": "الشقة فيها غرفتان ومطبخ وحمام.",
+   "start": 68.8,
+   "end": 73.68
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Wie groß ist die Wohnung?",
+   "ar": "كم مساحة الشقة؟",
+   "start": 74.03,
+   "end": 76.43
+  },
+  {
+   "n": 16,
+   "speaker": "Vermieterin",
+   "en": "Fünfundfünfzig Quadratmeter.",
+   "ar": "خمسة وخمسون متراً مربعاً.",
+   "start": 76.78,
+   "end": 79.22
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Und die Miete?",
+   "ar": "والإيجار؟",
+   "start": 79.57,
+   "end": 81.21
+  },
+  {
+   "n": 18,
+   "speaker": "Vermieterin",
+   "en": "Sechshundert Euro im Monat, ohne Strom.",
+   "ar": "ستمئة يورو شهرياً، بدون الكهرباء.",
+   "start": 81.56,
+   "end": 84.92
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "In Ordnung. Der Vertrag ist schon unterschrieben.",
+   "ar": "حسناً. العقد موقّع بالفعل.",
+   "start": 85.27,
+   "end": 88.91
+  },
+  {
+   "n": 20,
+   "speaker": "Vermieterin",
+   "en": "Ja. Sie können heute einziehen.",
+   "ar": "نعم. يمكنك الانتقال اليوم.",
+   "start": 89.26,
+   "end": 91.9
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Sehr gut. Wo sind die Briefkästen?",
+   "ar": "جيد جداً. أين صناديق البريد؟",
+   "start": 92.25,
+   "end": 95.69
+  },
+  {
+   "n": 22,
+   "speaker": "Vermieterin",
+   "en": "Unten im Flur, links.",
+   "ar": "في الأسفل في المدخل، على اليسار.",
+   "start": 96.04,
+   "end": 98.4
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Danke. Ich freue mich sehr.",
+   "ar": "شكراً. أنا سعيدة جداً.",
+   "start": 98.75,
+   "end": 101.15
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Teil eins. Anna bekommt den Schlüssel und sieht ihre neue Wohnung zum ersten Mal.",
+   "ar": "الجزء الأول. تستلم آنا المفتاح وترى شقتها الجديدة للمرة الأولى.",
+   "start": 102.15,
+   "end": 108.99
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Hier ist der Schlüssel.",
+   "ar": "هذا هو المفتاح.",
+   "start": 109.34,
+   "end": 111.22
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Die Wohnung ist im dritten Stock.",
+   "ar": "الشقة في الطابق الثالث.",
+   "start": 111.57,
+   "end": 114.17
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Die Wohnung hat zwei Zimmer.",
+   "ar": "الشقة فيها غرفتان.",
+   "start": 114.52,
+   "end": 117.04
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Wie groß ist die Wohnung?",
+   "ar": "كم مساحة الشقة؟",
+   "start": 117.39,
+   "end": 119.55
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Und die Miete?",
+   "ar": "والإيجار؟",
+   "start": 119.9,
+   "end": 121.5
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Sie können heute einziehen.",
+   "ar": "يمكنك الانتقال اليوم.",
+   "start": 121.85,
+   "end": 123.97
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Ich freue mich sehr.",
+   "ar": "أنا سعيدة جداً.",
+   "start": 124.32,
+   "end": 126.48
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "So, da sind wir. Wie viele Kisten hast du?",
+   "ar": "ها نحن وصلنا. كم صندوقاً عندك؟",
+   "start": 127.48,
+   "end": 131.56
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Zwölf Kisten und einen Tisch.",
+   "ar": "اثنا عشر صندوقاً وطاولة واحدة.",
+   "start": 131.91,
+   "end": 135.03
+  },
+  {
+   "n": 34,
+   "speaker": "Umzugshelfer",
+   "en": "Ich nehme die schweren Kisten. Sie nehmen die leichten.",
+   "ar": "سآخذ الصناديق الثقيلة. أنتم تأخذون الخفيفة.",
+   "start": 136.03,
+   "end": 140.35
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Danke. Vorsicht, in dieser Kiste sind Gläser.",
+   "ar": "شكراً. انتبه، في هذا الصندوق كؤوس.",
+   "start": 140.7,
+   "end": 144.74
+  },
+  {
+   "n": 36,
+   "speaker": "Umzugshelfer",
+   "en": "Keine Sorge. Ich trage sie langsam.",
+   "ar": "لا تقلقوا. سأحملها ببطء.",
+   "start": 145.09,
+   "end": 148.13
+  },
+  {
+   "n": 37,
+   "speaker": "Jonas",
+   "en": "Anna, wo soll der Tisch stehen?",
+   "ar": "آنا، أين توضع الطاولة؟",
+   "start": 148.48,
+   "end": 151.52
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "In der Küche, am Fenster.",
+   "ar": "في المطبخ، عند النافذة.",
+   "start": 151.87,
+   "end": 154.39
+  },
+  {
+   "n": 39,
+   "speaker": "Jonas",
+   "en": "Und der Schrank?",
+   "ar": "والخزانة؟",
+   "start": 154.74,
+   "end": 156.34
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Ins Schlafzimmer, an die Wand.",
+   "ar": "في غرفة النوم، عند الجدار.",
+   "start": 156.69,
+   "end": 159.25
+  },
+  {
+   "n": 41,
+   "speaker": "Umzugshelfer",
+   "en": "Der Schrank ist sehr schwer. Zwei Personen brauchen wir.",
+   "ar": "الخزانة ثقيلة جداً. نحتاج شخصين.",
+   "start": 159.6,
+   "end": 164.28
+  },
+  {
+   "n": 42,
+   "speaker": "Jonas",
+   "en": "Ich helfe dir. Eins, zwei, drei - tragen!",
+   "ar": "سأساعدك. واحد، اثنان، ثلاثة - ارفعا!",
+   "start": 164.63,
+   "end": 169.55
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Vorsicht, die Treppe!",
+   "ar": "انتبهوا، الدرج!",
+   "start": 169.9,
+   "end": 171.94
+  },
+  {
+   "n": 44,
+   "speaker": "Umzugshelfer",
+   "en": "Alles gut. Wir sind oben.",
+   "ar": "كل شيء بخير. وصلنا إلى الأعلى.",
+   "start": 172.29,
+   "end": 174.57
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Wasser? Ihr seid sicher müde.",
+   "ar": "ماء؟ أنتما متعبان بالتأكيد.",
+   "start": 174.92,
+   "end": 177.64
+  },
+  {
+   "n": 46,
+   "speaker": "Jonas",
+   "en": "Sehr gern. Umziehen ist harte Arbeit.",
+   "ar": "بسرور شديد. الانتقال عمل شاق.",
+   "start": 177.99,
+   "end": 181.67
+  },
+  {
+   "n": 47,
+   "speaker": "Umzugshelfer",
+   "en": "Aber die Wohnung ist schön. Viel Licht.",
+   "ar": "لكن الشقة جميلة. ضوء كثير.",
+   "start": 182.02,
+   "end": 185.34
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Ja, ich bin sehr glücklich hier.",
+   "ar": "نعم، أنا سعيدة جداً هنا.",
+   "start": 185.69,
+   "end": 188.65
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Teil zwei. Jonas und ein Umzugshelfer tragen die Kisten und Möbel nach oben.",
+   "ar": "الجزء الثاني. يحمل يوناس وعامل نقل الصناديق والأثاث إلى الأعلى.",
+   "start": 189.65,
+   "end": 196.93
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Wie viele Kisten hast du?",
+   "ar": "كم صندوقاً عندك؟",
+   "start": 197.28,
+   "end": 199.56
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Ich nehme die schweren Kisten.",
+   "ar": "سآخذ الصناديق الثقيلة.",
+   "start": 199.91,
+   "end": 201.95
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Vorsicht, in dieser Kiste sind Gläser.",
+   "ar": "انتبه، في هذا الصندوق كؤوس.",
+   "start": 202.3,
+   "end": 205.46
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Wo soll der Tisch stehen?",
+   "ar": "أين توضع الطاولة؟",
+   "start": 205.81,
+   "end": 207.93
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "In der Küche, am Fenster.",
+   "ar": "في المطبخ، عند النافذة.",
+   "start": 208.28,
+   "end": 211.0
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Der Schrank ist sehr schwer.",
+   "ar": "الخزانة ثقيلة جداً.",
+   "start": 211.35,
+   "end": 214.19
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Umziehen ist harte Arbeit.",
+   "ar": "الانتقال عمل شاق.",
+   "start": 214.54,
+   "end": 217.26
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "So. Die Kisten sind da. Jetzt brauche ich einen Kaffee.",
+   "ar": "حسناً. الصناديق هنا. الآن أحتاج قهوة.",
+   "start": 218.26,
+   "end": 222.98
+  },
+  {
+   "n": 58,
+   "speaker": "Jonas",
+   "en": "Die Küche ist noch nicht fertig.",
+   "ar": "المطبخ ليس جاهزاً بعد.",
+   "start": 223.33,
+   "end": 226.21
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Doch. Tassen habe ich, und Wasser auch.",
+   "ar": "بلى. عندي أكواب، وماء أيضاً.",
+   "start": 226.56,
+   "end": 230.44
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Wo ist die Lampe im Wohnzimmer?",
+   "ar": "أين المصباح في غرفة المعيشة؟",
+   "start": 230.79,
+   "end": 233.39
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "In der dritten Kiste. Neben den Büchern.",
+   "ar": "في الصندوق الثالث. بجانب الكتب.",
+   "start": 233.74,
+   "end": 237.1
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Gefunden. Aber es ist noch hell. Wir brauchen kein Licht.",
+   "ar": "وجدته. لكن الجو ما زال نهاراً. لا نحتاج ضوءاً.",
+   "start": 237.45,
+   "end": 241.85
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Stimmt. Siehst du den Balkon?",
+   "ar": "صحيح. هل ترى الشرفة؟",
+   "start": 242.2,
+   "end": 244.96
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Ja. Und die Bäume. Sehr schön.",
+   "ar": "نعم. والأشجار. جميل جداً.",
+   "start": 245.31,
+   "end": 248.51
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Am Abend trinken wir hier Tee. Auf dem Balkon.",
+   "ar": "في المساء نشرب الشاي هنا. على الشرفة.",
+   "start": 248.86,
+   "end": 253.26
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Abgemacht. Aber zuerst brauchst du ein Bett.",
+   "ar": "اتفقنا. لكن أولاً تحتاجين سريراً.",
+   "start": 253.61,
+   "end": 256.97
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Das Bett kommt morgen. Heute schlafe ich auf dem Sofa.",
+   "ar": "السرير سيصل غداً. اليوم سأنام على الأريكة.",
+   "start": 257.32,
+   "end": 261.28
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Ich kann dir ein Kissen bringen.",
+   "ar": "أستطيع أن أحضر لك وسادة.",
+   "start": 261.63,
+   "end": 263.79
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Danke, Jonas. Du hilfst mir immer.",
+   "ar": "شكراً يا يوناس. أنت تساعدني دائماً.",
+   "start": 264.14,
+   "end": 267.18
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Das mache ich gern. Willkommen in deiner neuen Wohnung!",
+   "ar": "أفعل ذلك بسرور. أهلاً بك في شقتك الجديدة!",
+   "start": 267.53,
+   "end": 271.01
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Danke. Jetzt bin ich wirklich zu Hause.",
+   "ar": "شكراً. الآن أنا في بيتي حقاً.",
+   "start": 271.36,
+   "end": 274.72
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Teil drei. Die Kisten sind in der Wohnung, und Anna verbringt die erste Nacht im neuen Zuhause.",
+   "ar": "الجزء الثالث. الصناديق في الشقة، وتقضي آنا أول ليلة في بيتها الجديد.",
+   "start": 275.72,
+   "end": 283.28
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Jetzt brauche ich einen Kaffee.",
+   "ar": "الآن أحتاج قهوة.",
+   "start": 283.63,
+   "end": 286.03
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Wo ist die Lampe im Wohnzimmer?",
+   "ar": "أين المصباح في غرفة المعيشة؟",
+   "start": 286.38,
+   "end": 288.82
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "In der dritten Kiste, neben den Büchern.",
+   "ar": "في الصندوق الثالث، بجانب الكتب.",
+   "start": 289.17,
+   "end": 292.69
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Siehst du den Balkon?",
+   "ar": "هل ترى الشرفة؟",
+   "start": 293.04,
+   "end": 295.0
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Am Abend trinken wir hier Tee.",
+   "ar": "في المساء نشرب الشاي هنا.",
+   "start": 295.35,
+   "end": 297.99
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Heute schlafe ich auf dem Sofa.",
+   "ar": "اليوم سأنام على الأريكة.",
+   "start": 298.34,
+   "end": 301.02
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Jetzt bin ich wirklich zu Hause.",
+   "ar": "الآن أنا في بيتي حقاً.",
+   "start": 301.37,
+   "end": 304.29
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir die Wörter. Ich sage jedes Wort zweimal. Sprich nach.",
+   "ar": "الآن نتدرّب على الكلمات. أقول كل كلمة مرتين. كرّروا بعدي.",
+   "start": 305.29,
+   "end": 310.81
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "die Wohnung",
+   "ar": "الشقة",
+   "start": 311.16,
+   "end": 312.56
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "die Wohnung",
+   "ar": "الشقة",
+   "start": 312.91,
+   "end": 314.39
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "das Zimmer",
+   "ar": "الغرفة",
+   "start": 314.74,
+   "end": 316.38
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "das Zimmer",
+   "ar": "الغرفة",
+   "start": 316.73,
+   "end": 318.17
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "die Küche",
+   "ar": "المطبخ",
+   "start": 318.52,
+   "end": 319.92
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "die Küche",
+   "ar": "المطبخ",
+   "start": 320.27,
+   "end": 321.83
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "der Schrank",
+   "ar": "الخزانة",
+   "start": 322.18,
+   "end": 323.98
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "der Schrank",
+   "ar": "الخزانة",
+   "start": 324.33,
+   "end": 325.61
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "die Kiste",
+   "ar": "الصندوق",
+   "start": 325.96,
+   "end": 327.36
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "die Kiste",
+   "ar": "الصندوق",
+   "start": 327.71,
+   "end": 329.19
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "der Schlüssel",
+   "ar": "المفتاح",
+   "start": 329.54,
+   "end": 331.1
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "der Schlüssel",
+   "ar": "المفتاح",
+   "start": 331.45,
+   "end": 332.93
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "die Miete",
+   "ar": "الإيجار",
+   "start": 333.28,
+   "end": 334.8
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "die Miete",
+   "ar": "الإيجار",
+   "start": 335.15,
+   "end": 336.71
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "die Möbel",
+   "ar": "الأثاث",
+   "start": 337.06,
+   "end": 338.9
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "die Möbel",
+   "ar": "الأثاث",
+   "start": 339.25,
+   "end": 340.65
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "tragen",
+   "ar": "يحمل",
+   "start": 341.0,
+   "end": 342.12
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "tragen",
+   "ar": "يحمل",
+   "start": 342.47,
+   "end": 343.75
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "umziehen",
+   "ar": "ينتقل",
+   "start": 344.1,
+   "end": 345.42
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "umziehen",
+   "ar": "ينتقل",
+   "start": 345.77,
+   "end": 347.09
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Vier Fragen. Hören Sie die Frage und antworten Sie laut. Ihre Runde.",
+   "ar": "أربعة أسئلة. استمعوا إلى السؤال وأجيبوا بصوت عالٍ. دوركم.",
+   "start": 348.09,
+   "end": 354.69
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "In welchem Stock ist die Wohnung?",
+   "ar": "في أي طابق الشقة؟",
+   "start": 360.37,
+   "end": 362.85
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Wie viel Miete zahlt Anna? Ihre Runde.",
+   "ar": "كم إيجاراً تدفع آنا؟ دوركم.",
+   "start": 363.2,
+   "end": 367.24
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Wie viele Kisten hat Anna?",
+   "ar": "كم صندوقاً عند آنا؟",
+   "start": 372.92,
+   "end": 375.44
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Wo steht der Tisch? Ihre Runde.",
+   "ar": "أين توضع الطاولة؟ دوركم.",
+   "start": 375.79,
+   "end": 379.11
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Ein kleines Gespräch im Haus. Hören Sie zu und sprechen Sie dann die zweite Zeile.",
+   "ar": "حوار صغير في البناية. استمعوا، ثم قولوا السطر الثاني.",
+   "start": 380.11,
+   "end": 386.39
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Entschuldigung, wohnen Sie hier neu?",
+   "ar": "المعذرة، هل تسكنين هنا حديثاً؟",
+   "start": 386.74,
+   "end": 389.58
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Ja, ich bin gestern eingezogen.",
+   "ar": "نعم، انتقلت أمس.",
+   "start": 389.93,
+   "end": 392.49
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Willkommen im Haus! Ich wohne unten.",
+   "ar": "أهلاً بك في البناية! أنا أسكن في الأسفل.",
+   "start": 392.84,
+   "end": 396.12
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Danke schön. Ich heiße Anna.",
+   "ar": "شكراً جزيلاً. اسمي آنا.",
+   "start": 396.47,
+   "end": 399.55
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Freut mich. Bis bald!",
+   "ar": "تشرفنا. إلى لقاء قريب!",
+   "start": 399.9,
+   "end": 401.9
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Und noch ein kleines Gespräch, diesmal mit dem Umzugshelfer.",
+   "ar": "وحوار صغير آخر، هذه المرة مع عامل النقل.",
+   "start": 402.9,
+   "end": 407.34
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Wo soll die Kiste hin?",
+   "ar": "إلى أين يوضع الصندوق؟",
+   "start": 407.69,
+   "end": 409.61
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Ins Schlafzimmer, bitte.",
+   "ar": "إلى غرفة النوم، من فضلك.",
+   "start": 409.96,
+   "end": 411.8
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Und der Schrank?",
+   "ar": "والخزانة؟",
+   "start": 412.15,
+   "end": 413.79
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "An die Wand, links.",
+   "ar": "عند الجدار، على اليسار.",
+   "start": 414.14,
+   "end": 416.26
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Alles klar.",
+   "ar": "كل شيء واضح.",
+   "start": 416.61,
+   "end": 417.77
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Noch ein kleines Gespräch, diesmal am Telefon.",
+   "ar": "وحوار صغير آخر، هذه المرة على الهاتف.",
+   "start": 418.77,
+   "end": 422.33
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Hallo Anna, ist alles gut in der neuen Wohnung?",
+   "ar": "مرحباً آنا، هل كل شيء بخير في الشقة الجديدة؟",
+   "start": 422.68,
+   "end": 425.88
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Ja, aber ich finde nichts.",
+   "ar": "نعم، لكنني لا أجد شيئاً.",
+   "start": 426.23,
+   "end": 428.67
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Was suchst du?",
+   "ar": "ماذا تبحثين عنه؟",
+   "start": 429.02,
+   "end": 430.3
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Meine Tassen. Sie sind in einer Kiste.",
+   "ar": "أكوابي. إنها في أحد الصناديق.",
+   "start": 430.65,
+   "end": 434.13
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Ich komme und helfe dir.",
+   "ar": "سآتي وأساعدك.",
+   "start": 434.48,
+   "end": 436.44
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Noch ein kleines Gespräch, diesmal mit der Nachbarin von unten.",
+   "ar": "وحوار صغير آخر، هذه المرة مع الجارة من الأسفل.",
+   "start": 437.44,
+   "end": 442.64
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Guten Tag! Sie sind die Neue im dritten Stock?",
+   "ar": "نهارك سعيد! هل أنت الجديدة في الطابق الثالث؟",
+   "start": 442.99,
+   "end": 446.67
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Ja, ich bin gestern eingezogen.",
+   "ar": "نعم، انتقلت أمس.",
+   "start": 447.02,
+   "end": 449.5
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Wie gefällt Ihnen die Wohnung?",
+   "ar": "كيف تعجبك الشقة؟",
+   "start": 449.85,
+   "end": 452.13
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Sehr gut. Sie ist hell und ruhig.",
+   "ar": "جيدة جداً. إنها مضيئة وهادئة.",
+   "start": 452.48,
+   "end": 455.48
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Wenn Sie etwas brauchen, klingeln Sie bei mir.",
+   "ar": "إذا احتجت شيئاً، اقرعي جرسي.",
+   "start": 455.83,
+   "end": 458.71
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Danke, das ist sehr nett.",
+   "ar": "شكراً، هذا لطف كبير.",
+   "start": 459.06,
+   "end": 461.46
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Eine schnelle Wiederholung. Ich sage den Satz, Sie wiederholen ihn.",
+   "ar": "مراجعة سريعة. أقول الجملة، وتكرّرونها.",
+   "start": 462.46,
+   "end": 467.54
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Hier ist der Schlüssel.",
+   "ar": "هذا هو المفتاح.",
+   "start": 467.89,
+   "end": 469.57
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Die Wohnung ist im dritten Stock.",
+   "ar": "الشقة في الطابق الثالث.",
+   "start": 469.92,
+   "end": 472.64
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Wie groß ist die Wohnung? Ihre Runde.",
+   "ar": "كم مساحة الشقة؟ دوركم.",
+   "start": 472.99,
+   "end": 476.39
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Wo soll der Tisch stehen?",
+   "ar": "أين توضع الطاولة؟",
+   "start": 482.07,
+   "end": 484.11
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Vorsicht, in dieser Kiste sind Gläser.",
+   "ar": "انتبه، في هذا الصندوق كؤوس.",
+   "start": 484.46,
+   "end": 487.86
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Umziehen ist harte Arbeit.",
+   "ar": "الانتقال عمل شاق.",
+   "start": 488.21,
+   "end": 490.81
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Heute schlafe ich auf dem Sofa.",
+   "ar": "اليوم سأنام على الأريكة.",
+   "start": 491.16,
+   "end": 493.56
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Jetzt bin ich wirklich zu Hause.",
+   "ar": "الآن أنا في بيتي حقاً.",
+   "start": 493.91,
+   "end": 496.47
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: «wo» und «wohin». Hören Sie den Unterschied.",
+   "ar": "نقطة أخيرة: «wo» و«wohin». استمعوا إلى الفرق.",
+   "start": 497.47,
+   "end": 503.19
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Wo steht der Tisch?",
+   "ar": "أين تقف الطاولة؟",
+   "start": 503.54,
+   "end": 505.62
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Wohin kommt der Tisch?",
+   "ar": "إلى أين توضع الطاولة؟",
+   "start": 505.97,
+   "end": 508.09
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "«Wo» fragt nach dem Ort. «Wohin» fragt nach der Richtung.",
+   "ar": "«wo» تسأل عن المكان، و«wohin» تسأل عن الاتجاه.",
+   "start": 508.44,
+   "end": 514.44
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprechen Sie nach, ohne zu lesen.",
+   "ar": "ثماني جمل للنهاية. كرّروا بعدي، دون قراءة.",
+   "start": 515.44,
+   "end": 520.52
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Hier ist der Schlüssel.",
+   "ar": "هذا هو المفتاح.",
+   "start": 520.87,
+   "end": 522.75
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Ich ziehe heute um.",
+   "ar": "أنا أنتقل اليوم.",
+   "start": 523.1,
+   "end": 524.98
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Wie viele Kisten hast du?",
+   "ar": "كم صندوقاً عندك؟",
+   "start": 525.33,
+   "end": 527.45
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Vorsicht, die Kiste ist schwer.",
+   "ar": "انتبه، الصندوق ثقيل.",
+   "start": 527.8,
+   "end": 530.44
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Wo soll der Schrank stehen?",
+   "ar": "أين توضع الخزانة؟",
+   "start": 530.79,
+   "end": 533.19
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Die Wohnung ist sehr schön.",
+   "ar": "الشقة جميلة جداً.",
+   "start": 533.54,
+   "end": 535.78
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Heute schlafe ich auf dem Sofa.",
+   "ar": "اليوم سأنام على الأريكة.",
+   "start": 536.13,
+   "end": 538.73
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Willkommen in meiner neuen Wohnung!",
+   "ar": "أهلاً بكم في شقتي الجديدة!",
+   "start": 539.08,
+   "end": 541.56
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze für einen Umzug.",
+   "ar": "آخر تدريب: ست جمل للانتقال.",
+   "start": 542.56,
+   "end": 546.44
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Ich brauche Hilfe beim Umzug.",
+   "ar": "أحتاج مساعدة في الانتقال.",
+   "start": 546.79,
+   "end": 549.67
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Kannst du mir tragen helfen?",
+   "ar": "هل يمكنك مساعدتي في الحمل؟",
+   "start": 550.02,
+   "end": 552.26
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Die Möbel kommen morgen.",
+   "ar": "الأثاث يصل غداً.",
+   "start": 552.61,
+   "end": 554.89
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Wo ist der Aufzug?",
+   "ar": "أين المصعد؟",
+   "start": 555.24,
+   "end": 557.12
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Ich habe den Vertrag unterschrieben.",
+   "ar": "لقد وقّعت العقد.",
+   "start": 557.47,
+   "end": 560.31
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Viel Glück im neuen Zuhause!",
+   "ar": "حظاً سعيداً في البيت الجديد!",
+   "start": 560.66,
+   "end": 563.18
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Wie gefällt Ihnen die Wohnung?",
+   "ar": "كيف تعجبك الشقة؟",
+   "start": 563.53,
+   "end": 565.73
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Sie ist hell und ruhig.",
+   "ar": "إنها مضيئة وهادئة.",
+   "start": 566.08,
+   "end": 568.28
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Wenn Sie etwas brauchen, klingeln Sie bei mir.",
+   "ar": "إذا احتجت شيئاً، اقرعوا جرسي.",
+   "start": 568.63,
+   "end": 571.79
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Jetzt ist Zeit für die Wiederholung. Zehn wichtige Sätze aus der Geschichte von heute.",
+   "ar": "الآن وقت المراجعة. عشر جمل أساسية من قصة اليوم.",
+   "start": 572.79,
+   "end": 578.87
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Ich sage jeden Satz zweimal. Beim zweiten Mal sprechen Sie mit.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية قولوها معي.",
+   "start": 579.22,
+   "end": 584.74
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Nummer eins. Hier ist der Schlüssel.",
+   "ar": "رقم واحد. هذا هو المفتاح.",
+   "start": 585.09,
+   "end": 588.29
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Noch einmal: Hier ist der Schlüssel. Ihre Runde.",
+   "ar": "مرة أخرى: هذا هو المفتاح. دوركم.",
+   "start": 588.64,
+   "end": 592.92
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Die Wohnung ist im dritten Stock.",
+   "ar": "رقم اثنان. الشقة في الطابق الثالث.",
+   "start": 598.6,
+   "end": 602.68
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Wohnung ist im dritten Stock. Ihre Runde.",
+   "ar": "مرة أخرى: الشقة في الطابق الثالث. دوركم.",
+   "start": 603.03,
+   "end": 608.75
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Nummer drei. Wie groß ist die Wohnung?",
+   "ar": "رقم ثلاثة. كم مساحة الشقة؟",
+   "start": 614.43,
+   "end": 617.71
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wie groß ist die Wohnung? Ihre Runde.",
+   "ar": "مرة أخرى: كم مساحة الشقة؟ دوركم.",
+   "start": 618.06,
+   "end": 622.58
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Nummer vier. Wie viel Miete zahlen Sie?",
+   "ar": "رقم أربعة. كم إيجاراً تدفعون؟",
+   "start": 628.26,
+   "end": 631.82
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wie viel Miete zahlen Sie? Ihre Runde.",
+   "ar": "مرة أخرى: كم إيجاراً تدفعون؟ دوركم.",
+   "start": 632.17,
+   "end": 637.25
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Ich ziehe heute um.",
+   "ar": "رقم خمسة. أنا أنتقل اليوم.",
+   "start": 642.93,
+   "end": 646.25
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich ziehe heute um. Ihre Runde.",
+   "ar": "مرة أخرى: أنا أنتقل اليوم. دوركم.",
+   "start": 646.6,
+   "end": 652.24
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Wie viele Kisten hast du?",
+   "ar": "رقم ستة. كم صندوقاً عندك؟",
+   "start": 657.92,
+   "end": 661.64
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wie viele Kisten hast du? Ihre Runde.",
+   "ar": "مرة أخرى: كم صندوقاً عندك؟ دوركم.",
+   "start": 661.99,
+   "end": 667.15
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Vorsicht, die Kiste ist schwer.",
+   "ar": "رقم سبعة. انتبه، الصندوق ثقيل.",
+   "start": 672.83,
+   "end": 676.79
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Noch einmal: Vorsicht, die Kiste ist schwer. Ihre Runde.",
+   "ar": "مرة أخرى: انتبه، الصندوق ثقيل. دوركم.",
+   "start": 677.14,
+   "end": 683.14
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Nummer acht. Wo soll der Tisch stehen?",
+   "ar": "رقم ثمانية. أين توضع الطاولة؟",
+   "start": 688.82,
+   "end": 692.3
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wo soll der Tisch stehen? Ihre Runde.",
+   "ar": "مرة أخرى: أين توضع الطاولة؟ دوركم.",
+   "start": 692.65,
+   "end": 697.25
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Nummer neun. Heute schlafe ich auf dem Sofa.",
+   "ar": "رقم تسعة. اليوم سأنام على الأريكة.",
+   "start": 702.93,
+   "end": 707.09
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Noch einmal: Heute schlafe ich auf dem Sofa. Ihre Runde.",
+   "ar": "مرة أخرى: اليوم سأنام على الأريكة. دوركم.",
+   "start": 707.44,
+   "end": 713.04
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Jetzt bin ich wirklich zu Hause.",
+   "ar": "رقم عشرة. الآن أنا في بيتي حقاً.",
+   "start": 718.72,
+   "end": 723.04
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Noch einmal: Jetzt bin ich wirklich zu Hause. Ihre Runde.",
+   "ar": "مرة أخرى: الآن أنا في بيتي حقاً. دوركم.",
+   "start": 723.39,
+   "end": 729.59
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Das sind Ihre Hausaufgaben für heute.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 730.59,
+   "end": 733.07
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: beschreiben Sie Ihre Wohnung in fünf Sätzen.",
+   "ar": "الواجب الأول: صفوا شقتكم في خمس جمل.",
+   "start": 733.42,
+   "end": 738.1
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: nennen Sie fünf Möbelstücke auf Deutsch.",
+   "ar": "الواجب الثاني: اذكروا خمس قطع أثاث بالألمانية.",
+   "start": 738.45,
+   "end": 743.21
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: fragen Sie «Wo?» und «Wohin?» zu drei Dingen.",
+   "ar": "الواجب الثالث: اسألوا «Wo?» و«Wohin?» عن ثلاثة أشياء.",
+   "start": 743.56,
+   "end": 750.48
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: üben Sie «tragen», «umziehen» und «die Kiste».",
+   "ar": "الواجب الرابع: تدرّبوا على «tragen» و«umziehen» و«die Kiste».",
+   "start": 750.83,
+   "end": 757.87
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Sprechen Sie Ihre Sätze heute dreimal laut. Laut ist das Geheimnis.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي هو السر.",
+   "start": 758.22,
+   "end": 763.82
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hören Sie die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة مرة أخرى غداً.",
+   "start": 764.17,
+   "end": 769.09
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Die nächsten zehn Folgen sind anders. Anna spricht allein mit Ihnen über das Lernen.",
+   "ar": "الحلقات العشر القادمة مختلفة. تتحدث آنا وحدها معكم عن التعلّم.",
+   "start": 769.44,
+   "end": 775.72
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil Ihrer Reise mit Ihren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 776.07,
+   "end": 781.19
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Sehen Sie Ihr Video jeden Tag, lernen Sie Ihre Sätze und hören Sie den Podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 781.54,
+   "end": 788.14
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werden Sie Deutsch sprechen.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 788.49,
+   "end": 793.17
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Danke, dass Sie «Deutsch Einfach» gehört haben, Niveau A1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الأول.",
+   "start": 793.52,
+   "end": 798.56
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسامة، وإلى لقاء قريب.",
+   "start": 798.91,
+   "end": 802.55
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 802.9,
+   "end": 808.18
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 808.53,
+   "end": 812.73
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة على «دويتش أينفاخ».",
+   "start": 813.08,
+   "end": 816.68
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "404edc44",
+  "prefix": "de-a1-ep10"
+ }
+}
