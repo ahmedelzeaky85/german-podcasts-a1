@@ -1,0 +1,1530 @@
+{
+ "id": "de-a1-ep16",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 16,
+ "titleEn": "Ich bin krank",
+ "titleAr": "أنا مريضة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 885.42,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen bei «Deutsch Einfach», Niveau A1, Folge sechzehn.",
+   "ar": "أهلاً بكم في «دويتش أينفاخ»، المستوى المبتدئ الأول، الحلقة السادسة عشرة.",
+   "start": 0.0,
+   "end": 6.56
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Heute bin ich krank. Ich habe Kopfschmerzen und Fieber, und ich gehe zum Arzt.",
+   "ar": "اليوم أنا مريضة. عندي صداع وحرارة، وأذهب إلى الطبيب.",
+   "start": 6.91,
+   "end": 13.51
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Wir benutzen einfache Wörter: der Kopf, der Bauch, das Fieber, die Medizin und der Termin.",
+   "ar": "سنستخدم كلمات بسيطة: الرأس، والبطن، والحرارة، والدواء، والموعد.",
+   "start": 13.86,
+   "end": 23.7
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Hört zu und sprecht laut nach.",
+   "ar": "استمعوا وكرّروا بصوت عالٍ.",
+   "start": 24.05,
+   "end": 27.01
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Bist du bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 27.36,
+   "end": 29.72
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Erster Teil: die Krankheit.",
+   "ar": "الجزء الأول: المرض.",
+   "start": 30.72,
+   "end": 33.36
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Heute Morgen bin ich nicht aufgestanden. Mein Kopf war schwer.",
+   "ar": "هذا الصباح لم أقُم. كان رأسي ثقيلاً.",
+   "start": 33.71,
+   "end": 38.87
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Ich habe Fieber. Achtunddreißig Grad.",
+   "ar": "عندي حرارة. ثمانية وثلاثون درجة.",
+   "start": 39.22,
+   "end": 42.5
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Mein Hals tut weh, und meine Nase ist zu.",
+   "ar": "حلقي يؤلمني، وأنفي مسدود.",
+   "start": 42.85,
+   "end": 46.45
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Ich habe auch Husten. Es ist nicht schön.",
+   "ar": "عندي كحة أيضاً. هذا ليس جميلاً.",
+   "start": 46.8,
+   "end": 50.36
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Ich trinke Tee mit Honig und bleibe im Bett.",
+   "ar": "أشرب شاياً بالعسل وأبقى في السرير.",
+   "start": 50.71,
+   "end": 54.79
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Um neun Uhr rufe ich in der Arbeit an.",
+   "ar": "في التاسعة أتصل بالعمل.",
+   "start": 55.14,
+   "end": 58.38
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Ich sage: Guten Morgen, hier ist Anna. Ich bin krank.",
+   "ar": "أقول: صباح الخير، أنا آنا. أنا مريضة.",
+   "start": 58.73,
+   "end": 63.97
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Mein Chef sagt: Gute Besserung! Bleiben Sie zu Hause.",
+   "ar": "مديري يقول: شفاءً عاجلاً! ابقوا في البيت.",
+   "start": 64.32,
+   "end": 69.12
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Ich sage: Danke. Ich rufe morgen wieder an.",
+   "ar": "أقول: شكراً. سأتصل غداً مرة أخرى.",
+   "start": 69.47,
+   "end": 74.23
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Dann rufe ich beim Arzt an. Die Praxis ist in meiner Straße.",
+   "ar": "ثم أتصل بالطبيب. العيادة في شارعي.",
+   "start": 74.58,
+   "end": 79.06
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Die Frau am Telefon fragt: Haben Sie Fieber?",
+   "ar": "المرأة على الهاتف تسأل: هل عندكم حرارة؟",
+   "start": 79.41,
+   "end": 83.33
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Ich sage: Ja, achtunddreißig Grad.",
+   "ar": "أقول: نعم، ثمانية وثلاثون درجة.",
+   "start": 83.68,
+   "end": 87.76
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Sie sagt: Kommen Sie um elf Uhr. Der Termin ist frei.",
+   "ar": "تقول: تعالوا في الحادية عشرة. الموعد متاح.",
+   "start": 88.11,
+   "end": 92.75
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Jetzt wiederholen wir die Sätze.",
+   "ar": "الآن نكرّر الجمل.",
+   "start": 93.1,
+   "end": 95.74
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Ich bin krank.",
+   "ar": "أنا مريض.",
+   "start": 96.09,
+   "end": 98.09
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Ich habe Fieber.",
+   "ar": "عندي حرارة.",
+   "start": 98.44,
+   "end": 100.24
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Mein Hals tut weh.",
+   "ar": "حلقي يؤلمني.",
+   "start": 100.59,
+   "end": 102.35
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Ich habe Husten.",
+   "ar": "عندي كحة.",
+   "start": 102.7,
+   "end": 104.66
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Ich bleibe im Bett.",
+   "ar": "أبقى في السرير.",
+   "start": 105.01,
+   "end": 106.85
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Ich bin krank. Ich komme nicht.",
+   "ar": "أنا مريض. لن آتي.",
+   "start": 107.2,
+   "end": 110.24
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Gute Besserung!",
+   "ar": "شفاءً عاجلاً!",
+   "start": 110.59,
+   "end": 112.35
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Zweiter Teil: beim Arzt.",
+   "ar": "الجزء الثاني: عند الطبيب.",
+   "start": 113.35,
+   "end": 116.39
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Um elf Uhr bin ich in der Praxis. Im Wartezimmer sind fünf Personen.",
+   "ar": "في الحادية عشرة أنا في العيادة. في غرفة الانتظار خمسة أشخاص.",
+   "start": 116.74,
+   "end": 122.14
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Ich gebe meine Karte an der Anmeldung. Dann warte ich.",
+   "ar": "أعطي بطاقتي عند الاستقبال. ثم أنتظر.",
+   "start": 122.49,
+   "end": 126.85
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Nach zwanzig Minuten ruft die Ärztin: Frau Anna? Bitte kommen Sie.",
+   "ar": "بعد عشرين دقيقة تنادي الطبيبة: السيدة آنا؟ تفضّلوا.",
+   "start": 127.2,
+   "end": 132.52
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Die Ärztin ist freundlich. Sie sagt: Guten Tag. Was fehlt Ihnen?",
+   "ar": "الطبيبة ودودة. تقول: نهارك سعيد. ما الذي يؤلمك؟",
+   "start": 132.87,
+   "end": 138.83
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Ich sage: Ich habe Fieber und Kopfschmerzen. Seit zwei Tagen.",
+   "ar": "أقول: عندي حرارة وصداع. منذ يومين.",
+   "start": 139.18,
+   "end": 145.22
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Sie fragt: Haben Sie auch Husten?",
+   "ar": "تسأل: هل عندك كحة أيضاً؟",
+   "start": 145.57,
+   "end": 148.69
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Ich sage: Ja, und mein Hals tut weh.",
+   "ar": "أقول: نعم، وحلقي يؤلمني.",
+   "start": 149.04,
+   "end": 152.52
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Sie schaut in meinen Hals und hört meine Lunge.",
+   "ar": "تنظر في حلقي وتسمع رئتي.",
+   "start": 152.87,
+   "end": 156.71
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Dann sagt sie: Es ist eine Erkältung. Nicht schlimm.",
+   "ar": "ثم تقول: هذا زكام. ليس خطيراً.",
+   "start": 157.06,
+   "end": 161.46
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Sie sagt: Bleiben Sie drei Tage zu Hause. Trinken Sie viel Wasser.",
+   "ar": "تقول: ابقوا ثلاثة أيام في البيت. اشربوا ماءً كثيراً.",
+   "start": 161.81,
+   "end": 167.69
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Ich bekomme ein Rezept. Ich muss zur Apotheke gehen.",
+   "ar": "أحصل على وصفة. يجب أن أذهب إلى الصيدلية.",
+   "start": 168.04,
+   "end": 172.72
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Die Ärztin sagt noch: Und schlafen Sie viel!",
+   "ar": "الطبيبة تقول أيضاً: وناموا كثيراً!",
+   "start": 173.07,
+   "end": 176.91
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Ich sage: Danke, Frau Doktor. Auf Wiedersehen.",
+   "ar": "أقول: شكراً يا دكتورة. إلى اللقاء.",
+   "start": 177.26,
+   "end": 181.58
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Sehr gut. Jetzt der dritte Teil.",
+   "ar": "جيد جداً. الآن الجزء الثالث.",
+   "start": 181.93,
+   "end": 184.73
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Ich habe einen Termin um elf Uhr.",
+   "ar": "عندي موعد في الحادية عشرة.",
+   "start": 185.08,
+   "end": 187.84
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Was fehlt Ihnen?",
+   "ar": "ما الذي يؤلمك؟",
+   "start": 188.19,
+   "end": 189.91
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Ich habe Fieber und Kopfschmerzen.",
+   "ar": "عندي حرارة وصداع.",
+   "start": 190.26,
+   "end": 193.06
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Seit zwei Tagen.",
+   "ar": "منذ يومين.",
+   "start": 193.41,
+   "end": 195.25
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Es ist eine Erkältung.",
+   "ar": "هذا زكام.",
+   "start": 195.6,
+   "end": 197.84
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Bleiben Sie drei Tage zu Hause.",
+   "ar": "ابقوا ثلاثة أيام في البيت.",
+   "start": 198.19,
+   "end": 200.83
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Ich bekomme ein Rezept.",
+   "ar": "أحصل على وصفة.",
+   "start": 201.18,
+   "end": 203.34
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Dritter Teil: in der Apotheke.",
+   "ar": "الجزء الثالث: في الصيدلية.",
+   "start": 204.34,
+   "end": 207.5
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Die Apotheke ist neben der Praxis. Ich gehe langsam hin.",
+   "ar": "الصيدلية بجانب العيادة. أذهب ببطء.",
+   "start": 207.85,
+   "end": 213.25
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Ich gebe das Rezept. Die Apothekerin liest es und sagt: Einen Moment, bitte.",
+   "ar": "أعطي الوصفة. الصيدلانية تقرأها وتقول: لحظة من فضلك.",
+   "start": 213.6,
+   "end": 219.92
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Sie bringt eine kleine Schachtel und eine Flasche Saft.",
+   "ar": "تحضر علبة صغيرة وزجاجة شراب.",
+   "start": 220.27,
+   "end": 224.71
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Sie sagt: Nehmen Sie die Tabletten dreimal am Tag.",
+   "ar": "تقول: خذوا الأقراص ثلاث مرات في اليوم.",
+   "start": 225.06,
+   "end": 229.58
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Und den Saft am Abend, vor dem Schlafen.",
+   "ar": "والشراب في المساء، قبل النوم.",
+   "start": 229.93,
+   "end": 233.33
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Ich frage: Vor dem Essen oder nach dem Essen?",
+   "ar": "أسأل: قبل الأكل أم بعد الأكل؟",
+   "start": 233.68,
+   "end": 237.96
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Sie sagt: Nach dem Essen. Und trinken Sie viel Wasser.",
+   "ar": "تقول: بعد الأكل. واشربوا ماءً كثيراً.",
+   "start": 238.31,
+   "end": 242.87
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Ich frage: Was kostet das?",
+   "ar": "أسأل: كم سعر هذا؟",
+   "start": 243.22,
+   "end": 246.22
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Sie sagt: Zwölf Euro mit Rezept.",
+   "ar": "تقول: اثنا عشر يورو مع الوصفة.",
+   "start": 246.57,
+   "end": 250.21
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Ich bezahle und nehme alles mit nach Hause.",
+   "ar": "أدفع وآخذ كل شيء إلى البيت.",
+   "start": 250.56,
+   "end": 253.88
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Zu Hause lese ich den Beipackzettel. Er ist lang und schwierig.",
+   "ar": "في البيت أقرأ النشرة. إنها طويلة وصعبة.",
+   "start": 254.23,
+   "end": 259.87
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Ich verstehe nicht alles. Aber ich verstehe: dreimal am Tag, nach dem Essen.",
+   "ar": "لا أفهم كل شيء. لكنني أفهم: ثلاث مرات في اليوم، بعد الأكل.",
+   "start": 260.22,
+   "end": 266.82
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Sehr gut. Jetzt der vierte Teil.",
+   "ar": "جيد جداً. الآن الجزء الرابع.",
+   "start": 267.17,
+   "end": 270.85
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Die Apotheke ist neben der Praxis.",
+   "ar": "الصيدلية بجانب العيادة.",
+   "start": 271.2,
+   "end": 274.52
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Nehmen Sie die Tabletten dreimal am Tag.",
+   "ar": "خذوا الأقراص ثلاث مرات في اليوم.",
+   "start": 274.87,
+   "end": 278.39
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Vor dem Essen oder nach dem Essen?",
+   "ar": "قبل الأكل أم بعد الأكل؟",
+   "start": 278.74,
+   "end": 281.86
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Trinken Sie viel Wasser.",
+   "ar": "اشربوا ماءً كثيراً.",
+   "start": 282.21,
+   "end": 284.57
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Zwölf Euro mit Rezept.",
+   "ar": "اثنا عشر يورو مع الوصفة.",
+   "start": 284.92,
+   "end": 287.32
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Ich lese den Beipackzettel.",
+   "ar": "أقرأ النشرة.",
+   "start": 287.67,
+   "end": 290.11
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Dreimal am Tag, nach dem Essen.",
+   "ar": "ثلاث مرات في اليوم، بعد الأكل.",
+   "start": 290.46,
+   "end": 293.7
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Vierter Teil: zu Hause gesund werden.",
+   "ar": "الجزء الرابع: الشفاء في البيت.",
+   "start": 294.7,
+   "end": 297.98
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Zu Hause ziehe ich meine Jacke aus und gehe ins Bett.",
+   "ar": "في البيت أخلع سترتي وأذهب إلى السرير.",
+   "start": 298.33,
+   "end": 302.17
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Ich trinke Tee mit Honig und Zitrone. Das hilft meinem Hals.",
+   "ar": "أشرب شاياً بالعسل والليمون. هذا يساعد حلقي.",
+   "start": 302.52,
+   "end": 307.52
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Meine Nachbarin Frau Klein klingelt. Sie bringt mir eine Suppe.",
+   "ar": "جارتي السيدة كلاين تقرع الجرس. تحضر لي شوربة.",
+   "start": 307.87,
+   "end": 312.67
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Sie sagt: Das ist gut für dich. Iss langsam.",
+   "ar": "تقول: هذا جيد لك. كلي ببطء.",
+   "start": 313.02,
+   "end": 316.94
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Ich sage: Danke, das ist sehr nett von Ihnen.",
+   "ar": "أقول: شكراً، هذا لطف كبير منك.",
+   "start": 317.29,
+   "end": 320.85
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Am Nachmittag schlafe ich zwei Stunden. Danach ist es besser.",
+   "ar": "بعد الظهر أنام ساعتين. بعدها يكون أفضل.",
+   "start": 321.2,
+   "end": 325.76
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Ich schreibe eine Nachricht an Jonas: Ich bin krank, aber es geht schon.",
+   "ar": "أكتب رسالة إلى يوناس: أنا مريضة، لكن الأمور بخير.",
+   "start": 326.11,
+   "end": 331.83
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Er antwortet: Gute Besserung! Ich komme morgen mit Obst.",
+   "ar": "يرد: شفاءً عاجلاً! سآتي غداً بالفواكه.",
+   "start": 332.18,
+   "end": 337.62
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Am Abend habe ich kein Fieber mehr. Nur der Hals ist noch rot.",
+   "ar": "في المساء لم تبقَ عندي حرارة. فقط حلقي ما زال أحمر.",
+   "start": 337.97,
+   "end": 342.77
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Am nächsten Tag gehe ich wieder zur Arbeit. Aber langsam.",
+   "ar": "في اليوم التالي أعود إلى العمل. لكن ببطء.",
+   "start": 343.12,
+   "end": 347.92
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Krank sein ist nicht schön. Aber man lernt, langsam zu leben.",
+   "ar": "المرض ليس جميلاً. لكن المرء يتعلّم أن يعيش ببطء.",
+   "start": 348.27,
+   "end": 353.71
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Jetzt fassen wir zusammen.",
+   "ar": "الآن نلخّص.",
+   "start": 354.06,
+   "end": 356.26
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Ich ziehe meine Jacke aus und gehe ins Bett.",
+   "ar": "أخلع سترتي وأذهب إلى السرير.",
+   "start": 356.61,
+   "end": 359.65
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Tee mit Honig und Zitrone hilft meinem Hals.",
+   "ar": "الشاي بالعسل والليمون يساعد حلقي.",
+   "start": 360.0,
+   "end": 364.2
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Meine Nachbarin bringt mir eine Suppe.",
+   "ar": "جارتي تحضر لي شوربة.",
+   "start": 364.55,
+   "end": 367.35
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Am Nachmittag schlafe ich zwei Stunden.",
+   "ar": "بعد الظهر أنام ساعتين.",
+   "start": 367.7,
+   "end": 371.3
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Ich bin krank, aber es geht schon.",
+   "ar": "أنا مريضة، لكن الأمور بخير.",
+   "start": 371.65,
+   "end": 374.45
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Noch etwas: ein anderer Arzt.",
+   "ar": "وشيء آخر: طبيب آخر.",
+   "start": 375.45,
+   "end": 378.69
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Letzten Monat war ich beim Zahnarzt. Ich hatte Zahnschmerzen.",
+   "ar": "الشهر الماضي ذهبت إلى طبيب الأسنان. كان عندي ألم في الأسنان.",
+   "start": 379.04,
+   "end": 383.64
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Der Zahnarzt hat gesagt: Dieser Zahn ist nicht gut. Er muss raus.",
+   "ar": "قال طبيب الأسنان: هذا السن ليس جيداً. يجب أن يُقلع.",
+   "start": 383.99,
+   "end": 389.79
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Ich hatte Angst. Aber es war nicht schlimm.",
+   "ar": "كنت خائفة. لكن الأمر لم يكن سيئاً.",
+   "start": 390.14,
+   "end": 393.46
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: Sie sind sehr tapfer.",
+   "ar": "قال: أنتم شجعان جداً.",
+   "start": 393.81,
+   "end": 397.01
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Danach habe ich zwei Tage nicht gut gegessen. Nur Suppe.",
+   "ar": "بعدها لم آكل جيداً يومين. شوربة فقط.",
+   "start": 397.36,
+   "end": 402.52
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Jetzt ist alles gut. Ich gehe zweimal im Jahr zum Zahnarzt.",
+   "ar": "الآن كل شيء جيد. أذهب مرتين في السنة إلى طبيب الأسنان.",
+   "start": 402.87,
+   "end": 407.95
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Ich gehe zweimal im Jahr zum Zahnarzt.",
+   "ar": "كرّروا: أذهب مرتين في السنة إلى طبيب الأسنان.",
+   "start": 408.3,
+   "end": 413.54
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Ich hatte Zahnschmerzen.",
+   "ar": "كان عندي ألم في الأسنان.",
+   "start": 413.89,
+   "end": 416.01
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Dieser Zahn muss raus.",
+   "ar": "هذا السن يجب أن يُقلع.",
+   "start": 416.36,
+   "end": 418.96
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Ich hatte Angst.",
+   "ar": "كنت خائفة.",
+   "start": 419.31,
+   "end": 420.83
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Sie sind sehr tapfer.",
+   "ar": "أنتم شجعان جداً.",
+   "start": 421.18,
+   "end": 423.18
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Ich gehe zweimal im Jahr zum Zahnarzt.",
+   "ar": "أذهب مرتين في السنة إلى طبيب الأسنان.",
+   "start": 423.53,
+   "end": 426.81
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Noch etwas: ein Tag im Krankenhaus.",
+   "ar": "وشيء آخر: يوم في المستشفى.",
+   "start": 427.81,
+   "end": 431.09
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Vor zwei Jahren war mein Vater im Krankenhaus.",
+   "ar": "قبل سنتين كان أبي في المستشفى.",
+   "start": 431.44,
+   "end": 435.2
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Er hatte Probleme mit dem Herzen. Es war ernst.",
+   "ar": "كان عنده مشكلة في القلب. كان الأمر خطيراً.",
+   "start": 435.55,
+   "end": 439.59
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Meine Mutter hat jeden Tag angerufen. Ich war weit weg.",
+   "ar": "كانت أمي تتصل كل يوم. وكنت بعيدة.",
+   "start": 439.94,
+   "end": 444.26
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Ich habe geweint und gebetet. Aber ich konnte nicht fliegen.",
+   "ar": "بكيت ودعوت. لكنني لم أستطع الطيران.",
+   "start": 444.61,
+   "end": 449.33
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Nach einer Woche war er besser. Die Ärzte waren sehr gut.",
+   "ar": "بعد أسبوع كان أفضل. الأطباء كانوا جيدين جداً.",
+   "start": 449.68,
+   "end": 453.96
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: Ich bin stark. Mach dir keine Sorgen.",
+   "ar": "قال: أنا قوي. لا تقلقي.",
+   "start": 454.31,
+   "end": 458.75
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Jetzt ist er wieder im Garten. Er arbeitet langsam, aber er arbeitet.",
+   "ar": "الآن هو في الحديقة مرة أخرى. يعمل ببطء، لكنه يعمل.",
+   "start": 459.1,
+   "end": 464.42
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Gesundheit ist das Wichtigste. Das versteht man erst, wenn jemand krank ist.",
+   "ar": "الصحة هي الأهم. لا يفهم المرء ذلك إلا عندما يمرض أحد.",
+   "start": 464.77,
+   "end": 470.49
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Gesundheit ist das Wichtigste.",
+   "ar": "كرّروا: الصحة هي الأهم.",
+   "start": 470.84,
+   "end": 475.52
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Mein Vater war im Krankenhaus.",
+   "ar": "كان أبي في المستشفى.",
+   "start": 475.87,
+   "end": 478.31
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Er hatte Probleme mit dem Herzen.",
+   "ar": "كان عنده مشكلة في القلب.",
+   "start": 478.66,
+   "end": 481.3
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Ich konnte nicht fliegen.",
+   "ar": "لم أستطع الطيران.",
+   "start": 481.65,
+   "end": 483.61
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Die Ärzte waren sehr gut.",
+   "ar": "الأطباء كانوا جيدين جداً.",
+   "start": 483.96,
+   "end": 486.44
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Gesundheit ist das Wichtigste.",
+   "ar": "الصحة هي الأهم.",
+   "start": 486.79,
+   "end": 489.35
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Und noch etwas Wichtiges: der Notruf.",
+   "ar": "وشيء آخر مهم: رقم الطوارئ.",
+   "start": 490.35,
+   "end": 493.75
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "In Deutschland ist die Nummer eins eins zwei. Sie ist gratis.",
+   "ar": "في ألمانيا الرقم واحد واحد اثنان. وهو مجاني.",
+   "start": 494.1,
+   "end": 498.98
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Man ruft an, wenn es ein Notfall ist. Nicht für eine Erkältung.",
+   "ar": "يتصل المرء عندما تكون حالة طارئة. لا للزكام.",
+   "start": 499.33,
+   "end": 504.05
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Am Telefon sagt man: Wo ist es? Was ist passiert? Wie viele Personen?",
+   "ar": "على الهاتف يقول المرء: أين الحالة؟ ماذا حدث؟ كم شخصاً؟",
+   "start": 504.4,
+   "end": 510.68
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Man sagt auch seinen Namen und die Straße.",
+   "ar": "يقول المرء أيضاً اسمه والشارع.",
+   "start": 511.03,
+   "end": 514.55
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Wichtig: Man legt nicht auf. Man wartet auf die Fragen.",
+   "ar": "مهم: لا يُغلق الهاتف. ينتظر المرء الأسئلة.",
+   "start": 514.9,
+   "end": 519.9
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Ich habe die Nummer an meiner Tür. Jeder sollte sie kennen.",
+   "ar": "الرقم عندي على بابي. يجب أن يعرفه كل واحد.",
+   "start": 520.25,
+   "end": 524.29
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Die Nummer ist eins eins zwei.",
+   "ar": "كرّروا: الرقم واحد واحد اثنان.",
+   "start": 524.64,
+   "end": 529.56
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Die Nummer ist eins eins zwei.",
+   "ar": "الرقم واحد واحد اثنان.",
+   "start": 529.91,
+   "end": 533.11
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Es ist ein Notfall.",
+   "ar": "إنها حالة طارئة.",
+   "start": 533.46,
+   "end": 535.18
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Wo ist es? Was ist passiert?",
+   "ar": "أين الحالة؟ ماذا حدث؟",
+   "start": 535.53,
+   "end": 538.13
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Man legt nicht auf.",
+   "ar": "لا يُغلق الهاتف.",
+   "start": 538.48,
+   "end": 540.56
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Jeder sollte die Nummer kennen.",
+   "ar": "يجب أن يعرف كل واحد الرقم.",
+   "start": 540.91,
+   "end": 543.59
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich bin krank.",
+   "ar": "رقم واحد. أنا مريض.",
+   "start": 543.94,
+   "end": 547.1
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bin krank. Ihre Runde.",
+   "ar": "مرة أخرى: أنا مريض. دوركم.",
+   "start": 547.45,
+   "end": 552.41
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Ich habe Fieber und Kopfschmerzen.",
+   "ar": "رقم اثنان. عندي حرارة وصداع.",
+   "start": 558.09,
+   "end": 562.61
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe Fieber und Kopfschmerzen. Ihre Runde.",
+   "ar": "مرة أخرى: عندي حرارة وصداع. دوركم.",
+   "start": 562.96,
+   "end": 569.2
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Nummer drei. Mein Hals tut weh.",
+   "ar": "رقم ثلاثة. حلقي يؤلمني.",
+   "start": 574.88,
+   "end": 577.96
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Noch einmal: Mein Hals tut weh. Ihre Runde.",
+   "ar": "مرة أخرى: حلقي يؤلمني. دوركم.",
+   "start": 578.31,
+   "end": 582.71
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Nummer vier. Ich brauche einen Termin.",
+   "ar": "رقم أربعة. أحتاج موعداً.",
+   "start": 588.39,
+   "end": 592.11
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich brauche einen Termin. Ihre Runde.",
+   "ar": "مرة أخرى: أحتاج موعداً. دوركم.",
+   "start": 592.46,
+   "end": 597.74
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Was fehlt Ihnen?",
+   "ar": "رقم خمسة. ما الذي يؤلمك؟",
+   "start": 603.42,
+   "end": 606.26
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Noch einmal: Was fehlt Ihnen? Ihre Runde.",
+   "ar": "مرة أخرى: ما الذي يؤلمك؟ دوركم.",
+   "start": 606.61,
+   "end": 610.97
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Es ist eine Erkältung.",
+   "ar": "رقم ستة. هذا زكام.",
+   "start": 616.65,
+   "end": 620.21
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Noch einmal: Es ist eine Erkältung. Ihre Runde.",
+   "ar": "مرة أخرى: هذا زكام. دوركم.",
+   "start": 620.56,
+   "end": 624.96
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Bleiben Sie drei Tage zu Hause.",
+   "ar": "رقم سبعة. ابقوا ثلاثة أيام في البيت.",
+   "start": 630.64,
+   "end": 635.08
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Noch einmal: Bleiben Sie drei Tage zu Hause. Ihre Runde.",
+   "ar": "مرة أخرى: ابقوا ثلاثة أيام في البيت. دوركم.",
+   "start": 635.43,
+   "end": 641.55
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Nummer acht. Ich bekomme ein Rezept.",
+   "ar": "رقم ثمانية. أحصل على وصفة.",
+   "start": 647.23,
+   "end": 651.15
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bekomme ein Rezept. Ihre Runde.",
+   "ar": "مرة أخرى: أحصل على وصفة. دوركم.",
+   "start": 651.5,
+   "end": 656.26
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Nummer neun. Nehmen Sie die Tabletten dreimal am Tag.",
+   "ar": "رقم تسعة. خذوا الأقراص ثلاث مرات في اليوم.",
+   "start": 661.94,
+   "end": 667.1
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Noch einmal: Nehmen Sie die Tabletten dreimal am Tag. Ihre Runde.",
+   "ar": "مرة أخرى: خذوا الأقراص ثلاث مرات في اليوم. دوركم.",
+   "start": 667.45,
+   "end": 673.85
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Gute Besserung!",
+   "ar": "رقم عشرة. شفاءً عاجلاً!",
+   "start": 679.53,
+   "end": 682.65
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Noch einmal: Gute Besserung! Ihre Runde.",
+   "ar": "مرة أخرى: شفاءً عاجلاً! دوركم.",
+   "start": 683.0,
+   "end": 686.6
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Jetzt kommt die Praxis. Zuerst zehn Wörter, dann vier Fragen, dann acht Sätze zum Nachsprechen.",
+   "ar": "الآن يأتي التدريب. أولاً عشر كلمات، ثم أربعة أسئلة، ثم ثماني جمل للتكرار.",
+   "start": 687.6,
+   "end": 696.24
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "der Kopf. Mein Kopf tut weh. Wiederholen Sie: der Kopf.",
+   "ar": "الرأس. رأسي يؤلمني. كرّروا: «der Kopf».",
+   "start": 696.59,
+   "end": 703.11
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "der Hals. Mein Hals ist rot. Wiederholen Sie: der Hals.",
+   "ar": "الحلق. حلقي أحمر. كرّروا: «der Hals».",
+   "start": 703.46,
+   "end": 710.5
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "der Bauch. Mein Bauch tut weh. Wiederholen Sie: der Bauch.",
+   "ar": "البطن. بطني يؤلمني. كرّروا: «der Bauch».",
+   "start": 710.85,
+   "end": 716.57
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "das Fieber. Ich habe achtunddreißig Grad Fieber. Wiederholen Sie: das Fieber.",
+   "ar": "الحرارة. عندي ثمانية وثلاثون درجة حرارة. كرّروا: «das Fieber».",
+   "start": 716.92,
+   "end": 724.32
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "der Husten. Ich habe Husten. Wiederholen Sie: der Husten.",
+   "ar": "الكحة. عندي كحة. كرّروا: «der Husten».",
+   "start": 724.67,
+   "end": 731.71
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "die Medizin. Die Medizin hilft. Wiederholen Sie: die Medizin.",
+   "ar": "الدواء. الدواء يساعد. كرّروا: «die Medizin».",
+   "start": 732.06,
+   "end": 738.94
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "der Termin. Ich habe einen Termin um elf Uhr. Wiederholen Sie: der Termin.",
+   "ar": "الموعد. عندي موعد في الحادية عشرة. كرّروا: «der Termin».",
+   "start": 739.29,
+   "end": 746.81
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "die Apotheke. Die Apotheke ist neben der Praxis. Wiederholen Sie: die Apotheke.",
+   "ar": "الصيدلية. الصيدلية بجانب العيادة. كرّروا: «die Apotheke».",
+   "start": 747.16,
+   "end": 754.96
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "das Rezept. Ich bekomme ein Rezept. Wiederholen Sie: das Rezept.",
+   "ar": "الوصفة. أحصل على وصفة. كرّروا: «das Rezept».",
+   "start": 755.31,
+   "end": 762.59
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "krank. Ich bin krank. Wiederholen Sie: krank.",
+   "ar": "مريض. أنا مريض. كرّروا: «krank».",
+   "start": 762.94,
+   "end": 768.54
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Gut. Jetzt vier Fragen. Ich stelle die Frage, Sie antworten laut, dann hören Sie die Antwort.",
+   "ar": "جيد. الآن أربعة أسئلة. أطرح السؤال، تجيبون بصوت عالٍ، ثم تسمعون الجواب.",
+   "start": 769.54,
+   "end": 777.78
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Frage eins. Was hat Anna?",
+   "ar": "السؤال الأول. ماذا عند آنا؟",
+   "start": 778.13,
+   "end": 781.29
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Fieber, Kopfschmerzen und Husten.",
+   "ar": "حرارة وصداع وكحة.",
+   "start": 781.64,
+   "end": 785.72
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Frage zwei. Wann ist ihr Termin beim Arzt?",
+   "ar": "السؤال الثاني. متى موعدها عند الطبيب؟",
+   "start": 786.07,
+   "end": 790.27
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Um elf Uhr.",
+   "ar": "في الحادية عشرة.",
+   "start": 790.62,
+   "end": 792.22
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Frage drei. Was sagt die Ärztin?",
+   "ar": "السؤال الثالث. ماذا تقول الطبيبة؟",
+   "start": 792.57,
+   "end": 796.01
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Es ist eine Erkältung. Bleiben Sie drei Tage zu Hause.",
+   "ar": "هذا زكام. ابقوا ثلاثة أيام في البيت.",
+   "start": 796.36,
+   "end": 800.96
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Frage vier. Wer bringt Anna eine Suppe?",
+   "ar": "السؤال الرابع. من يحضر لآنا شوربة؟",
+   "start": 801.31,
+   "end": 805.55
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Ihre Nachbarin, Frau Klein.",
+   "ar": "جارتها السيدة كلاين.",
+   "start": 805.9,
+   "end": 808.18
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Hören wir die vier Antworten noch einmal, ohne Pause.",
+   "ar": "لنسمع الأجوبة الأربعة مرة أخرى، دون توقف.",
+   "start": 808.53,
+   "end": 812.45
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprechen Sie nach, ohne zu lesen.",
+   "ar": "ثماني جمل للنهاية. كرّروا بعدي، دون قراءة.",
+   "start": 813.45,
+   "end": 818.01
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Ich bin krank. Ich komme nicht.",
+   "ar": "أنا مريض. لن آتي.",
+   "start": 818.36,
+   "end": 820.92
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Ich habe Fieber und Kopfschmerzen.",
+   "ar": "عندي حرارة وصداع.",
+   "start": 821.27,
+   "end": 824.43
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Ich brauche einen Termin, bitte.",
+   "ar": "أحتاج موعداً، من فضلك.",
+   "start": 824.78,
+   "end": 827.06
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Was fehlt Ihnen?",
+   "ar": "ما الذي يؤلمك؟",
+   "start": 827.41,
+   "end": 829.05
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Mein Hals tut weh.",
+   "ar": "حلقي يؤلمني.",
+   "start": 829.4,
+   "end": 831.64
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Bleiben Sie drei Tage zu Hause.",
+   "ar": "ابقوا ثلاثة أيام في البيت.",
+   "start": 831.99,
+   "end": 834.63
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Nehmen Sie die Tabletten nach dem Essen.",
+   "ar": "خذوا الأقراص بعد الأكل.",
+   "start": 834.98,
+   "end": 838.42
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Gute Besserung!",
+   "ar": "شفاءً عاجلاً!",
+   "start": 838.77,
+   "end": 840.29
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Das sind Ihre Hausaufgaben für heute.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 841.29,
+   "end": 843.85
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: nennen Sie fünf Körperteile auf Deutsch.",
+   "ar": "الواجب الأول: اذكروا خمسة أعضاء من الجسم بالألمانية.",
+   "start": 844.2,
+   "end": 849.36
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: sagen Sie den Satz «Ich habe Kopfschmerzen».",
+   "ar": "الواجب الثاني: قولوا جملة «Ich habe Kopfschmerzen».",
+   "start": 849.71,
+   "end": 854.75
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreiben Sie einen Dialog beim Arzt in vier Zeilen.",
+   "ar": "الواجب الثالث: اكتبوا حواراً عند الطبيب في أربعة أسطر.",
+   "start": 855.1,
+   "end": 860.82
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: üben Sie «einen Termin machen» und «Was fehlt Ihnen?».",
+   "ar": "الواجب الرابع: تدرّبوا على «einen Termin machen» و«Was fehlt Ihnen?».",
+   "start": 861.17,
+   "end": 867.73
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge mache ich eine Reise mit dem Zug.",
+   "ar": "في الحلقة القادمة أقوم برحلة بالقطار.",
+   "start": 868.08,
+   "end": 872.44
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Wir lernen, über Reisen zu sprechen: der Bahnhof, die Fahrkarte, das Gleis und das Hotel.",
+   "ar": "سنتعلّم الحديث عن السفر: محطة القطار، والتذكرة، والرصيف، والفندق.",
+   "start": 872.79,
+   "end": 881.63
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة على «دويتش أينفاخ».",
+   "start": 881.98,
+   "end": 885.42
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 187,
+  "ver": "7da22e76",
+  "prefix": "de-a1-ep16"
+ }
+}

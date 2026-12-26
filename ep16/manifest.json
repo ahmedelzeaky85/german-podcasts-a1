@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep16",
+ "order": 16,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Ich bin krank",
+ "titleAr": "أنا مريضة",
+ "durationSeconds": 885.42,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21823761,
+   "sha256": "35aaf1121754e47510254151300fb1d92b80e614bbdd5461f97ce48014ac5703"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14519972,
+   "sha256": "5ea9f23b18b96e3ac87ce93cd49344c25a13100cc14b356bbd7a4d3a692e709a"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11917199,
+   "sha256": "30b2d7aec191904cf5dea18f4abd0a36c68f8989fa1158613389a3318ea4e825"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 187,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep16/lines/",
+  "ext": "mp3",
+  "count": 187,
+  "ver": "7da22e76",
+  "prefix": "de-a1-ep16"
+ },
+ "arVtt": "ep16.ar.vtt",
+ "arVttBytes": 17329,
+ "arVttSha256": "7b029ac2c730db0c54476166c2b740fef7f33f9b3cdb1035f0b6924525cd0f1d",
+ "arabicLatinLines": []
+}
