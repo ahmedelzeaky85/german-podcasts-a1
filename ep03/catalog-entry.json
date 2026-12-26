@@ -15,23 +15,23 @@
   {
    "quality": "720p",
    "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep03/720.mp4",
-   "bytes": 22027319,
+   "bytes": 22069843,
    "producerVerified": false,
-   "sha256": "8eae5cffe1a1958fdf9b710766367dc9f0256d098d5297668c062e29fb8846a8"
+   "sha256": "e281bd29372601cc037e00a98fd9b0fece6f527773a2aeef10551d5811cf548c"
   },
   {
    "quality": "480p",
    "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep03/480.mp4",
-   "bytes": 15365822,
+   "bytes": 15367335,
    "producerVerified": false,
-   "sha256": "530650aec08571808741af15f806084a06e6ba5abf41bab2a2bcc79c8464e3f0"
+   "sha256": "098ec73f43fa39a7ffddcc5e74458ac3a484ea8b3973ec20f826b8d0fdd83b6b"
   },
   {
    "quality": "240p",
    "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep03/240.mp4",
-   "bytes": 12487696,
+   "bytes": 12486590,
    "producerVerified": false,
-   "sha256": "1b33875406e945251e192fcb843eb1ba4c683943e75c07b5bd5f1ee27daab7a6"
+   "sha256": "31b82f8d4193b4738d71c8b69a1978ae3c87177e8fec4247b6c8ff56e23aaae7"
   }
  ],
  "missing": [

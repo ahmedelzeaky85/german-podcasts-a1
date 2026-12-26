@@ -9,18 +9,18 @@
  "renditions": {
   "720p": {
    "file": "720.mp4",
-   "bytes": 22027319,
-   "sha256": "8eae5cffe1a1958fdf9b710766367dc9f0256d098d5297668c062e29fb8846a8"
+   "bytes": 22069843,
+   "sha256": "e281bd29372601cc037e00a98fd9b0fece6f527773a2aeef10551d5811cf548c"
   },
   "480p": {
    "file": "480.mp4",
-   "bytes": 15365822,
-   "sha256": "530650aec08571808741af15f806084a06e6ba5abf41bab2a2bcc79c8464e3f0"
+   "bytes": 15367335,
+   "sha256": "098ec73f43fa39a7ffddcc5e74458ac3a484ea8b3973ec20f826b8d0fdd83b6b"
   },
   "240p": {
    "file": "240.mp4",
-   "bytes": 12487696,
-   "sha256": "1b33875406e945251e192fcb843eb1ba4c683943e75c07b5bd5f1ee27daab7a6"
+   "bytes": 12486590,
+   "sha256": "31b82f8d4193b4738d71c8b69a1978ae3c87177e8fec4247b6c8ff56e23aaae7"
   }
  },
  "width": 720,
