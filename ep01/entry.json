@@ -1,0 +1,1882 @@
+{
+ "id": "de-a1-ep01",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 1,
+ "titleEn": "Neue Nachbarn",
+ "titleAr": "الجيران الجدد",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1077.28,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen bei «Deutsch Einfach», dem Podcast, der dir Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بكم في «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.84
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A1, Folge eins.",
+   "ar": "هذا المستوى المبتدئ الأول، الحلقة الأولى.",
+   "start": 7.19,
+   "end": 10.95
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Heute lernst du Anna und Jonas kennen und hörst ihre Geschichte: «Neue Nachbarn».",
+   "ar": "اليوم ستتعرّفون على آنا ويوناس وتستمعون إلى قصتهما: «الجيران الجدد».",
+   "start": 11.3,
+   "end": 17.82
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Anna ist gerade in ein neues Haus gezogen.",
+   "ar": "انتقلت آنا للتوّ إلى بناية جديدة.",
+   "start": 18.17,
+   "end": 21.61
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Höre das Gespräch, dann höre noch einmal und sprich laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 21.96,
+   "end": 27.0
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Wir benutzen einfache Wörter: die Familie, die Arbeit, das Essen, die Stadt und das Wetter.",
+   "ar": "سنستخدم كلمات بسيطة: العائلة، والعمل، والطعام، والمدينة، والطقس.",
+   "start": 27.35,
+   "end": 36.43
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Viele dieser Wörter kennst du schon aus deinen täglichen Videos.",
+   "ar": "أنتم تعرفون كثيراً من هذه الكلمات من خلال فيديوهاتكم اليومية.",
+   "start": 36.78,
+   "end": 41.02
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 41.37,
+   "end": 46.97
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn wichtige Sätze.",
+   "ar": "وفي النهاية نراجع معاً عشر جمل أساسية.",
+   "start": 47.32,
+   "end": 51.92
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Bist du bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 52.27,
+   "end": 54.63
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Hallo! Ich heiße Anna. Ich bin neu hier.",
+   "ar": "مرحباً! اسمي آنا. أنا جديدة هنا.",
+   "start": 55.63,
+   "end": 59.23
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Hallo Anna. Ich bin Jonas. Willkommen im Haus!",
+   "ar": "مرحباً يا آنا. أنا يوناس. أهلاً بك في البناية!",
+   "start": 59.58,
+   "end": 64.06
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Danke. Ich wohne im dritten Stock, Wohnung acht.",
+   "ar": "شكراً. أسكن في الطابق الثالث، الشقة رقم ثمانية.",
+   "start": 64.41,
+   "end": 68.25
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Wohnung acht? Dann sind wir Nachbarn. Ich wohne im zweiten Stock.",
+   "ar": "الشقة رقم ثمانية؟ إذن نحن جيران. أنا أسكن في الطابق الثاني.",
+   "start": 68.6,
+   "end": 73.12
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Wirklich? Das ist schön.",
+   "ar": "حقاً؟ هذا جميل.",
+   "start": 73.47,
+   "end": 75.75
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Ist die Wohnung in Ordnung?",
+   "ar": "هل الشقة جيدة؟",
+   "start": 76.1,
+   "end": 78.22
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Ja, sie ist hell und ruhig. Aber sie ist klein.",
+   "ar": "نعم، إنها مشرقة وهادئة. لكنها صغيرة.",
+   "start": 78.57,
+   "end": 82.69
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Alle Wohnungen hier sind klein. Man gewöhnt sich daran.",
+   "ar": "كل الشقق هنا صغيرة. والإنسان يتعوّد على ذلك.",
+   "start": 83.04,
+   "end": 86.48
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Gibt es hier eine Schule? Ich habe zwei Kinder.",
+   "ar": "هل توجد مدرسة هنا؟ لديّ طفلان.",
+   "start": 86.83,
+   "end": 90.55
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Ja, die Schule ist hinter der Kirche, fünf Minuten zu Fuß.",
+   "ar": "نعم، المدرسة خلف الكنيسة، على خمس دقائق سيراً على الأقدام.",
+   "start": 90.9,
+   "end": 95.42
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Und einen Supermarkt?",
+   "ar": "وهل يوجد سوق كبير؟",
+   "start": 95.77,
+   "end": 97.85
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Ja, der Supermarkt ist gegenüber vom Park, neben der Bank.",
+   "ar": "نعم، السوق الكبير مقابل الحديقة، بجانب المصرف.",
+   "start": 98.2,
+   "end": 102.96
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Sehr gut. Und eine Apotheke?",
+   "ar": "جيد جداً. وهل توجد صيدلية؟",
+   "start": 103.31,
+   "end": 106.59
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Es gibt eine Apotheke an der Ecke, neben der Bäckerei.",
+   "ar": "هناك صيدلية عند الزاوية، بجانب المخبز.",
+   "start": 106.94,
+   "end": 111.5
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Perfekt. Die Gegend hat alles.",
+   "ar": "ممتاز. في الحي كل ما نحتاجه.",
+   "start": 111.85,
+   "end": 114.61
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Arbeitest du in der Nähe?",
+   "ar": "هل تعملين قريباً من هنا؟",
+   "start": 114.96,
+   "end": 117.04
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Ja, ich arbeite in einer Apotheke. Ich bin Apothekerin.",
+   "ar": "نعم، أعمل في صيدلية. أنا صيدلانية.",
+   "start": 117.39,
+   "end": 121.51
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Ach! Meine Schwester arbeitet auch im Krankenhaus. Sie ist Krankenschwester.",
+   "ar": "آه! أختي تعمل أيضاً في المستشفى. إنها ممرضة.",
+   "start": 121.86,
+   "end": 127.14
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Und was machst du?",
+   "ar": "وأنت ماذا تعمل؟",
+   "start": 127.49,
+   "end": 128.93
+  },
+  {
+   "n": 30,
+   "speaker": "Jonas",
+   "en": "Ich bin Lehrer. Ich unterrichte Deutsch an einer Schule im Zentrum.",
+   "ar": "أنا أستاذ. أدرّس الألمانية في مدرسة في وسط المدينة.",
+   "start": 129.28,
+   "end": 134.24
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Ein Deutschlehrer! Das ist gut für mich.",
+   "ar": "أستاذ لغة ألمانية! هذا جيد لي.",
+   "start": 134.59,
+   "end": 137.87
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Warum?",
+   "ar": "لماذا؟",
+   "start": 138.22,
+   "end": 139.18
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Weil ich mein Deutsch verbessern will. Meine Kinder lernen es in der Schule.",
+   "ar": "لأنني أريد تحسين لغتي الألمانية. أطفالي يتعلّمونها في المدرسة.",
+   "start": 139.53,
+   "end": 144.21
+  },
+  {
+   "n": 34,
+   "speaker": "Jonas",
+   "en": "Dann bist du hier richtig. Wir können zusammen üben.",
+   "ar": "إذن أنت في المكان المناسب. يمكننا التدريب معاً.",
+   "start": 144.56,
+   "end": 147.76
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Sehr gern.",
+   "ar": "بكل سرور.",
+   "start": 148.11,
+   "end": 149.47
+  },
+  {
+   "n": 36,
+   "speaker": "Jonas",
+   "en": "Wie fährst du zur Arbeit?",
+   "ar": "كيف تذهبين إلى العمل؟",
+   "start": 149.82,
+   "end": 152.18
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Ich nehme die U-Bahn. Die Station ist zehn Minuten von hier.",
+   "ar": "أستقلّ المترو. المحطة على عشر دقائق من هنا.",
+   "start": 152.53,
+   "end": 157.57
+  },
+  {
+   "n": 38,
+   "speaker": "Jonas",
+   "en": "Super. Ach, bevor ich es vergesse: Hast du die Hausgruppe auf dem Handy?",
+   "ar": "رائع. آه، قبل أن أنسى: هل لديك مجموعة البناية على الهاتف؟",
+   "start": 157.92,
+   "end": 163.44
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Nein, noch nicht.",
+   "ar": "لا، ليس بعد.",
+   "start": 163.79,
+   "end": 165.95
+  },
+  {
+   "n": 40,
+   "speaker": "Jonas",
+   "en": "Ich füge dich hinzu. Die Nachbarn teilen dort die Neuigkeiten.",
+   "ar": "سأضيفك إليها. الجيران يتبادلون الأخبار هناك.",
+   "start": 166.3,
+   "end": 171.02
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Danke, Jonas.",
+   "ar": "شكراً يا يوناس.",
+   "start": 171.37,
+   "end": 173.17
+  },
+  {
+   "n": 42,
+   "speaker": "Jonas",
+   "en": "Gern. Das sind eben Nachbarn.",
+   "ar": "لا شكر على واجب. هكذا يكون الجيران.",
+   "start": 173.52,
+   "end": 176.2
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal. Sprechen Sie nach.",
+   "ar": "كان هذا الجزء الأول. لنستمع مرة أخرى إلى الجمل المهمة. كرّروا بعدي.",
+   "start": 177.2,
+   "end": 183.32
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Ich bin neu hier.",
+   "ar": "أنا جديدة هنا.",
+   "start": 183.67,
+   "end": 185.47
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Ich wohne im dritten Stock.",
+   "ar": "أسكن في الطابق الثالث.",
+   "start": 185.82,
+   "end": 188.1
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Gibt es hier eine Schule?",
+   "ar": "هل توجد مدرسة هنا؟",
+   "start": 188.45,
+   "end": 190.65
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Die Schule ist hinter der Kirche.",
+   "ar": "المدرسة خلف الكنيسة.",
+   "start": 191.0,
+   "end": 194.28
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Ich bin Apothekerin.",
+   "ar": "أنا صيدلانية.",
+   "start": 194.63,
+   "end": 196.67
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Wir können zusammen üben.",
+   "ar": "يمكننا التدريب معاً.",
+   "start": 197.02,
+   "end": 199.02
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Die Frage mit «gibt es»: Gibt es hier eine Schule? Die Antwort: Ja, es gibt eine Schule.",
+   "ar": "السؤال بعبارة «gibt es»: هل توجد مدرسة هنا؟ والجواب: نعم، توجد مدرسة.",
+   "start": 199.37,
+   "end": 207.93
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Die Ordnungszahlen: im zweiten Stock, im dritten Stock.",
+   "ar": "أرقام الترتيب: «im zweiten Stock»، «im dritten Stock».",
+   "start": 208.28,
+   "end": 213.28
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "«Ich bin» und «ich wohne»: Ich bin Lehrer. Ich wohne in Berlin.",
+   "ar": "«Ich bin» و«ich wohne»: أنا أستاذ. أسكن في برلين.",
+   "start": 213.63,
+   "end": 220.71
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Hallo Anna! Wie geht es dir?",
+   "ar": "مرحباً يا آنا! كيف حالك؟",
+   "start": 221.71,
+   "end": 224.11
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Danke, gut. Und dir?",
+   "ar": "شكراً، بخير. وأنت؟",
+   "start": 224.46,
+   "end": 227.22
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Auch gut. Möchtest du einen Kaffee?",
+   "ar": "بخير أيضاً. هل تريدين قهوة؟",
+   "start": 227.57,
+   "end": 230.21
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Ja, gern. Einen Kaffee mit Milch, bitte.",
+   "ar": "نعم، بكل سرور. قهوة بالحليب، من فضلك.",
+   "start": 230.56,
+   "end": 234.64
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Zwei Kaffee mit Milch, bitte.",
+   "ar": "قهوتان بالحليب، من فضلك.",
+   "start": 234.99,
+   "end": 237.47
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Das Café ist nett. Kommst du oft hierher?",
+   "ar": "المقهى لطيف. هل تأتي إلى هنا كثيراً؟",
+   "start": 237.82,
+   "end": 241.06
+  },
+  {
+   "n": 59,
+   "speaker": "Jonas",
+   "en": "Ja, jeden Freitag. Das Omelett mit Käse ist sehr gut.",
+   "ar": "نعم، كل يوم جمعة. العجّة بالجبن لذيذة جداً.",
+   "start": 241.41,
+   "end": 246.33
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Gute Wahl. Also, wie ist die Wohnung? Alles gut?",
+   "ar": "اختيار جيد. إذن، كيف الشقة؟ هل كل شيء على ما يرام؟",
+   "start": 246.68,
+   "end": 251.2
+  },
+  {
+   "n": 61,
+   "speaker": "Jonas",
+   "en": "Es geht. Morgens bin ich beschäftigt. Nachmittags ist es ruhiger.",
+   "ar": "لا بأس. في الصباح أكون مشغولاً. بعد الظهر يكون الأمر أهدأ.",
+   "start": 251.55,
+   "end": 257.07
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Ich arbeite von Montag bis Freitag.",
+   "ar": "أعمل من الاثنين إلى الجمعة.",
+   "start": 257.42,
+   "end": 261.46
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Und am Wochenende?",
+   "ar": "وفي نهاية الأسبوع؟",
+   "start": 261.81,
+   "end": 263.61
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Am Wochenende bin ich mit den Kindern zusammen.",
+   "ar": "في نهاية الأسبوع أكون مع الأطفال.",
+   "start": 263.96,
+   "end": 267.32
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Was macht dein Mann?",
+   "ar": "وماذا يعمل زوجك؟",
+   "start": 267.67,
+   "end": 269.23
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Er ist Ingenieur. Er arbeitet in einem Büro.",
+   "ar": "هو مهندس. يعمل في مكتب.",
+   "start": 269.58,
+   "end": 273.38
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Wo genau?",
+   "ar": "وأين بالتحديد؟",
+   "start": 273.73,
+   "end": 275.21
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "In der Nähe vom Bahnhof. Ich kenne die Straße.",
+   "ar": "قريباً من محطة القطار. أنا أعرف ذلك الشارع.",
+   "start": 275.56,
+   "end": 279.12
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Meine Schwester arbeitet auch dort.",
+   "ar": "أختي تعمل هناك أيضاً.",
+   "start": 279.47,
+   "end": 282.23
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Und deine Familie? Hast du Kinder?",
+   "ar": "وعائلتك؟ هل لديك أطفال؟",
+   "start": 282.58,
+   "end": 285.74
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Ja, einen Sohn. Er ist sechs.",
+   "ar": "نعم، ابن واحد. عمره ست سنوات.",
+   "start": 286.09,
+   "end": 288.81
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Meine Kinder sind fünf und drei.",
+   "ar": "أطفالي في الخامسة والثالثة.",
+   "start": 289.16,
+   "end": 291.96
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Sie können zusammen spielen.",
+   "ar": "يمكنهم اللعب معاً.",
+   "start": 292.31,
+   "end": 294.75
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Das wäre schön.",
+   "ar": "سيكون هذا جميلاً.",
+   "start": 295.1,
+   "end": 296.9
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Hast du Geschwister?",
+   "ar": "هل لديك إخوة؟",
+   "start": 297.25,
+   "end": 299.09
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Ich habe eine Schwester. Sie wohnt in Hamburg.",
+   "ar": "لديّ أخت واحدة. تسكن في هامبورغ.",
+   "start": 299.44,
+   "end": 303.12
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Hamburg ist weit.",
+   "ar": "هامبورغ بعيدة.",
+   "start": 303.47,
+   "end": 305.59
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Ja. Aber wir telefonieren oft.",
+   "ar": "نعم. لكننا نتحدث في الهاتف كثيراً.",
+   "start": 305.94,
+   "end": 308.74
+  },
+  {
+   "n": 79,
+   "speaker": "Jonas",
+   "en": "Ich habe einen Bruder und zwei Schwestern.",
+   "ar": "لديّ أخ وأختان.",
+   "start": 309.09,
+   "end": 312.53
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Eine große Familie!",
+   "ar": "عائلة كبيرة!",
+   "start": 312.88,
+   "end": 314.92
+  },
+  {
+   "n": 81,
+   "speaker": "Jonas",
+   "en": "Ja, sehr laut, aber schön.",
+   "ar": "نعم، صاخبة جداً، لكنها جميلة.",
+   "start": 315.27,
+   "end": 318.03
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Prost! Auf die neue Nachbarschaft.",
+   "ar": "في صحتكم! على حسن الجيرة.",
+   "start": 318.38,
+   "end": 320.98
+  },
+  {
+   "n": 83,
+   "speaker": "Jonas",
+   "en": "Prost! Und willkommen im Haus.",
+   "ar": "في صحتكم! وأهلاً بك في البناية.",
+   "start": 321.33,
+   "end": 324.29
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Hören wir die Schlüsselsätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. لنستمع مرة أخرى إلى الجمل الأساسية.",
+   "start": 325.29,
+   "end": 330.17
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Wie geht es dir?",
+   "ar": "كيف حالك؟",
+   "start": 330.52,
+   "end": 332.28
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Ich arbeite von Montag bis Freitag.",
+   "ar": "أعمل من الاثنين إلى الجمعة.",
+   "start": 332.63,
+   "end": 335.91
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Was macht dein Mann?",
+   "ar": "وماذا يعمل زوجك؟",
+   "start": 336.26,
+   "end": 337.94
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Er arbeitet in einem Büro.",
+   "ar": "هو يعمل في مكتب.",
+   "start": 338.29,
+   "end": 340.93
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Hast du Geschwister?",
+   "ar": "هل لديك إخوة؟",
+   "start": 341.28,
+   "end": 342.8
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Wir telefonieren oft.",
+   "ar": "نتحدث في الهاتف كثيراً.",
+   "start": 343.15,
+   "end": 345.35
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "«nicht» und «kein»: Ich arbeite nicht am Samstag. Ich habe keinen Bruder.",
+   "ar": "«nicht» و«kein»: أنا لا أعمل يوم السبت. ليس لديّ أخ.",
+   "start": 345.7,
+   "end": 353.26
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "«mein» und «dein»: mein Mann, mein Sohn, meine Schwester, deine Kinder.",
+   "ar": "«mein» و«dein»: «mein Mann»، «mein Sohn»، «meine Schwester»، «deine Kinder».",
+   "start": 353.61,
+   "end": 363.21
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "«am» mit dem Tag: am Montag, am Freitag, am Wochenende.",
+   "ar": "«am» مع أيام الأسبوع: «am Montag»، «am Freitag»، «am Wochenende».",
+   "start": 363.56,
+   "end": 369.88
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Hallo, Nachbarin! Was machst du am Wochenende?",
+   "ar": "مرحباً يا جارتي! ماذا تفعلين في نهاية الأسبوع؟",
+   "start": 370.88,
+   "end": 373.76
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Wir fahren ans Wasser. Bei diesem Wetter!",
+   "ar": "سنذهب إلى الماء. في مثل هذا الطقس!",
+   "start": 374.11,
+   "end": 377.47
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Ans Wasser? Gute Idee. Welcher See?",
+   "ar": "إلى الماء؟ فكرة جيدة. أي بحيرة؟",
+   "start": 377.82,
+   "end": 381.26
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Der Müggelsee. Kennst du ihn?",
+   "ar": "بحيرة موغل. هل تعرفها؟",
+   "start": 381.61,
+   "end": 384.25
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Ja, ich war schon dort. Aber hast du die Wettervorhersage gehört?",
+   "ar": "نعم، كنت هناك من قبل. لكن هل سمعت نشرة الطقس؟",
+   "start": 384.6,
+   "end": 389.56
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Nein, warum?",
+   "ar": "لا، لماذا؟",
+   "start": 389.91,
+   "end": 391.47
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Am Freitag gibt es Wind. Vielleicht auch Regen.",
+   "ar": "يوم الجمعة ستكون هناك ريح. وربما مطر أيضاً.",
+   "start": 391.82,
+   "end": 395.66
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Oh nein. Und am Samstag?",
+   "ar": "أوه لا. ويوم السبت؟",
+   "start": 396.01,
+   "end": 398.73
+  },
+  {
+   "n": 102,
+   "speaker": "Jonas",
+   "en": "Am Samstag wird es schön und warm.",
+   "ar": "يوم السبت سيكون الجو جميلاً ودافئاً.",
+   "start": 399.08,
+   "end": 402.12
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Dann fahren wir am Samstag.",
+   "ar": "إذن سنذهب يوم السبت.",
+   "start": 402.47,
+   "end": 404.79
+  },
+  {
+   "n": 104,
+   "speaker": "Jonas",
+   "en": "Dürfen wir mitkommen? Meine Frau liebt das Wasser.",
+   "ar": "هل يمكننا أن نأتي معكم؟ زوجتي تحب الماء.",
+   "start": 405.14,
+   "end": 408.62
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Natürlich! Um wie viel Uhr fahrt ihr?",
+   "ar": "بالطبع! في أي ساعة ستذهبون؟",
+   "start": 408.97,
+   "end": 412.25
+  },
+  {
+   "n": 106,
+   "speaker": "Jonas",
+   "en": "Um halb neun. Ist das zu früh?",
+   "ar": "في الثامنة والنصف. هل هذا مبكر جداً؟",
+   "start": 412.6,
+   "end": 416.04
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Nein, das ist gut.",
+   "ar": "لا، هذا جيد.",
+   "start": 416.39,
+   "end": 418.27
+  },
+  {
+   "n": 108,
+   "speaker": "Jonas",
+   "en": "Was bringen wir mit?",
+   "ar": "ماذا نحضر معنا؟",
+   "start": 418.62,
+   "end": 420.22
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Bringt bitte Getränke mit. Ich mache Sandwiches.",
+   "ar": "أحضروا مشروبات، من فضلكم. سأعدّ الساندويتشات.",
+   "start": 420.57,
+   "end": 424.33
+  },
+  {
+   "n": 110,
+   "speaker": "Jonas",
+   "en": "Perfekt. Meine Frau macht ihren Tee mit Minze.",
+   "ar": "ممتاز. زوجتي تعدّ شايها بالنعناع.",
+   "start": 424.68,
+   "end": 429.04
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Sehr gut.",
+   "ar": "جيد جداً.",
+   "start": 429.39,
+   "end": 430.71
+  },
+  {
+   "n": 112,
+   "speaker": "Jonas",
+   "en": "Schau mal, der Himmel wird dunkel.",
+   "ar": "انظري، السماء تصبح داكنة.",
+   "start": 431.06,
+   "end": 433.62
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Wir gehen schnell hinein. Ich habe keinen Regenschirm.",
+   "ar": "سندخل بسرعة. ليس لديّ مظلّة.",
+   "start": 433.97,
+   "end": 438.05
+  },
+  {
+   "n": 114,
+   "speaker": "Jonas",
+   "en": "Komm, trink noch einen Tee bei uns, bis der Regen aufhört.",
+   "ar": "تعالي واشربي شاياً عندنا حتى يتوقف المطر.",
+   "start": 438.4,
+   "end": 442.68
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Danke, sehr gern.",
+   "ar": "شكراً، بكل سرور.",
+   "start": 443.03,
+   "end": 444.99
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Hören wir die Schlüsselsätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. لنستمع مرة أخرى إلى الجمل الأساسية.",
+   "start": 445.99,
+   "end": 450.39
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Was machst du am Wochenende?",
+   "ar": "ماذا تفعل في نهاية الأسبوع؟",
+   "start": 450.74,
+   "end": 453.14
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Wir fahren ans Wasser.",
+   "ar": "سنذهب إلى الماء.",
+   "start": 453.49,
+   "end": 455.61
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Hast du die Wettervorhersage gehört?",
+   "ar": "هل سمعت نشرة الطقس؟",
+   "start": 455.96,
+   "end": 458.64
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Am Freitag gibt es Wind.",
+   "ar": "يوم الجمعة ستكون هناك ريح.",
+   "start": 458.99,
+   "end": 461.27
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Dürfen wir mitkommen?",
+   "ar": "هل يمكننا أن نأتي معكم؟",
+   "start": 461.62,
+   "end": 463.42
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Ich habe keinen Regenschirm.",
+   "ar": "ليس لديّ مظلّة.",
+   "start": 463.77,
+   "end": 466.25
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "«ans» und «am»: ans Wasser, am Samstag.",
+   "ar": "«ans» و«am»: «ans Wasser»، «am Samstag».",
+   "start": 466.6,
+   "end": 471.8
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "«dürfen»: Dürfen wir mitkommen? Ja, ihr dürft mitkommen.",
+   "ar": "«dürfen»: هل يمكننا أن نأتي؟ نعم، يمكنكم أن تأتوا.",
+   "start": 472.15,
+   "end": 477.83
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "«es gibt» mit Wetter: Es gibt Wind. Es gibt Regen.",
+   "ar": "«es gibt» مع الطقس: هناك ريح. هناك مطر.",
+   "start": 478.18,
+   "end": 483.94
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Jetzt die Übung. Zuerst zehn Wörter, dann vier Fragen, dann acht Sätze zum Nachsprechen.",
+   "ar": "الآن التدريب. أولاً عشر كلمات، ثم أربعة أسئلة، ثم ثماني جمل نكرّرها.",
+   "start": 484.94,
+   "end": 493.82
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Eins: der Nachbar. Mein Nachbar heißt Jonas und wohnt im zweiten Stock. Sprechen Sie nach: der Nachbar.",
+   "ar": "واحد: الجار. جاري اسمه يوناس ويسكن في الطابق الثاني. كرّروا: الجار.",
+   "start": 494.17,
+   "end": 503.81
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Zwei: das Haus. Das Haus ist alt, aber sauber. Sprechen Sie nach: das Haus.",
+   "ar": "اثنان: البناية. البناية قديمة، لكنها نظيفة. كرّروا: البناية.",
+   "start": 504.16,
+   "end": 512.84
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Drei: der Stock. Anna wohnt im dritten Stock, Wohnung acht. Sprechen Sie nach: der Stock.",
+   "ar": "ثلاثة: الطابق. آنا تسكن في الطابق الثالث، الشقة رقم ثمانية. كرّروا: الطابق.",
+   "start": 513.19,
+   "end": 522.67
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Vier: die Wohnung. Unsere Wohnung hat zwei Zimmer und eine kleine Küche. Sprechen Sie nach: die Wohnung.",
+   "ar": "أربعة: الشقة. شقتنا فيها غرفتان ومطبخ صغير. كرّروا: الشقة.",
+   "start": 523.02,
+   "end": 532.9
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Fünf: die Schule. Die Schule ist hinter der Kirche, fünf Minuten zu Fuß. Sprechen Sie nach: die Schule.",
+   "ar": "خمسة: المدرسة. المدرسة خلف الكنيسة، على خمس دقائق سيراً على الأقدام. كرّروا: المدرسة.",
+   "start": 533.25,
+   "end": 542.69
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Sechs: der Supermarkt. Der Supermarkt ist gegenüber vom Park. Sprechen Sie nach: der Supermarkt.",
+   "ar": "ستة: السوق الكبير. السوق الكبير مقابل الحديقة. كرّروا: السوق الكبير.",
+   "start": 543.04,
+   "end": 551.76
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Sieben: die Apotheke. Anna arbeitet in einer Apotheke. Sprechen Sie nach: die Apotheke.",
+   "ar": "سبعة: الصيدلية. آنا تعمل في صيدلية. كرّروا: الصيدلية.",
+   "start": 552.11,
+   "end": 561.27
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Acht: die U-Bahn. Jonas nimmt die U-Bahn zur Arbeit. Sprechen Sie nach: die U-Bahn.",
+   "ar": "ثمانية: المترو. يوناس يستقلّ المترو إلى العمل. كرّروا: المترو.",
+   "start": 561.62,
+   "end": 571.18
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Neun: der Lehrer. Jonas ist Lehrer an einer Schule. Sprechen Sie nach: der Lehrer.",
+   "ar": "تسعة: الأستاذ. يوناس أستاذ في مدرسة. كرّروا: الأستاذ.",
+   "start": 571.53,
+   "end": 579.69
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Zehn: die Arbeit. Anna fährt mit der U-Bahn zur Arbeit. Sprechen Sie nach: die Arbeit.",
+   "ar": "عشرة: العمل. آنا تذهب إلى العمل بالمترو. كرّروا: العمل.",
+   "start": 580.04,
+   "end": 588.8
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Gut. Jetzt vier Fragen. Ich höre die Frage, ich antworte laut, dann höre ich die Antwort. Sie haben vier Sekunden.",
+   "ar": "حسناً. الآن أربعة أسئلة. أسمع السؤال، وأجيب بصوت عالٍ، ثم أسمع الجواب. لديكم أربع ثوانٍ.",
+   "start": 589.8,
+   "end": 599.68
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Wie heißt die neue Nachbarin? Ihre Runde.",
+   "ar": "ما اسم الجارة الجديدة؟ دوركم.",
+   "start": 600.03,
+   "end": 603.43
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Sie heißt Anna.",
+   "ar": "اسمها آنا.",
+   "start": 609.11,
+   "end": 610.79
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "In welchem Stock wohnt sie? Ihre Runde.",
+   "ar": "في أي طابق تسكن؟ دوركم.",
+   "start": 611.14,
+   "end": 614.46
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Im dritten Stock.",
+   "ar": "في الطابق الثالث.",
+   "start": 620.14,
+   "end": 621.74
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Wo arbeitet Anna? Ihre Runde.",
+   "ar": "أين تعمل آنا؟ دوركم.",
+   "start": 622.09,
+   "end": 625.77
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "In einer Apotheke.",
+   "ar": "في صيدلية.",
+   "start": 631.45,
+   "end": 633.61
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Wie fährt Jonas zur Arbeit? Ihre Runde.",
+   "ar": "كيف يذهب يوناس إلى العمل؟ دوركم.",
+   "start": 633.96,
+   "end": 637.56
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Mit der U-Bahn.",
+   "ar": "بالمترو.",
+   "start": 643.24,
+   "end": 644.88
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Hören wir die vier Antworten noch einmal, ohne Pause.",
+   "ar": "لنستمع مرة أخرى إلى الأجوبة الأربعة، دون توقّف.",
+   "start": 645.88,
+   "end": 649.72
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Sie heißt Anna.",
+   "ar": "اسمها آنا.",
+   "start": 650.07,
+   "end": 651.87
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Im dritten Stock.",
+   "ar": "في الطابق الثالث.",
+   "start": 652.22,
+   "end": 654.18
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "In einer Apotheke.",
+   "ar": "في صيدلية.",
+   "start": 654.53,
+   "end": 656.53
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Mit der U-Bahn.",
+   "ar": "بالمترو.",
+   "start": 656.88,
+   "end": 658.68
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Jetzt ein kleines Gespräch. Hören Sie, dann sprechen Sie jeden Satz nach.",
+   "ar": "الآن حوار صغير. استمعوا، ثم كرّروا كل جملة.",
+   "start": 659.68,
+   "end": 665.6
+  },
+  {
+   "n": 152,
+   "speaker": "Jonas",
+   "en": "Hallo! Sind Sie die neue Nachbarin?",
+   "ar": "مرحباً! هل أنت الجارة الجديدة؟",
+   "start": 665.95,
+   "end": 669.43
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Ja, ich bin neu hier.",
+   "ar": "نعم، أنا جديدة هنا.",
+   "start": 669.78,
+   "end": 671.94
+  },
+  {
+   "n": 154,
+   "speaker": "Jonas",
+   "en": "In welchem Stock wohnen Sie?",
+   "ar": "في أي طابق تسكنين؟",
+   "start": 672.29,
+   "end": 674.81
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Im dritten Stock, Wohnung acht.",
+   "ar": "في الطابق الثالث، الشقة رقم ثمانية.",
+   "start": 675.16,
+   "end": 678.04
+  },
+  {
+   "n": 156,
+   "speaker": "Jonas",
+   "en": "Haben Sie Kinder?",
+   "ar": "هل لديك أطفال؟",
+   "start": 678.39,
+   "end": 679.79
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Ja, zwei Kinder: einen Sohn und eine Tochter.",
+   "ar": "نعم، طفلان: ابن وابنة.",
+   "start": 680.14,
+   "end": 684.42
+  },
+  {
+   "n": 158,
+   "speaker": "Jonas",
+   "en": "Es gibt eine Schule in der Nähe.",
+   "ar": "هناك مدرسة قريبة من هنا.",
+   "start": 684.77,
+   "end": 687.21
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Perfekt, vielen Dank!",
+   "ar": "ممتاز، شكراً جزيلاً!",
+   "start": 687.56,
+   "end": 689.64
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Noch einmal, etwas schneller.",
+   "ar": "مرة أخرى، أسرع قليلاً.",
+   "start": 690.64,
+   "end": 692.88
+  },
+  {
+   "n": 161,
+   "speaker": "Jonas",
+   "en": "Hallo! Sind Sie die neue Nachbarin?",
+   "ar": "مرحباً! هل أنت الجارة الجديدة؟",
+   "start": 693.23,
+   "end": 696.47
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Ja, ich bin neu hier.",
+   "ar": "نعم، أنا جديدة هنا.",
+   "start": 696.82,
+   "end": 698.82
+  },
+  {
+   "n": 163,
+   "speaker": "Jonas",
+   "en": "In welchem Stock wohnen Sie?",
+   "ar": "في أي طابق تسكنين؟",
+   "start": 699.17,
+   "end": 701.45
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Im dritten Stock, Wohnung acht.",
+   "ar": "في الطابق الثالث، الشقة رقم ثمانية.",
+   "start": 701.8,
+   "end": 704.68
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und die Antwort nach jeder Frage.",
+   "ar": "مراجعة سريعة. أربعة أسئلة عن القصة، والجواب بعد كل سؤال.",
+   "start": 705.68,
+   "end": 712.32
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Wo wohnt Anna? Ihre Runde.",
+   "ar": "أين تسكن آنا؟ دوركم.",
+   "start": 712.67,
+   "end": 715.63
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Im Haus Nummer zwölf.",
+   "ar": "في البناية رقم اثنا عشر.",
+   "start": 721.31,
+   "end": 723.91
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Was ist Jonas von Beruf? Ihre Runde.",
+   "ar": "ما مهنة يوناس؟ دوركم.",
+   "start": 724.26,
+   "end": 728.02
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Er ist Lehrer.",
+   "ar": "هو أستاذ.",
+   "start": 733.7,
+   "end": 735.54
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Wie viele Kinder hat Anna? Ihre Runde.",
+   "ar": "كم طفلاً لدى آنا؟ دوركم.",
+   "start": 735.89,
+   "end": 740.13
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Zwei: einen Sohn und eine Tochter.",
+   "ar": "اثنان: ابن وابنة.",
+   "start": 745.81,
+   "end": 749.53
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Was machen sie am Samstag? Ihre Runde.",
+   "ar": "ماذا سيفعلون يوم السبت؟ دوركم.",
+   "start": 749.88,
+   "end": 753.72
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Sie fahren ans Wasser.",
+   "ar": "سيذهبون إلى الماء.",
+   "start": 759.4,
+   "end": 761.4
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: die Frage mit «gibt es». Hören Sie den Unterschied.",
+   "ar": "نقطة أخيرة: السؤال بعبارة «gibt es». استمعوا إلى الفرق.",
+   "start": 762.4,
+   "end": 767.48
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Gibt es hier eine Schule?",
+   "ar": "هل توجد مدرسة هنا؟",
+   "start": 767.83,
+   "end": 770.11
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Gibt es hier einen Supermarkt?",
+   "ar": "هل يوجد سوق كبير هنا؟",
+   "start": 770.46,
+   "end": 772.7
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "«Es gibt» steht immer mit dem Akkusativ: es gibt einen Supermarkt, es gibt eine Schule.",
+   "ar": "«es gibt» يأتي دائماً مع حالة النصب: «es gibt einen Supermarkt»، «es gibt eine Schule».",
+   "start": 773.05,
+   "end": 780.89
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprechen Sie nach, ohne zu lesen.",
+   "ar": "ثماني جمل للنهاية. كرّروا بعدي، دون قراءة.",
+   "start": 781.89,
+   "end": 787.01
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Ich bin neu in diesem Haus.",
+   "ar": "أنا جديدة في هذه البناية.",
+   "start": 787.36,
+   "end": 789.96
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Wir sind Nachbarn, ich und meine Familie.",
+   "ar": "نحن جيران، أنا وعائلتي.",
+   "start": 790.31,
+   "end": 793.91
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Es gibt einen Supermarkt in der Nähe.",
+   "ar": "هناك سوق كبير قريب من هنا.",
+   "start": 794.26,
+   "end": 797.1
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Ich arbeite in einer Apotheke neben dem Krankenhaus.",
+   "ar": "أعمل في صيدلية قرب المستشفى.",
+   "start": 797.45,
+   "end": 801.57
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Ich nehme die U-Bahn um halb acht.",
+   "ar": "أستقلّ المترو في السابعة والنصف.",
+   "start": 801.92,
+   "end": 805.04
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Mein Sohn ist fünf und meine Tochter ist drei.",
+   "ar": "ابني في الخامسة وابنتي في الثالثة.",
+   "start": 805.39,
+   "end": 809.39
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Die Gegend hat alles, was wir brauchen.",
+   "ar": "في الحي كل ما نحتاجه.",
+   "start": 809.74,
+   "end": 812.22
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Es war schön, Sie kennenzulernen.",
+   "ar": "كان من دواعي سروري لقاؤكم.",
+   "start": 812.57,
+   "end": 814.65
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze über Nachbarn.",
+   "ar": "آخر تدريب: ست جمل عن الجيران.",
+   "start": 815.65,
+   "end": 819.61
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Mein Nachbar ist sehr freundlich.",
+   "ar": "جاري لطيف جداً.",
+   "start": 819.96,
+   "end": 822.48
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Die Nachbarn teilen die Neuigkeiten.",
+   "ar": "الجيران يتبادلون الأخبار.",
+   "start": 822.83,
+   "end": 825.67
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Ich sage es ihm, er wird sich freuen.",
+   "ar": "سأخبره، وسيكون سعيداً.",
+   "start": 826.02,
+   "end": 828.9
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Die Welt ist klein, weißt du.",
+   "ar": "العالم صغير، كما تعلمون.",
+   "start": 829.25,
+   "end": 831.77
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Ich wohne seit einer Woche hier.",
+   "ar": "أسكن هنا منذ أسبوع.",
+   "start": 832.12,
+   "end": 834.6
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Willkommen im Haus, Anna.",
+   "ar": "أهلاً بك في البناية يا آنا.",
+   "start": 834.95,
+   "end": 836.91
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Jetzt ist Zeit für die Wiederholung. Zehn wichtige Sätze aus der Geschichte von heute.",
+   "ar": "الآن وقت المراجعة. عشر جمل أساسية من قصة اليوم.",
+   "start": 837.91,
+   "end": 844.19
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Ich sage jeden Satz zweimal. Beim zweiten Mal sprechen Sie mit.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية قولوها معي.",
+   "start": 844.54,
+   "end": 849.7
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich bin neu hier.",
+   "ar": "رقم واحد. أنا جديدة هنا.",
+   "start": 850.05,
+   "end": 852.89
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bin neu hier. Ihre Runde.",
+   "ar": "مرة أخرى: أنا جديدة هنا. دوركم.",
+   "start": 853.24,
+   "end": 857.32
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Ich wohne im dritten Stock.",
+   "ar": "رقم اثنان. أسكن في الطابق الثالث.",
+   "start": 863.0,
+   "end": 867.08
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich wohne im dritten Stock. Ihre Runde.",
+   "ar": "مرة أخرى: أسكن في الطابق الثالث. دوركم.",
+   "start": 867.43,
+   "end": 873.03
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Nummer drei. Wir sind Nachbarn.",
+   "ar": "رقم ثلاثة. نحن جيران.",
+   "start": 878.71,
+   "end": 881.91
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wir sind Nachbarn. Ihre Runde.",
+   "ar": "مرة أخرى: نحن جيران. دوركم.",
+   "start": 882.26,
+   "end": 887.42
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Nummer vier. Gibt es hier eine Schule?",
+   "ar": "رقم أربعة. هل توجد مدرسة هنا؟",
+   "start": 893.1,
+   "end": 896.5
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Noch einmal: Gibt es hier eine Schule? Ihre Runde.",
+   "ar": "مرة أخرى: هل توجد مدرسة هنا؟ دوركم.",
+   "start": 896.85,
+   "end": 901.57
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Die Schule ist hinter der Kirche.",
+   "ar": "رقم خمسة. المدرسة خلف الكنيسة.",
+   "start": 907.25,
+   "end": 912.05
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Schule ist hinter der Kirche. Ihre Runde.",
+   "ar": "مرة أخرى: المدرسة خلف الكنيسة. دوركم.",
+   "start": 912.4,
+   "end": 918.36
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Ich arbeite in einer Apotheke.",
+   "ar": "رقم ستة. أعمل في صيدلية.",
+   "start": 924.04,
+   "end": 928.08
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich arbeite in einer Apotheke. Ihre Runde.",
+   "ar": "مرة أخرى: أعمل في صيدلية. دوركم.",
+   "start": 928.43,
+   "end": 933.79
+  },
+  {
+   "n": 208,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Ich nehme die U-Bahn.",
+   "ar": "رقم سبعة. أستقلّ المترو.",
+   "start": 939.47,
+   "end": 942.99
+  },
+  {
+   "n": 209,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich nehme die U-Bahn. Ihre Runde.",
+   "ar": "مرة أخرى: أستقلّ المترو. دوركم.",
+   "start": 943.34,
+   "end": 948.62
+  },
+  {
+   "n": 210,
+   "speaker": "Anna",
+   "en": "Nummer acht. Wir fahren am Samstag ans Wasser.",
+   "ar": "رقم ثمانية. سنذهب يوم السبت إلى الماء.",
+   "start": 954.3,
+   "end": 958.54
+  },
+  {
+   "n": 211,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wir fahren am Samstag ans Wasser. Ihre Runde.",
+   "ar": "مرة أخرى: سنذهب يوم السبت إلى الماء. دوركم.",
+   "start": 958.89,
+   "end": 964.65
+  },
+  {
+   "n": 212,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ich habe zwei Kinder.",
+   "ar": "رقم تسعة. لديّ طفلان.",
+   "start": 970.33,
+   "end": 973.41
+  },
+  {
+   "n": 213,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe zwei Kinder. Ihre Runde.",
+   "ar": "مرة أخرى: لديّ طفلان. دوركم.",
+   "start": 973.76,
+   "end": 978.56
+  },
+  {
+   "n": 214,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Es war schön, Sie kennenzulernen.",
+   "ar": "رقم عشرة. كان من دواعي سروري لقاؤكم.",
+   "start": 984.24,
+   "end": 987.92
+  },
+  {
+   "n": 215,
+   "speaker": "Anna",
+   "en": "Noch einmal: Es war schön, Sie kennenzulernen. Ihre Runde.",
+   "ar": "مرة أخرى: كان من دواعي سروري لقاؤكم. دوركم.",
+   "start": 988.27,
+   "end": 993.71
+  },
+  {
+   "n": 216,
+   "speaker": "Anna",
+   "en": "Das sind Ihre Hausaufgaben für heute.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 994.71,
+   "end": 997.51
+  },
+  {
+   "n": 217,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreiben Sie drei Sätze über Ihr Haus.",
+   "ar": "الواجب الأول: اكتبوا ثلاث جمل عن بنايتكم.",
+   "start": 997.86,
+   "end": 1002.7
+  },
+  {
+   "n": 218,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: fragen Sie einen Nachbarn mit «gibt es».",
+   "ar": "الواجب الثاني: اسألوا أحد الجيران بعبارة «gibt es».",
+   "start": 1003.05,
+   "end": 1008.33
+  },
+  {
+   "n": 219,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: erzählen Sie von Ihrer Familie.",
+   "ar": "الواجب الثالث: تحدّثوا عن عائلتكم.",
+   "start": 1008.68,
+   "end": 1012.92
+  },
+  {
+   "n": 220,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: üben Sie die Zahlen von eins bis zehn.",
+   "ar": "الواجب الرابع: تدرّبوا على الأرقام من واحد إلى عشرة.",
+   "start": 1013.27,
+   "end": 1019.03
+  },
+  {
+   "n": 221,
+   "speaker": "Anna",
+   "en": "Sprechen Sie Ihre Sätze heute dreimal laut. Laut ist das Geheimnis.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي هو السر.",
+   "start": 1019.38,
+   "end": 1024.62
+  },
+  {
+   "n": 222,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hören Sie die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة مرة أخرى غداً.",
+   "start": 1024.97,
+   "end": 1030.41
+  },
+  {
+   "n": 223,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge kaufen Anna und Jonas Möbel für die Wohnung.",
+   "ar": "في الحلقة القادمة، تشتري آنا ويوناس أثاثاً للشقة.",
+   "start": 1030.76,
+   "end": 1036.04
+  },
+  {
+   "n": 224,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil Ihrer Reise mit Ihren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 1036.39,
+   "end": 1041.43
+  },
+  {
+   "n": 225,
+   "speaker": "Anna",
+   "en": "Sehen Sie Ihr Video jeden Tag, lernen Sie Ihre Sätze und hören Sie den Podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 1041.78,
+   "end": 1047.9
+  },
+  {
+   "n": 226,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werden Sie Deutsch sprechen.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 1048.25,
+   "end": 1053.21
+  },
+  {
+   "n": 227,
+   "speaker": "Anna",
+   "en": "Danke, dass Sie «Deutsch Einfach» gehört haben, Niveau A1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الأول.",
+   "start": 1053.56,
+   "end": 1058.8
+  },
+  {
+   "n": 228,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسام، وإلى لقاء قريب.",
+   "start": 1059.15,
+   "end": 1063.19
+  },
+  {
+   "n": 229,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 1063.54,
+   "end": 1069.1
+  },
+  {
+   "n": 230,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 1069.45,
+   "end": 1073.53
+  },
+  {
+   "n": 231,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة على «دويتش أينفاخ».",
+   "start": 1073.88,
+   "end": 1077.28
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 231,
+  "ver": "b5bce400",
+  "prefix": "de-a1-ep01"
+ }
+}

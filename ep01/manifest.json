@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep01",
+ "order": 1,
+ "level": "A1",
+ "language": "de",
+ "titleFr": "Neue Nachbarn",
+ "titleAr": "الجيران الجدد",
+ "durationSeconds": 1077.28,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24476136,
+   "sha256": "bfce5658197fd039f690d03b1bc00373ca79558b7c3be761cf9bdc2136c17b30"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 17239579,
+   "sha256": "94d79e3fc3ee0a094c6a382d9f47b6a68e1333e46d3b8660f86605db597cef6f"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13799182,
+   "sha256": "08b053ede99c6709a476d044072058ca1df7c1d4cb3b528e3712f399df897b08"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 231,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 231,
+  "ver": "b5bce400",
+  "prefix": "de-a1-ep01"
+ },
+ "arVtt": "ep01.ar.vtt",
+ "arVttBytes": 21988,
+ "arVttSha256": "ebee895e5435a5eee6b1187f2b873a376f7b063dcb8077b5c5af2550ae6a5533",
+ "arabicLatinLines": []
+}
