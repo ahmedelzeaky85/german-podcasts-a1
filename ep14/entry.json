@@ -1,0 +1,1490 @@
+{
+ "id": "de-a1-ep14",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 14,
+ "titleEn": "Meine Familie",
+ "titleAr": "عائلتي",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 919.9,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen bei «Deutsch Einfach», Niveau A1, Folge vierzehn.",
+   "ar": "أهلاً بكم في «دويتش أينفاخ»، المستوى المبتدئ الأول، الحلقة الرابعة عشرة.",
+   "start": 0.0,
+   "end": 5.88
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Heute erzähle ich von meiner Familie. Sie wohnt weit weg, aber wir sprechen jeden Tag.",
+   "ar": "اليوم أحكي عن عائلتي. إنها تسكن بعيداً، لكننا نتحدث كل يوم.",
+   "start": 6.23,
+   "end": 12.91
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Wir benutzen einfache Wörter: die Eltern, die Geschwister, die Kinder und das Haus.",
+   "ar": "سنستخدم كلمات بسيطة: الوالدان، والأخوة، والأطفال، والبيت.",
+   "start": 13.26,
+   "end": 21.62
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Hört zu und sprecht laut nach.",
+   "ar": "استمعوا وكرّروا بصوت عالٍ.",
+   "start": 21.97,
+   "end": 24.97
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Bist du bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 25.32,
+   "end": 27.72
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Meine Familie ist nicht groß. Wir sind sechs Personen.",
+   "ar": "عائلتي ليست كبيرة. نحن ستة أشخاص.",
+   "start": 28.72,
+   "end": 32.92
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Mein Vater heißt Ahmed. Er ist zweiundsechzig Jahre alt.",
+   "ar": "أبي اسمه أحمد. عمره اثنتان وستون سنة.",
+   "start": 33.27,
+   "end": 38.47
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Er war Lehrer. Jetzt ist er zu Hause und arbeitet im Garten.",
+   "ar": "كان معلّماً. الآن هو في البيت ويعمل في الحديقة.",
+   "start": 38.82,
+   "end": 43.98
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Meine Mutter heißt Salma. Sie ist sechzig.",
+   "ar": "أمي اسمها سلمى. عمرها ستون.",
+   "start": 44.33,
+   "end": 47.93
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Sie kocht sehr gut. Ihre Suppe ist die beste der Welt.",
+   "ar": "تطبخ جيداً جداً. شوربتها هي الأفضل في العالم.",
+   "start": 48.28,
+   "end": 53.16
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Ich habe zwei Brüder und eine Schwester.",
+   "ar": "عندي أخوان وأخت.",
+   "start": 53.51,
+   "end": 57.15
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Mein Bruder Omar ist älter. Er ist Arzt in Kairo.",
+   "ar": "أخي عمر أكبر. إنه طبيب في القاهرة.",
+   "start": 57.5,
+   "end": 62.26
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Mein Bruder Youssef ist jünger. Er studiert noch.",
+   "ar": "أخي يوسف أصغر. ما زال يدرس.",
+   "start": 62.61,
+   "end": 65.85
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Meine Schwester Nour ist verheiratet. Sie hat zwei Kinder.",
+   "ar": "أختي نور متزوجة. عندها طفلان.",
+   "start": 66.2,
+   "end": 70.92
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Die Kinder heißen Lina und Adam. Lina ist sechs, Adam ist drei.",
+   "ar": "الطفلان اسمهما لينا وآدم. لينا ست سنوات، وآدم ثلاث.",
+   "start": 71.27,
+   "end": 77.71
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Meine Großmutter lebt auch bei uns. Sie ist fünfundachtzig.",
+   "ar": "جدتي تعيش معنا أيضاً. عمرها خمس وثمانون.",
+   "start": 78.06,
+   "end": 83.02
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Sie sitzt am Fenster und trinkt Tee. Sie erzählt viele Geschichten.",
+   "ar": "تجلس عند النافذة وتشرب الشاي. تحكي قصصاً كثيرة.",
+   "start": 83.37,
+   "end": 88.69
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Das ist meine Familie. Jetzt wiederholen wir die Sätze.",
+   "ar": "هذه عائلتي. الآن نكرّر الجمل.",
+   "start": 89.04,
+   "end": 94.04
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Meine Familie ist nicht groß.",
+   "ar": "عائلتي ليست كبيرة.",
+   "start": 94.39,
+   "end": 97.43
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Mein Vater heißt Ahmed. Er war Lehrer.",
+   "ar": "أبي اسمه أحمد. كان معلّماً.",
+   "start": 97.78,
+   "end": 101.54
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Meine Mutter heißt Salma. Sie kocht sehr gut.",
+   "ar": "أمي اسمها سلمى. تطبخ جيداً جداً.",
+   "start": 101.89,
+   "end": 105.93
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Ich habe zwei Brüder und eine Schwester.",
+   "ar": "عندي أخوان وأخت.",
+   "start": 106.28,
+   "end": 109.64
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Meine Schwester hat zwei Kinder.",
+   "ar": "أختي عندها طفلان.",
+   "start": 109.99,
+   "end": 112.75
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Meine Großmutter lebt bei uns.",
+   "ar": "جدتي تعيش معنا.",
+   "start": 113.1,
+   "end": 115.78
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Sie ist fünfundachtzig Jahre alt.",
+   "ar": "عمرها خمس وثمانون سنة.",
+   "start": 116.13,
+   "end": 119.13
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Zweiter Teil: das Haus meiner Eltern.",
+   "ar": "الجزء الثاني: بيت والديّ.",
+   "start": 120.13,
+   "end": 123.57
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Das Haus ist alt und nicht sehr groß. Es hat zwei Stockwerke.",
+   "ar": "البيت قديم وليس كبيراً جداً. له طابقان.",
+   "start": 123.92,
+   "end": 129.88
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Unten ist die Küche, das Wohnzimmer und ein Bad.",
+   "ar": "في الأسفل المطبخ وغرفة المعيشة وحمام.",
+   "start": 130.23,
+   "end": 134.31
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Oben sind drei Schlafzimmer. Mein Zimmer ist klein und blau.",
+   "ar": "في الأعلى ثلاث غرف نوم. غرفتي صغيرة وزرقاء.",
+   "start": 134.66,
+   "end": 139.86
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Vor dem Haus ist ein kleiner Garten. Dort sind Tomaten und Kräuter.",
+   "ar": "أمام البيت حديقة صغيرة. فيها طماطم وأعشاب.",
+   "start": 140.21,
+   "end": 146.85
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Mein Vater arbeitet jeden Morgen im Garten. Er ist gern draußen.",
+   "ar": "أبي يعمل كل صباح في الحديقة. يحب أن يكون في الخارج.",
+   "start": 147.2,
+   "end": 152.88
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Auf dem Dach schläft manchmal eine Katze. Sie heißt Simba.",
+   "ar": "على السطح تنام أحياناً قطة. اسمها سيمبا.",
+   "start": 153.23,
+   "end": 158.15
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Die Küche ist das wichtigste Zimmer. Alle sitzen dort.",
+   "ar": "المطبخ هو أهم غرفة. الجميع يجلسون هناك.",
+   "start": 158.5,
+   "end": 162.7
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Am Freitag essen wir zusammen. Dann kocht meine Mutter Reis mit Fleisch.",
+   "ar": "يوم الجمعة نأكل معاً. حينها تطبخ أمي أرزاً مع لحم.",
+   "start": 163.05,
+   "end": 169.29
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Nach dem Essen trinken wir Tee und sprechen lange.",
+   "ar": "بعد الأكل نشرب الشاي ونتحدث طويلاً.",
+   "start": 169.64,
+   "end": 174.4
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Das Haus ist nicht neu, aber es ist warm. Ich liebe es.",
+   "ar": "البيت ليس جديداً، لكنه دافئ. أحبه.",
+   "start": 174.75,
+   "end": 179.35
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Und Sie? Wie ist Ihr Haus? Ihre Runde.",
+   "ar": "وأنتم؟ كيف بيتكم؟ دوركم.",
+   "start": 179.7,
+   "end": 183.5
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Sagen Sie: Mein Haus ist klein.",
+   "ar": "قولوا: بيتي صغير.",
+   "start": 189.18,
+   "end": 191.82
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Noch einmal: Mein Haus ist klein. Ihre Runde.",
+   "ar": "مرة أخرى: بيتي صغير. دوركم.",
+   "start": 192.17,
+   "end": 197.17
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Sehr gut. Jetzt der dritte Teil.",
+   "ar": "جيد جداً. الآن الجزء الثالث.",
+   "start": 202.85,
+   "end": 205.53
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Das Haus hat zwei Stockwerke.",
+   "ar": "البيت له طابقان.",
+   "start": 205.88,
+   "end": 208.64
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Unten ist die Küche und das Wohnzimmer.",
+   "ar": "في الأسفل المطبخ وغرفة المعيشة.",
+   "start": 208.99,
+   "end": 212.07
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Vor dem Haus ist ein kleiner Garten.",
+   "ar": "أمام البيت حديقة صغيرة.",
+   "start": 212.42,
+   "end": 215.82
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Die Küche ist das wichtigste Zimmer.",
+   "ar": "المطبخ هو أهم غرفة.",
+   "start": 216.17,
+   "end": 218.85
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Am Freitag essen wir zusammen.",
+   "ar": "يوم الجمعة نأكل معاً.",
+   "start": 219.2,
+   "end": 222.0
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Das Haus ist alt, aber warm.",
+   "ar": "البيت قديم، لكنه دافئ.",
+   "start": 222.35,
+   "end": 225.43
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Mein Haus ist klein.",
+   "ar": "بيتي صغير.",
+   "start": 225.78,
+   "end": 227.94
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Dritter Teil: der Kontakt mit der Familie.",
+   "ar": "الجزء الثالث: التواصل مع العائلة.",
+   "start": 228.94,
+   "end": 232.7
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Meine Familie wohnt in Ägypten. Das ist weit weg.",
+   "ar": "عائلتي تسكن في مصر. هذا بعيد.",
+   "start": 233.05,
+   "end": 237.53
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Ich telefoniere jeden Tag mit meiner Mutter. Am Abend, um neun Uhr.",
+   "ar": "أتحدث في الهاتف كل يوم مع أمي. في المساء، في التاسعة.",
+   "start": 237.88,
+   "end": 243.64
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Wir sprechen zwanzig Minuten. Sie fragt immer: Hast du gegessen?",
+   "ar": "نتحدث عشرين دقيقة. تسأل دائماً: هل أكلت؟",
+   "start": 243.99,
+   "end": 249.27
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Ich sage: Ja, Mama. Ich habe gegessen.",
+   "ar": "أقول: نعم يا أمي. أكلت.",
+   "start": 249.62,
+   "end": 254.22
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Am Samstag spreche ich mit meiner Schwester. Die Kinder kommen ans Telefon.",
+   "ar": "يوم السبت أتحدث مع أختي. الأطفال يأتون إلى الهاتف.",
+   "start": 254.57,
+   "end": 259.97
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Lina sagt: Tante Anna, wann kommst du?",
+   "ar": "لينا تقول: عمّة آنا، متى ستأتين؟",
+   "start": 260.32,
+   "end": 264.12
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Ich sage: Bald. Ich komme im Sommer.",
+   "ar": "أقول: قريباً. سآتي في الصيف.",
+   "start": 264.47,
+   "end": 268.43
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Wir schicken auch Fotos. Meine Mutter schickt Bilder vom Essen.",
+   "ar": "نرسل أيضاً صوراً. أمي ترسل صوراً للطعام.",
+   "start": 268.78,
+   "end": 273.18
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Ich schicke Bilder von meiner Wohnung und von der Stadt.",
+   "ar": "أرسل صوراً لشقتي وللمدينة.",
+   "start": 273.53,
+   "end": 277.37
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Manchmal sprechen wir mit Video. Dann sehe ich alle.",
+   "ar": "أحياناً نتحدث بالفيديو. حينها أرى الجميع.",
+   "start": 277.72,
+   "end": 281.8
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Das ist wichtig für mich. Ich bin nicht allein.",
+   "ar": "هذا مهم لي. أنا لست وحدي.",
+   "start": 282.15,
+   "end": 285.75
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Und Sie? Wie oft sprechen Sie mit Ihrer Familie? Ihre Runde.",
+   "ar": "وأنتم؟ كم مرة تتحدثون مع عائلتكم؟ دوركم.",
+   "start": 286.1,
+   "end": 291.06
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Sagen Sie: Ich spreche jeden Tag mit meiner Familie.",
+   "ar": "قولوا: أتحدث كل يوم مع عائلتي.",
+   "start": 296.74,
+   "end": 301.3
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich spreche jeden Tag mit meiner Familie. Ihre Runde.",
+   "ar": "مرة أخرى: أتحدث كل يوم مع عائلتي. دوركم.",
+   "start": 301.65,
+   "end": 307.73
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Sehr gut. Jetzt der vierte Teil.",
+   "ar": "جيد جداً. الآن الجزء الرابع.",
+   "start": 313.41,
+   "end": 316.29
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Meine Familie wohnt in Ägypten.",
+   "ar": "عائلتي تسكن في مصر.",
+   "start": 316.64,
+   "end": 319.12
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Ich telefoniere jeden Tag mit meiner Mutter.",
+   "ar": "أتحدث في الهاتف كل يوم مع أمي.",
+   "start": 319.47,
+   "end": 323.07
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Sie fragt immer: Hast du gegessen?",
+   "ar": "تسأل دائماً: هل أكلت؟",
+   "start": 323.42,
+   "end": 326.46
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Die Kinder kommen ans Telefon.",
+   "ar": "الأطفال يأتون إلى الهاتف.",
+   "start": 326.81,
+   "end": 329.25
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Wir schicken auch Fotos.",
+   "ar": "نرسل أيضاً صوراً.",
+   "start": 329.6,
+   "end": 331.36
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Manchmal sprechen wir mit Video.",
+   "ar": "أحياناً نتحدث بالفيديو.",
+   "start": 331.71,
+   "end": 334.27
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Ich bin nicht allein.",
+   "ar": "أنا لست وحدي.",
+   "start": 334.62,
+   "end": 336.38
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Vierter Teil: ein Fest in der Familie.",
+   "ar": "الجزء الرابع: حفل في العائلة.",
+   "start": 337.38,
+   "end": 341.42
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Im Sommer gibt es ein großes Fest. Alle kommen nach Hause.",
+   "ar": "في الصيف هناك حفل كبير. الجميع يعودون إلى البيت.",
+   "start": 341.77,
+   "end": 346.45
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Meine Tanten und Onkel kommen auch. Es sind zwanzig Personen.",
+   "ar": "خالاتي وأعمامي يأتون أيضاً. نحن عشرون شخصاً.",
+   "start": 346.8,
+   "end": 351.36
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Meine Mutter kocht drei Tage vorher. Sie macht Brot und Kuchen.",
+   "ar": "أمي تطبخ قبل ثلاثة أيام. تصنع خبزاً وكعكاً.",
+   "start": 351.71,
+   "end": 357.27
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Die Männer sitzen draußen und sprechen. Die Frauen kochen und lachen.",
+   "ar": "الرجال يجلسون في الخارج ويتحدثون. النساء يطبخن ويضحكن.",
+   "start": 357.62,
+   "end": 363.58
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Die Kinder spielen im Garten. Sie sind laut und glücklich.",
+   "ar": "الأطفال يلعبون في الحديقة. هم صاخبون وسعداء.",
+   "start": 363.93,
+   "end": 369.41
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Ich helfe in der Küche. Ich schneide Gemüse und wasche Teller.",
+   "ar": "أساعد في المطبخ. أقطّع الخضار وأغسل الأطباق.",
+   "start": 369.76,
+   "end": 374.72
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Am Abend essen wir alle zusammen. Der Tisch ist sehr lang.",
+   "ar": "في المساء نأكل جميعاً معاً. الطاولة طويلة جداً.",
+   "start": 375.07,
+   "end": 380.51
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Danach trinken wir Tee und hören Musik. Manchmal tanzen wir.",
+   "ar": "بعد ذلك نشرب الشاي ونسمع الموسيقى. أحياناً نرقص.",
+   "start": 380.86,
+   "end": 385.78
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Meine Großmutter erzählt eine Geschichte von früher.",
+   "ar": "جدتي تحكي قصة من الماضي.",
+   "start": 386.13,
+   "end": 390.05
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Alle hören zu. Auch die Kinder sind still.",
+   "ar": "الجميع يستمعون. حتى الأطفال صامتون.",
+   "start": 390.4,
+   "end": 394.0
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Diese Tage sind die schönsten des Jahres.",
+   "ar": "هذه الأيام هي أجمل أيام السنة.",
+   "start": 394.35,
+   "end": 397.31
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Jetzt fassen wir zusammen.",
+   "ar": "الآن نلخّص.",
+   "start": 397.66,
+   "end": 399.66
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Im Sommer gibt es ein großes Fest.",
+   "ar": "في الصيف هناك حفل كبير.",
+   "start": 400.01,
+   "end": 403.09
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Zwanzig Personen kommen nach Hause.",
+   "ar": "عشرون شخصاً يعودون إلى البيت.",
+   "start": 403.44,
+   "end": 406.52
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Ich helfe in der Küche.",
+   "ar": "أساعد في المطبخ.",
+   "start": 406.87,
+   "end": 408.99
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Der Tisch ist sehr lang.",
+   "ar": "الطاولة طويلة جداً.",
+   "start": 409.34,
+   "end": 411.62
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Alle hören zu.",
+   "ar": "الجميع يستمعون.",
+   "start": 411.97,
+   "end": 413.81
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Noch etwas: meine Kindheit.",
+   "ar": "وشيء آخر: طفولتي.",
+   "start": 414.81,
+   "end": 418.05
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Ich bin in einer kleinen Stadt am Nil aufgewachsen.",
+   "ar": "نشأت في مدينة صغيرة على النيل.",
+   "start": 418.4,
+   "end": 422.64
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Unser Haus war direkt neben der Schule.",
+   "ar": "كان بيتنا مباشرة بجانب المدرسة.",
+   "start": 422.99,
+   "end": 426.39
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Als Kind habe ich viel draußen gespielt.",
+   "ar": "في طفولتي لعبت كثيراً في الخارج.",
+   "start": 426.74,
+   "end": 429.74
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Meine Brüder und ich haben Fußball gespielt. Bis es dunkel war.",
+   "ar": "أنا وأخواني لعبنا كرة القدم. حتى حلول الظلام.",
+   "start": 430.09,
+   "end": 435.41
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Meine Mutter hat uns gerufen: Essen ist fertig!",
+   "ar": "كانت أمي تنادينا: الطعام جاهز!",
+   "start": 435.76,
+   "end": 439.72
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "In der Schule war ich ruhig. Ich habe viel gelesen.",
+   "ar": "في المدرسة كنت هادئة. قرأت كثيراً.",
+   "start": 440.07,
+   "end": 443.75
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Mein Lieblingsfach war Arabisch. Mathematik war schwierig.",
+   "ar": "مادتي المفضلة كانت العربية. الرياضيات كانت صعبة.",
+   "start": 444.1,
+   "end": 448.54
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Als Kind wollte ich Lehrerin werden. Wie mein Vater.",
+   "ar": "في طفولتي أردت أن أصبح معلّمة. مثل أبي.",
+   "start": 448.89,
+   "end": 453.17
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Jetzt bin ich in Deutschland und lerne eine neue Sprache.",
+   "ar": "الآن أنا في ألمانيا وأتعلّم لغة جديدة.",
+   "start": 453.52,
+   "end": 458.32
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Das Leben ist manchmal komisch, oder?",
+   "ar": "الحياة غريبة أحياناً، أليس كذلك؟",
+   "start": 458.67,
+   "end": 461.47
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Das Leben ist manchmal komisch.",
+   "ar": "كرّروا: الحياة غريبة أحياناً.",
+   "start": 461.82,
+   "end": 466.22
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Ich bin in einer kleinen Stadt aufgewachsen.",
+   "ar": "نشأت في مدينة صغيرة.",
+   "start": 466.57,
+   "end": 469.93
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Als Kind habe ich viel draußen gespielt.",
+   "ar": "في طفولتي لعبت كثيراً في الخارج.",
+   "start": 470.28,
+   "end": 473.52
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "In der Schule war ich ruhig.",
+   "ar": "في المدرسة كنت هادئة.",
+   "start": 473.87,
+   "end": 476.03
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Als Kind wollte ich Lehrerin werden.",
+   "ar": "في طفولتي أردت أن أصبح معلّمة.",
+   "start": 476.38,
+   "end": 479.26
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Das Leben ist manchmal komisch.",
+   "ar": "الحياة غريبة أحياناً.",
+   "start": 479.61,
+   "end": 482.05
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Und noch etwas: ein Fest ohne mich.",
+   "ar": "وشيء آخر: حفل بدوني.",
+   "start": 483.05,
+   "end": 486.41
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Letzten Sommer war das Fest, und ich war nicht dort.",
+   "ar": "الصيف الماضي كان الحفل، ولم أكن هناك.",
+   "start": 486.76,
+   "end": 490.48
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Ich war neu in Deutschland. Der Flug war zu teuer.",
+   "ar": "كنت جديدة في ألمانيا. الطيران كان غالياً جداً.",
+   "start": 490.83,
+   "end": 494.95
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Meine Mutter hat mich am Telefon durch das Haus geführt.",
+   "ar": "أمي أخذتني في الهاتف في جولة في البيت.",
+   "start": 495.3,
+   "end": 499.42
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Sie hat gesagt: Hier sind deine Tanten. Sie essen Kuchen.",
+   "ar": "قالت: هنا خالاتك. يأكلن الكعك.",
+   "start": 499.77,
+   "end": 504.89
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Ich habe geweint, aber ich habe gelacht auch.",
+   "ar": "بكيت، لكنني ضحكت أيضاً.",
+   "start": 505.24,
+   "end": 509.48
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Danach haben sie mir ein Video geschickt. Fünf Minuten lang.",
+   "ar": "بعد ذلك أرسلوا لي فيديو. خمس دقائق.",
+   "start": 509.83,
+   "end": 513.95
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Ich habe es zwanzig Mal gesehen. Jedes Mal habe ich geweint.",
+   "ar": "شاهدته عشرين مرة. في كل مرة بكيت.",
+   "start": 514.3,
+   "end": 519.26
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Dieses Jahr fliege ich im Sommer hin. Das Ticket ist schon gekauft.",
+   "ar": "هذا العام سأسافر في الصيف. التذكرة مشتراة بالفعل.",
+   "start": 519.61,
+   "end": 524.57
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Dieses Jahr fliege ich im Sommer nach Hause.",
+   "ar": "كرّروا: هذا العام سأسافر في الصيف إلى بيتي.",
+   "start": 524.92,
+   "end": 530.16
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Letzten Sommer war das Fest, und ich war nicht dort.",
+   "ar": "الصيف الماضي كان الحفل، ولم أكن هناك.",
+   "start": 530.51,
+   "end": 534.11
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Der Flug war zu teuer.",
+   "ar": "الطيران كان غالياً جداً.",
+   "start": 534.46,
+   "end": 536.54
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Sie haben mir ein Video geschickt.",
+   "ar": "أرسلوا لي فيديو.",
+   "start": 536.89,
+   "end": 539.57
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Dieses Jahr fliege ich im Sommer nach Hause.",
+   "ar": "هذا العام سأسافر في الصيف إلى بيتي.",
+   "start": 539.92,
+   "end": 542.92
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Nummer eins. Meine Familie ist nicht groß.",
+   "ar": "رقم واحد. عائلتي ليست كبيرة.",
+   "start": 543.27,
+   "end": 547.95
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Noch einmal: Meine Familie ist nicht groß. Ihre Runde.",
+   "ar": "مرة أخرى: عائلتي ليست كبيرة. دوركم.",
+   "start": 548.3,
+   "end": 554.22
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Mein Vater war Lehrer.",
+   "ar": "رقم اثنان. أبي كان معلّماً.",
+   "start": 559.9,
+   "end": 563.3
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Noch einmal: Mein Vater war Lehrer. Ihre Runde.",
+   "ar": "مرة أخرى: أبي كان معلّماً. دوركم.",
+   "start": 563.65,
+   "end": 568.77
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Nummer drei. Meine Mutter kocht sehr gut.",
+   "ar": "رقم ثلاثة. أمي تطبخ جيداً جداً.",
+   "start": 574.45,
+   "end": 578.61
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Noch einmal: Meine Mutter kocht sehr gut. Ihre Runde.",
+   "ar": "مرة أخرى: أمي تطبخ جيداً جداً. دوركم.",
+   "start": 578.96,
+   "end": 584.32
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Nummer vier. Ich habe zwei Brüder und eine Schwester.",
+   "ar": "رقم أربعة. عندي أخوان وأخت.",
+   "start": 590.0,
+   "end": 595.08
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe zwei Brüder und eine Schwester. Ihre Runde.",
+   "ar": "مرة أخرى: عندي أخوان وأخت. دوركم.",
+   "start": 595.43,
+   "end": 601.91
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Meine Schwester hat zwei Kinder.",
+   "ar": "رقم خمسة. أختي عندها طفلان.",
+   "start": 607.59,
+   "end": 612.27
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Noch einmal: Meine Schwester hat zwei Kinder. Ihre Runde.",
+   "ar": "مرة أخرى: أختي عندها طفلان. دوركم.",
+   "start": 612.62,
+   "end": 618.1
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Meine Großmutter lebt bei uns.",
+   "ar": "رقم ستة. جدتي تعيش معنا.",
+   "start": 623.78,
+   "end": 628.06
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Noch einmal: Meine Großmutter lebt bei uns. Ihre Runde.",
+   "ar": "مرة أخرى: جدتي تعيش معنا. دوركم.",
+   "start": 628.41,
+   "end": 634.17
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Das Haus hat zwei Stockwerke.",
+   "ar": "رقم سبعة. البيت له طابقان.",
+   "start": 639.85,
+   "end": 644.37
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Noch einmal: Das Haus hat zwei Stockwerke. Ihre Runde.",
+   "ar": "مرة أخرى: البيت له طابقان. دوركم.",
+   "start": 644.72,
+   "end": 649.96
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Nummer acht. Ich telefoniere jeden Tag mit meiner Mutter.",
+   "ar": "رقم ثمانية. أتحدث في الهاتف كل يوم مع أمي.",
+   "start": 655.64,
+   "end": 659.96
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich telefoniere jeden Tag mit meiner Mutter. Ihre Runde.",
+   "ar": "مرة أخرى: أتحدث في الهاتف كل يوم مع أمي. دوركم.",
+   "start": 660.31,
+   "end": 666.03
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Nummer neun. Wir schicken auch Fotos.",
+   "ar": "رقم تسعة. نرسل أيضاً صوراً.",
+   "start": 671.71,
+   "end": 675.07
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wir schicken auch Fotos. Ihre Runde.",
+   "ar": "مرة أخرى: نرسل أيضاً صوراً. دوركم.",
+   "start": 675.42,
+   "end": 680.62
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Diese Tage sind die schönsten des Jahres.",
+   "ar": "رقم عشرة. هذه الأيام هي أجمل أيام السنة.",
+   "start": 686.3,
+   "end": 690.86
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Noch einmal: Diese Tage sind die schönsten des Jahres. Ihre Runde.",
+   "ar": "مرة أخرى: هذه الأيام هي أجمل أيام السنة. دوركم.",
+   "start": 691.21,
+   "end": 697.85
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Jetzt kommt die Praxis. Zuerst zehn Wörter, dann vier Fragen, dann acht Sätze zum Nachsprechen.",
+   "ar": "الآن يأتي التدريب. أولاً عشر كلمات، ثم أربعة أسئلة، ثم ثماني جمل للتكرار.",
+   "start": 698.85,
+   "end": 707.37
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "die Familie. Meine Familie ist nicht groß. Wiederholen Sie: die Familie.",
+   "ar": "العائلة. عائلتي ليست كبيرة. كرّروا: «die Familie».",
+   "start": 707.72,
+   "end": 716.24
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "die Eltern. Meine Eltern wohnen in Ägypten. Wiederholen Sie: die Eltern.",
+   "ar": "الوالدان. والداي يسكنان في مصر. كرّروا: «die Eltern».",
+   "start": 716.59,
+   "end": 724.27
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "der Bruder. Mein Bruder ist Arzt. Wiederholen Sie: der Bruder.",
+   "ar": "الأخ. أخي طبيب. كرّروا: «der Bruder».",
+   "start": 724.62,
+   "end": 730.82
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "die Schwester. Meine Schwester hat zwei Kinder. Wiederholen Sie: die Schwester.",
+   "ar": "الأخت. أختي عندها طفلان. كرّروا: «die Schwester».",
+   "start": 731.17,
+   "end": 738.61
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "die Großmutter. Meine Großmutter ist fünfundachtzig. Wiederholen Sie: die Großmutter.",
+   "ar": "الجدة. جدتي عمرها خمس وثمانون. كرّروا: «die Großmutter».",
+   "start": 738.96,
+   "end": 747.0
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "das Kind. Die Kinder spielen im Garten. Wiederholen Sie: das Kind.",
+   "ar": "الطفل. الأطفال يلعبون في الحديقة. كرّروا: «das Kind».",
+   "start": 747.35,
+   "end": 754.27
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "das Haus. Das Haus hat zwei Stockwerke. Wiederholen Sie: das Haus.",
+   "ar": "البيت. البيت له طابقان. كرّروا: «das Haus».",
+   "start": 754.62,
+   "end": 762.06
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "der Garten. Vor dem Haus ist ein Garten. Wiederholen Sie: der Garten.",
+   "ar": "الحديقة. أمام البيت حديقة. كرّروا: «der Garten».",
+   "start": 762.41,
+   "end": 769.73
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "verheiratet. Meine Schwester ist verheiratet. Wiederholen Sie: verheiratet.",
+   "ar": "متزوج. أختي متزوجة. كرّروا: «verheiratet».",
+   "start": 770.08,
+   "end": 777.92
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "zu Hause. Am Freitag sind alle zu Hause. Wiederholen Sie: zu Hause.",
+   "ar": "في البيت. يوم الجمعة الجميع في البيت. كرّروا: «zu Hause».",
+   "start": 778.27,
+   "end": 785.47
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Gut. Jetzt vier Fragen. Ich stelle die Frage, Sie antworten laut, dann hören Sie die Antwort.",
+   "ar": "جيد. الآن أربعة أسئلة. أطرح السؤال، تجيبون بصوت عالٍ، ثم تسمعون الجواب.",
+   "start": 786.47,
+   "end": 794.71
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Frage eins. Wie viele Personen sind in Annas Familie?",
+   "ar": "السؤال الأول. كم شخصاً في عائلة آنا؟",
+   "start": 795.06,
+   "end": 800.06
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Sechs Personen.",
+   "ar": "ستة أشخاص.",
+   "start": 800.41,
+   "end": 802.37
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Frage zwei. Was war ihr Vater von Beruf?",
+   "ar": "السؤال الثاني. ماذا كانت مهنة أبيها؟",
+   "start": 802.72,
+   "end": 806.56
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Er war Lehrer.",
+   "ar": "كان معلّماً.",
+   "start": 806.91,
+   "end": 808.39
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Frage drei. Wo wohnt die Familie?",
+   "ar": "السؤال الثالث. أين تسكن العائلة؟",
+   "start": 808.74,
+   "end": 812.42
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "In Ägypten.",
+   "ar": "في مصر.",
+   "start": 812.77,
+   "end": 814.53
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Frage vier. Wann telefoniert Anna mit ihrer Mutter?",
+   "ar": "السؤال الرابع. متى تتحدث آنا مع أمها في الهاتف؟",
+   "start": 814.88,
+   "end": 819.12
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Jeden Abend um neun Uhr.",
+   "ar": "كل مساء في التاسعة.",
+   "start": 819.47,
+   "end": 822.39
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Hören wir die vier Antworten noch einmal, ohne Pause.",
+   "ar": "لنسمع الأجوبة الأربعة مرة أخرى، دون توقف.",
+   "start": 822.74,
+   "end": 826.7
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprechen Sie nach, ohne zu lesen.",
+   "ar": "ثماني جمل للنهاية. كرّروا بعدي، دون قراءة.",
+   "start": 827.7,
+   "end": 832.74
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Meine Familie wohnt weit weg.",
+   "ar": "عائلتي تسكن بعيداً.",
+   "start": 833.09,
+   "end": 835.81
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Wir sind sechs Personen.",
+   "ar": "نحن ستة أشخاص.",
+   "start": 836.16,
+   "end": 838.2
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Meine Mutter kocht die beste Suppe.",
+   "ar": "أمي تطبخ أفضل شوربة.",
+   "start": 838.55,
+   "end": 841.47
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Ich habe zwei Brüder und eine Schwester.",
+   "ar": "عندي أخوان وأخت.",
+   "start": 841.82,
+   "end": 845.5
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Meine Großmutter erzählt viele Geschichten.",
+   "ar": "جدتي تحكي قصصاً كثيرة.",
+   "start": 845.85,
+   "end": 849.53
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Ich telefoniere jeden Abend mit meiner Mutter.",
+   "ar": "أتحدث في الهاتف كل مساء مع أمي.",
+   "start": 849.88,
+   "end": 853.4
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Im Sommer kommen alle nach Hause.",
+   "ar": "في الصيف يعود الجميع إلى البيت.",
+   "start": 853.75,
+   "end": 856.75
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Diese Tage sind die schönsten des Jahres.",
+   "ar": "هذه الأيام هي أجمل أيام السنة.",
+   "start": 857.1,
+   "end": 860.5
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Ich bin in einer kleinen Stadt aufgewachsen.",
+   "ar": "نشأت في مدينة صغيرة.",
+   "start": 860.85,
+   "end": 864.09
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Als Kind habe ich viel draußen gespielt.",
+   "ar": "في طفولتي لعبت كثيراً في الخارج.",
+   "start": 864.44,
+   "end": 867.84
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Letzten Sommer war ich nicht beim Fest.",
+   "ar": "الصيف الماضي لم أكن في الحفل.",
+   "start": 868.19,
+   "end": 870.79
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Sie haben mir ein Video geschickt.",
+   "ar": "أرسلوا لي فيديو.",
+   "start": 871.14,
+   "end": 873.74
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Dieses Jahr fliege ich im Sommer nach Hause.",
+   "ar": "هذا العام سأسافر في الصيف إلى بيتي.",
+   "start": 874.09,
+   "end": 877.25
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Das sind Ihre Hausaufgaben für heute.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 878.25,
+   "end": 880.97
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: beschreiben Sie Ihre Familie in fünf Sätzen.",
+   "ar": "الواجب الأول: صفوا عائلتكم في خمس جمل.",
+   "start": 881.32,
+   "end": 886.36
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: sagen Sie, wo Ihre Familie wohnt.",
+   "ar": "الواجب الثاني: قولوا أين تسكن عائلتكم.",
+   "start": 886.71,
+   "end": 891.83
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: sagen Sie, wie oft Sie mit Ihrer Familie sprechen.",
+   "ar": "الواجب الثالث: قولوا كم مرة تتحدثون مع عائلتكم.",
+   "start": 892.18,
+   "end": 897.62
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: üben Sie «der Bruder», «die Schwester» und «die Eltern».",
+   "ar": "الواجب الرابع: تدرّبوا على «der Bruder» و«die Schwester» و«die Eltern».",
+   "start": 897.97,
+   "end": 905.61
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge gehe ich einkaufen.",
+   "ar": "في الحلقة القادمة أذهب للتسوّق.",
+   "start": 905.96,
+   "end": 908.88
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Wir lernen, im Geschäft zu sprechen: die Größe, der Preis und die Kasse.",
+   "ar": "سنتعلّم الحديث في المتجر: المقاس، والسعر، والصندوق.",
+   "start": 909.23,
+   "end": 916.23
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة على «دويتش أينفاخ».",
+   "start": 916.58,
+   "end": 919.9
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 182,
+  "ver": "9ff38ce9",
+  "prefix": "de-a1-ep14"
+ }
+}

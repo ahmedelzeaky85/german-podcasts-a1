@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep14",
+ "order": 14,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Meine Familie",
+ "titleAr": "عائلتي",
+ "durationSeconds": 919.9,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21897300,
+   "sha256": "3a72ece22b032e0171df56ff65e1c42dfe6384d16f80d681a6ea5338166b2024"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14367953,
+   "sha256": "3840b863c87cbfe1d4139741d80f5d2c2aad7c6b7ab796d79b28be5022f722d6"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11659899,
+   "sha256": "789c1e93127d45947d97718507f29e8b3fe6b8a25d10ceb00527221d87462184"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 182,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep14/lines/",
+  "ext": "mp3",
+  "count": 182,
+  "ver": "9ff38ce9",
+  "prefix": "de-a1-ep14"
+ },
+ "arVtt": "ep14.ar.vtt",
+ "arVttBytes": 17216,
+ "arVttSha256": "b8617910a3da58e67ed6ef1ff970360e76fa911fdede8783a79eccb18670acaf",
+ "arabicLatinLines": []
+}
