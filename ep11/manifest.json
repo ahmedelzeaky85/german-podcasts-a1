@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep11",
+ "order": 11,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Mein Morgen",
+ "titleAr": "صباحي",
+ "durationSeconds": 950.65,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22711548,
+   "sha256": "3ef9073285db048de502f2a18eaebace60a0260e6e9dc4301956bf6248115f2f"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14914276,
+   "sha256": "778ffd2b5d90198363a5583a2c32dbf71180d44e0ebdebe18d457e312e2a6555"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12113889,
+   "sha256": "92f340883512795e37c04fa533d6243a5044caefa0b2ac16f48e1f6e025d7f5d"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 193,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 193,
+  "ver": "5d08e4d0",
+  "prefix": "de-a1-ep11"
+ },
+ "arVtt": "ep11.ar.vtt",
+ "arVttBytes": 18328,
+ "arVttSha256": "9d6f4e2c04a88d2a661dcf51d8eadb1368f018e98d46ba48a6f79f38b17ecba5",
+ "arabicLatinLines": []
+}

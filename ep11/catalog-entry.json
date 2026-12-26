@@ -1,0 +1,1600 @@
+{
+ "id": "de-a1-ep11",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 11,
+ "titleEn": "Mein Morgen",
+ "titleAr": "صباحي",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 950.65,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep11/720.mp4",
+   "bytes": 22711548,
+   "producerVerified": false,
+   "sha256": "3ef9073285db048de502f2a18eaebace60a0260e6e9dc4301956bf6248115f2f"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep11/480.mp4",
+   "bytes": 14914276,
+   "producerVerified": false,
+   "sha256": "778ffd2b5d90198363a5583a2c32dbf71180d44e0ebdebe18d457e312e2a6555"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep11/240.mp4",
+   "bytes": 12113889,
+   "producerVerified": false,
+   "sha256": "92f340883512795e37c04fa533d6243a5044caefa0b2ac16f48e1f6e025d7f5d"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep11/ep11.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen bei «Deutsch Einfach», Niveau A1, Folge elf.",
+   "ar": "أهلاً بكم في «دويتش أينفاخ»، المستوى المبتدئ الأول، الحلقة الحادية عشرة.",
+   "start": 0.0,
+   "end": 6.0
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Heute erzähle ich allein. Ich heiße Anna, und ich erzähle euch von meinem Morgen.",
+   "ar": "اليوم أحكي وحدي. اسمي آنا، وأحكي لكم عن صباحي.",
+   "start": 6.35,
+   "end": 12.51
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Wir benutzen einfache Wörter: die Uhrzeit, die Verben am Morgen und das Frühstück.",
+   "ar": "سنستخدم كلمات بسيطة: الوقت، وأفعال الصباح، والفطور.",
+   "start": 12.86,
+   "end": 20.7
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Hört zu, und sprecht die Sätze laut nach. Am Ende wiederholen wir zusammen.",
+   "ar": "استمعوا، وكرّروا الجمل بصوت عالٍ. وفي النهاية نراجع معاً.",
+   "start": 21.05,
+   "end": 27.13
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Bist du bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 27.48,
+   "end": 29.88
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Mein Wecker klingelt um halb sieben.",
+   "ar": "منبّهي يرن في السادسة والنصف.",
+   "start": 30.88,
+   "end": 33.56
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Ich stehe nicht sofort auf. Ich bleibe fünf Minuten im Bett.",
+   "ar": "لا أقوم فوراً. أبقى خمس دقائق في السرير.",
+   "start": 33.91,
+   "end": 38.79
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Dann stehe ich auf und öffne das Fenster.",
+   "ar": "ثم أقوم وأفتح النافذة.",
+   "start": 39.14,
+   "end": 42.7
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Morgen ist die Luft frisch. Ich mag diesen Moment sehr.",
+   "ar": "في الصباح الهواء منعش. أحب هذه اللحظة كثيراً.",
+   "start": 43.05,
+   "end": 47.69
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Ich gehe ins Bad. Ich wasche mein Gesicht.",
+   "ar": "أذهب إلى الحمام. أغسل وجهي.",
+   "start": 48.04,
+   "end": 52.08
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Ich putze meine Zähne. Zwei Minuten, nicht mehr.",
+   "ar": "أنظّف أسناني. دقيقتان، لا أكثر.",
+   "start": 52.43,
+   "end": 56.83
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Danach dusche ich. Das Wasser ist warm.",
+   "ar": "بعد ذلك أستحم. الماء دافئ.",
+   "start": 57.18,
+   "end": 61.1
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Die Dusche ist wichtig für mich. Sie macht mich wach.",
+   "ar": "الاستحمام مهم لي. إنه يوقظني.",
+   "start": 61.45,
+   "end": 65.09
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Ich ziehe mich an. Eine Hose und ein Hemd.",
+   "ar": "ألبس ملابسي. بنطال وقميص.",
+   "start": 65.44,
+   "end": 69.48
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Ich schaue aus dem Fenster. Heute ist das Wetter gut.",
+   "ar": "أنظر من النافذة. اليوم الطقس جيد.",
+   "start": 69.83,
+   "end": 73.95
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Der Himmel ist blau. Es gibt keine Wolken.",
+   "ar": "السماء زرقاء. لا توجد سحاب.",
+   "start": 74.3,
+   "end": 78.3
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Ich gehe in die Küche. Ich mache das Frühstück.",
+   "ar": "أذهب إلى المطبخ. أُعدّ الفطور.",
+   "start": 78.65,
+   "end": 82.81
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Zuerst trinke ich ein großes Glas Wasser.",
+   "ar": "أولاً أشرب كأس ماء كبيراً.",
+   "start": 83.16,
+   "end": 86.92
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Dann mache ich Tee. Schwarzen Tee, mit etwas Milch.",
+   "ar": "ثم أُعدّ الشاي. شاياً أسود، مع قليل من الحليب.",
+   "start": 87.27,
+   "end": 91.67
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Ich mag Tee. Er ist mein Lieblingsgetränk am Morgen.",
+   "ar": "أحب الشاي. إنه شرابي المفضل في الصباح.",
+   "start": 92.02,
+   "end": 96.38
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Ich esse Brot mit Käse und ein Ei.",
+   "ar": "آكل خبزاً مع جبن وبيضة.",
+   "start": 96.73,
+   "end": 100.41
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Ich esse langsam. Am Morgen mag ich keine Eile.",
+   "ar": "آكل ببطء. في الصباح لا أحب العجلة.",
+   "start": 100.76,
+   "end": 105.04
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Beim Frühstück schaue ich auf mein Handy.",
+   "ar": "عند الفطور أنظر إلى هاتفي.",
+   "start": 105.39,
+   "end": 108.31
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Ich lese die Nachrichten und die neuen Wörter.",
+   "ar": "أقرأ الرسائل والكلمات الجديدة.",
+   "start": 108.66,
+   "end": 112.38
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Nach dem Frühstück wasche ich die Tasse und den Teller.",
+   "ar": "بعد الفطور أغسل الكأس والطبق.",
+   "start": 112.73,
+   "end": 116.33
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Ich räume die Küche auf. Das ist wichtig für mich.",
+   "ar": "أرتّب المطبخ. هذا مهم لي.",
+   "start": 116.68,
+   "end": 120.12
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Dann packe ich meine Tasche für den Tag.",
+   "ar": "ثم أُجهّز حقيبتي لليوم.",
+   "start": 120.47,
+   "end": 123.51
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "In meiner Tasche: ein Buch, ein Heft, ein Stift und die Schlüssel.",
+   "ar": "في حقيبتي: كتاب، ودفتر، وقلم، والمفاتيح.",
+   "start": 123.86,
+   "end": 130.14
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Ich vergesse oft meine Schlüssel. Heute sind sie in der Tasche.",
+   "ar": "أنسى مفاتيحي كثيراً. اليوم هي في الحقيبة.",
+   "start": 130.49,
+   "end": 135.13
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Ich ziehe meine Schuhe an und nehme meine Jacke.",
+   "ar": "ألبس حذائي وآخذ سترتي.",
+   "start": 135.48,
+   "end": 139.84
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Um Viertel nach sieben gehe ich aus der Wohnung.",
+   "ar": "في السابعة والربع أخرج من الشقة.",
+   "start": 140.19,
+   "end": 143.43
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Der Aufzug ist am Morgen langsam. Ich nehme die Treppe.",
+   "ar": "المصعد بطيء في الصباح. أستخدم السلّم.",
+   "start": 143.78,
+   "end": 148.1
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Das ist meine erste Stunde. Jetzt wiederholen wir die Sätze.",
+   "ar": "هذه ساعتي الأولى. الآن نكرّر الجمل.",
+   "start": 148.45,
+   "end": 153.33
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Mein Wecker klingelt um halb sieben.",
+   "ar": "منبّهي يرن في السادسة والنصف.",
+   "start": 153.68,
+   "end": 156.4
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Ich stehe um halb sieben auf.",
+   "ar": "أقوم في السادسة والنصف.",
+   "start": 156.75,
+   "end": 159.43
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Ich wasche mein Gesicht.",
+   "ar": "أغسل وجهي.",
+   "start": 159.78,
+   "end": 161.98
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Ich putze meine Zähne.",
+   "ar": "أنظّف أسناني.",
+   "start": 162.33,
+   "end": 164.73
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Ich dusche und ziehe mich an.",
+   "ar": "أستحم وألبس ملابسي.",
+   "start": 165.08,
+   "end": 167.6
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Ich mache das Frühstück.",
+   "ar": "أُعدّ الفطور.",
+   "start": 167.95,
+   "end": 169.79
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Um Viertel nach sieben gehe ich aus der Wohnung.",
+   "ar": "في السابعة والربع أخرج من الشقة.",
+   "start": 170.14,
+   "end": 173.34
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Zweiter Teil: der Weg zur Arbeit.",
+   "ar": "الجزء الثاني: الطريق إلى العمل.",
+   "start": 174.34,
+   "end": 177.58
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Meine Arbeit ist zwanzig Minuten zu Fuß.",
+   "ar": "عملي على بعد عشرين دقيقة سيراً.",
+   "start": 177.93,
+   "end": 181.53
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Am Morgen gehe ich zu Fuß. Das ist gut für die Gesundheit.",
+   "ar": "في الصباح أمشي. هذا جيد للصحة.",
+   "start": 181.88,
+   "end": 186.28
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Ich gehe an einer Bäckerei vorbei. Es riecht sehr gut!",
+   "ar": "أمرّ أمام مخبز. الرائحة طيبة جداً!",
+   "start": 186.63,
+   "end": 191.67
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Manchmal kaufe ich warmes Brot. Aber nicht jeden Tag.",
+   "ar": "أحياناً أشتري خبزاً ساخناً. لكن ليس كل يوم.",
+   "start": 192.02,
+   "end": 196.78
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Ich gehe auch an einem Café vorbei. Die Leute trinken Kaffee im Stehen.",
+   "ar": "أمرّ أيضاً أمام مقهى. الناس يشربون القهوة واقفين.",
+   "start": 197.13,
+   "end": 202.53
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Am Morgen ist die Straße voll.",
+   "ar": "في الصباح الشارع ممتلئ.",
+   "start": 202.88,
+   "end": 205.6
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Die Kinder gehen zur Schule. Die Erwachsenen gehen zur Arbeit.",
+   "ar": "الأطفال يذهبون إلى المدرسة. الكبار يذهبون إلى العمل.",
+   "start": 205.95,
+   "end": 211.07
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Ich gehe schnell, aber ich schaue alles an.",
+   "ar": "أمشي بسرعة، لكنني أنظر إلى كل شيء.",
+   "start": 211.42,
+   "end": 215.1
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Ich höre gern Musik beim Gehen.",
+   "ar": "أحب سماع الموسيقى أثناء المشي.",
+   "start": 215.45,
+   "end": 218.29
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Ein Ohr für die Musik, ein Auge für die Straße!",
+   "ar": "أذن للموسيقى، وعين للشارع!",
+   "start": 218.64,
+   "end": 222.36
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Um halb acht komme ich an.",
+   "ar": "في السابعة والنصف أصل.",
+   "start": 222.71,
+   "end": 225.27
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Meine Arbeit beginnt um acht Uhr.",
+   "ar": "عملي يبدأ في الثامنة.",
+   "start": 225.62,
+   "end": 228.42
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Ich habe dreißig Minuten Zeit. Ich trinke noch einen Tee.",
+   "ar": "عندي ثلاثون دقيقة. أشرب شاياً آخر.",
+   "start": 228.77,
+   "end": 233.09
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Um zehn Uhr habe ich eine Pause von fünfzehn Minuten.",
+   "ar": "في العاشرة عندي استراحة خمس عشرة دقيقة.",
+   "start": 233.44,
+   "end": 237.56
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Ich sitze und atme. Der Morgen ist fertig.",
+   "ar": "أجلس وأتنفس. انتهى الصباح.",
+   "start": 237.91,
+   "end": 241.87
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Und Sie? Arbeiten Sie oder lernen Sie am Morgen?",
+   "ar": "وأنتم؟ تعملون أم تدرسون في الصباح؟",
+   "start": 242.22,
+   "end": 247.02
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Wann stehen Sie auf? Ihre Runde.",
+   "ar": "متى تقومون؟ دوركم.",
+   "start": 247.37,
+   "end": 250.49
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Sagen Sie laut: Ich stehe um sieben Uhr auf.",
+   "ar": "قولوا بصوت عالٍ: أقوم في السابعة.",
+   "start": 256.17,
+   "end": 260.65
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich stehe um sieben Uhr auf. Ihre Runde.",
+   "ar": "مرة أخرى: أقوم في السابعة. دوركم.",
+   "start": 261.0,
+   "end": 265.96
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Sehr gut. Jetzt der dritte Teil.",
+   "ar": "جيد جداً. الآن الجزء الثالث.",
+   "start": 271.64,
+   "end": 274.6
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Ich gehe an einer Bäckerei vorbei.",
+   "ar": "أمرّ أمام مخبز.",
+   "start": 274.95,
+   "end": 277.83
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Die Straße ist voll.",
+   "ar": "الشارع ممتلئ.",
+   "start": 278.18,
+   "end": 279.98
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Ich gehe schnell.",
+   "ar": "أمشي بسرعة.",
+   "start": 280.33,
+   "end": 281.89
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Der Morgen ist fertig.",
+   "ar": "انتهى الصباح.",
+   "start": 282.24,
+   "end": 284.72
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Dritter Teil: die kleinen Probleme am Morgen.",
+   "ar": "الجزء الثالث: مشاكل الصباح الصغيرة.",
+   "start": 285.72,
+   "end": 289.8
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Gestern hat mein Wecker nicht geklingelt. Der Wecker ist mein Feind!",
+   "ar": "أمس لم يرن منبّهي. المنبّه عدوّي!",
+   "start": 290.15,
+   "end": 295.71
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Ich bin um Viertel nach sieben aufgewacht. Was für eine Katastrophe!",
+   "ar": "استيقظت في السابعة والربع. يا لها من كارثة!",
+   "start": 296.06,
+   "end": 301.3
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Ich habe nicht geduscht. Ich habe nichts gegessen.",
+   "ar": "لم أستحم. ولم آكل شيئاً.",
+   "start": 301.65,
+   "end": 305.09
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Ich bin schnell gelaufen. Zwanzig Minuten, ohne Pause.",
+   "ar": "جريت بسرعة. عشرين دقيقة، دون توقف.",
+   "start": 305.44,
+   "end": 310.12
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Um fünf vor acht war ich da. Gerade noch rechtzeitig!",
+   "ar": "في الثامنة إلا خمساً كنت هناك. في الوقت المناسب تماماً!",
+   "start": 310.47,
+   "end": 314.55
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Meine Kollegen haben gelacht. Ich auch, später.",
+   "ar": "زملائي ضحكوا. وأنا أيضاً، لاحقاً.",
+   "start": 314.9,
+   "end": 319.5
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Heute habe ich zwei Wecker. Halb sieben und fünf vor sieben.",
+   "ar": "اليوم عندي منبّهان. السادسة والنصف والسادسة إلا خمساً.",
+   "start": 319.85,
+   "end": 324.69
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Zwei Wecker sind besser. Aber ich stehe beim ersten auf.",
+   "ar": "منبّهان أفضل. لكنني أقوم عند الأول.",
+   "start": 325.04,
+   "end": 329.56
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Am Morgen gibt es auch Probleme zu Hause.",
+   "ar": "في الصباح توجد أيضاً مشاكل في البيت.",
+   "start": 329.91,
+   "end": 333.43
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Manchmal gibt es kein warmes Wasser. Dann: kalte Dusche!",
+   "ar": "أحياناً لا يوجد ماء ساخن. إذن: استحمام بارد!",
+   "start": 333.78,
+   "end": 338.86
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Manchmal ist kein Brot da. Dann esse ich Kekse.",
+   "ar": "أحياناً لا يوجد خبز. إذن آكل بسكويت.",
+   "start": 339.21,
+   "end": 343.33
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Manchmal regnet es. Dann nehme ich den Bus.",
+   "ar": "أحياناً تمطر. إذن آخذ الباص.",
+   "start": 343.68,
+   "end": 347.6
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Der Bus kostet zwei Euro. Das ist billig für zehn Minuten.",
+   "ar": "الباص يكلّف يوروين. هذا رخيص لعشر دقائق.",
+   "start": 347.95,
+   "end": 353.79
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Aber am Morgen ist die Zeit wichtiger als das Geld.",
+   "ar": "لكن في الصباح الوقت أهم من المال.",
+   "start": 354.14,
+   "end": 358.18
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Verstehen Sie? Die Zeit ist wichtiger als das Geld.",
+   "ar": "هل فهمتم؟ الوقت أهم من المال.",
+   "start": 358.53,
+   "end": 362.69
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Meine Mutter sagt immer: Der Morgen hat Gold im Mund.",
+   "ar": "أمي تقول دائماً: في الصباح ذهب في الفم.",
+   "start": 363.04,
+   "end": 367.48
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Das ist ein Sprichwort. Auf Deutsch sagt man: Morgenstund hat Gold im Mund.",
+   "ar": "هذا مثل. بالألمانية يقولون: ساعة الصباح فيها ذهب في الفم.",
+   "start": 367.83,
+   "end": 374.27
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Morgenstund hat Gold im Mund. Das klingt schön, oder?",
+   "ar": "ساعة الصباح فيها ذهب في الفم. تبدو جميلة، أليس كذلك؟",
+   "start": 374.62,
+   "end": 378.94
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Also stehe ich morgen früh auf. Versprochen.",
+   "ar": "إذن سأقوم غداً مبكراً. أوعدكم.",
+   "start": 379.29,
+   "end": 382.97
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Und Sie? Stehen Sie früh oder spät auf? Ihre Runde.",
+   "ar": "وأنتم؟ تقومون مبكراً أم متأخراً؟ دوركم.",
+   "start": 383.32,
+   "end": 387.96
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Antworten Sie: Ich stehe früh auf. Ich stehe spät auf.",
+   "ar": "أجيبوا: أقوم مبكراً. أقوم متأخراً.",
+   "start": 393.64,
+   "end": 399.04
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Sehr gut. Jetzt der vierte Teil.",
+   "ar": "جيد جداً. الآن الجزء الرابع.",
+   "start": 399.39,
+   "end": 402.71
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Mein Wecker hat nicht geklingelt.",
+   "ar": "منبّهي لم يرن.",
+   "start": 403.06,
+   "end": 405.46
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Ich bin um Viertel nach sieben aufgewacht.",
+   "ar": "استيقظت في السابعة والربع.",
+   "start": 405.81,
+   "end": 409.29
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Ich war gerade noch rechtzeitig da.",
+   "ar": "كنت هناك في الوقت المناسب تماماً.",
+   "start": 409.64,
+   "end": 412.12
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Heute habe ich zwei Wecker.",
+   "ar": "اليوم عندي منبّهان.",
+   "start": 412.47,
+   "end": 414.75
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Manchmal gibt es kein warmes Wasser.",
+   "ar": "أحياناً لا يوجد ماء ساخن.",
+   "start": 415.1,
+   "end": 418.3
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Die Zeit ist wichtiger als das Geld.",
+   "ar": "الوقت أهم من المال.",
+   "start": 418.65,
+   "end": 421.85
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Morgenstund hat Gold im Mund.",
+   "ar": "ساعة الصباح فيها ذهب في الفم.",
+   "start": 422.2,
+   "end": 424.96
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Ich stehe früh auf.",
+   "ar": "أقوم مبكراً.",
+   "start": 425.31,
+   "end": 427.43
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Vierter Teil: meine Gewohnheiten und meine Tipps.",
+   "ar": "الجزء الرابع: عاداتي ونصائحي.",
+   "start": 428.43,
+   "end": 432.55
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Zuerst bereite ich meine Sachen am Abend vor. Das ist ein guter Tipp.",
+   "ar": "أولاً أُجهّز أشيائي في المساء. هذه نصيحة جيدة.",
+   "start": 432.9,
+   "end": 438.14
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Dann stelle ich den Wecker weit weg vom Bett. So stehe ich auf.",
+   "ar": "ثم أضع المنبّه بعيداً عن السرير. هكذا أقوم.",
+   "start": 438.49,
+   "end": 443.81
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Danach trinke ich Wasser vor dem Tee. Der Körper braucht Wasser.",
+   "ar": "بعد ذلك أشرب الماء قبل الشاي. الجسم يحتاج الماء.",
+   "start": 444.16,
+   "end": 449.88
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Zuletzt schaue ich nicht auf das Handy im Bett. Das ist schwierig!",
+   "ar": "أخيراً لا أنظر إلى الهاتف في السرير. هذا صعب!",
+   "start": 450.23,
+   "end": 455.75
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Am Morgen spreche ich laut. Allein, in der Küche.",
+   "ar": "في الصباح أتحدث بصوت عالٍ. وحدي، في المطبخ.",
+   "start": 456.1,
+   "end": 460.86
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Ich sage: Heute spreche ich Deutsch.",
+   "ar": "أقول: اليوم أتحدث الألمانية.",
+   "start": 461.21,
+   "end": 464.73
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Das ist ein bisschen komisch, aber es hilft.",
+   "ar": "هذا غريب قليلاً، لكنه يساعد.",
+   "start": 465.08,
+   "end": 469.0
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Am Morgen habe ich auch ein Ritual: drei Sätze auf Deutsch.",
+   "ar": "في الصباح عندي أيضاً طقس: ثلاث جمل بالألمانية.",
+   "start": 469.35,
+   "end": 474.03
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Ich bin wach. Ich bin bereit. Ich bin zufrieden.",
+   "ar": "أنا مستيقظة. أنا مستعدة. أنا راضية.",
+   "start": 474.38,
+   "end": 479.3
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Sprechen Sie mit mir: Ich bin wach.",
+   "ar": "قولوا معي: أنا مستيقظ.",
+   "start": 479.65,
+   "end": 482.65
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Ich bin bereit.",
+   "ar": "أنا مستعد.",
+   "start": 483.0,
+   "end": 484.44
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Ich bin zufrieden.",
+   "ar": "أنا راضٍ.",
+   "start": 484.79,
+   "end": 486.71
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Drei Sätze, jeden Morgen. Das ist mein Geheimnis.",
+   "ar": "ثلاث جمل، كل صباح. هذا سرّي.",
+   "start": 487.06,
+   "end": 491.18
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Jetzt fassen wir meinen Morgen zusammen, Stunde für Stunde.",
+   "ar": "الآن نلخّص صباحي، ساعة بساعة.",
+   "start": 491.53,
+   "end": 496.01
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Halb sieben: der Wecker klingelt.",
+   "ar": "السادسة والنصف: يرن المنبّه.",
+   "start": 496.36,
+   "end": 498.96
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Fünf vor sieben: ich stehe auf.",
+   "ar": "السادسة إلا خمساً: أقوم.",
+   "start": 499.31,
+   "end": 502.83
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Sieben Uhr: die Dusche.",
+   "ar": "السابعة: الاستحمام.",
+   "start": 503.18,
+   "end": 505.98
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Viertel nach sieben: das Frühstück.",
+   "ar": "السابعة والربع: الفطور.",
+   "start": 506.33,
+   "end": 509.49
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Halb acht: ich gehe aus dem Haus.",
+   "ar": "السابعة والنصف: أخرج من البيت.",
+   "start": 509.84,
+   "end": 512.8
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Acht Uhr: die Arbeit beginnt.",
+   "ar": "الثامنة: يبدأ العمل.",
+   "start": 513.15,
+   "end": 516.07
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Zehn Uhr: die Pause.",
+   "ar": "العاشرة: الاستراحة.",
+   "start": 516.42,
+   "end": 519.02
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Das war es. Ein einfacher Morgen, aber gut organisiert.",
+   "ar": "هذا كل شيء. صباح بسيط، لكنه منظّم جيداً.",
+   "start": 519.37,
+   "end": 524.45
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Sie können das auch machen. Schreiben Sie Ihren Morgen auf.",
+   "ar": "يمكنكم فعل ذلك أيضاً. اكتبوا صباحكم.",
+   "start": 524.8,
+   "end": 528.76
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Ich bereite meine Sachen am Abend vor.",
+   "ar": "أُجهّز أشيائي في المساء.",
+   "start": 529.11,
+   "end": 532.63
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Ich stelle den Wecker weit weg vom Bett.",
+   "ar": "أضع المنبّه بعيداً عن السرير.",
+   "start": 532.98,
+   "end": 536.54
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Ich trinke Wasser vor dem Tee.",
+   "ar": "أشرب الماء قبل الشاي.",
+   "start": 536.89,
+   "end": 539.81
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Ich schaue nicht auf das Handy im Bett.",
+   "ar": "لا أنظر إلى الهاتف في السرير.",
+   "start": 540.16,
+   "end": 542.96
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Heute spreche ich Deutsch.",
+   "ar": "اليوم أتحدث الألمانية.",
+   "start": 543.31,
+   "end": 545.87
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Ich bin wach, ich bin bereit.",
+   "ar": "أنا مستيقظ، أنا مستعد.",
+   "start": 546.22,
+   "end": 548.82
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Noch etwas: der Abend vorher.",
+   "ar": "وشيء آخر: المساء السابق.",
+   "start": 549.82,
+   "end": 552.66
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Am Abend mache ich meine Sachen für den Morgen fertig.",
+   "ar": "في المساء أُجهّز أشيائي للصباح.",
+   "start": 553.01,
+   "end": 556.93
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Ich lege die Kleidung auf den Stuhl.",
+   "ar": "أضع الملابس على الكرسي.",
+   "start": 557.28,
+   "end": 559.92
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Ich packe die Tasche und stelle sie an die Tür.",
+   "ar": "أُجهّز الحقيبة وأضعها عند الباب.",
+   "start": 560.27,
+   "end": 563.95
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Ich fülle eine Flasche mit Wasser.",
+   "ar": "أملأ قنينة ماء.",
+   "start": 564.3,
+   "end": 567.3
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Dann gehe ich früh ins Bett. Um zehn Uhr.",
+   "ar": "ثم أنام مبكراً. في العاشرة.",
+   "start": 567.65,
+   "end": 571.45
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Sieben oder acht Stunden Schlaf sind wichtig.",
+   "ar": "سبع أو ثماني ساعات نوم مهمة.",
+   "start": 571.8,
+   "end": 575.12
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Ein guter Abend macht einen guten Morgen.",
+   "ar": "مساء جيد يصنع صباحاً جيداً.",
+   "start": 575.47,
+   "end": 579.19
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Ein guter Abend macht einen guten Morgen.",
+   "ar": "كرّروا: مساء جيد يصنع صباحاً جيداً.",
+   "start": 579.54,
+   "end": 585.14
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Nummer eins. Mein Wecker klingelt um halb sieben.",
+   "ar": "رقم واحد. منبّهي يرن في السادسة والنصف.",
+   "start": 585.49,
+   "end": 589.97
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Noch einmal: Mein Wecker klingelt um halb sieben. Ihre Runde.",
+   "ar": "مرة أخرى: منبّهي يرن في السادسة والنصف. دوركم.",
+   "start": 590.32,
+   "end": 596.24
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Ich stehe auf und öffne das Fenster.",
+   "ar": "رقم اثنان. أقوم وأفتح النافذة.",
+   "start": 601.92,
+   "end": 606.84
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich stehe auf und öffne das Fenster. Ihre Runde.",
+   "ar": "مرة أخرى: أقوم وأفتح النافذة. دوركم.",
+   "start": 607.19,
+   "end": 613.19
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Nummer drei. Ich dusche und ziehe mich an.",
+   "ar": "رقم ثلاثة. أستحم وألبس ملابسي.",
+   "start": 618.87,
+   "end": 623.35
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich dusche und ziehe mich an. Ihre Runde.",
+   "ar": "مرة أخرى: أستحم وألبس ملابسي. دوركم.",
+   "start": 623.7,
+   "end": 628.9
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Nummer vier. Ich trinke Tee mit etwas Milch.",
+   "ar": "رقم أربعة. أشرب شاياً مع قليل من الحليب.",
+   "start": 634.58,
+   "end": 638.98
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich trinke Tee mit etwas Milch. Ihre Runde.",
+   "ar": "مرة أخرى: أشرب شاياً مع قليل من الحليب. دوركم.",
+   "start": 639.33,
+   "end": 645.17
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Ich esse Brot mit Käse.",
+   "ar": "رقم خمسة. آكل خبزاً مع جبن.",
+   "start": 650.85,
+   "end": 654.85
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich esse Brot mit Käse. Ihre Runde.",
+   "ar": "مرة أخرى: آكل خبزاً مع جبن. دوركم.",
+   "start": 655.2,
+   "end": 660.48
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Um Viertel nach sieben gehe ich aus dem Haus.",
+   "ar": "رقم ستة. في السابعة والربع أخرج من البيت.",
+   "start": 666.16,
+   "end": 671.28
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Noch einmal: Um Viertel nach sieben gehe ich aus dem Haus. Ihre Runde.",
+   "ar": "مرة أخرى: في السابعة والربع أخرج من البيت. دوركم.",
+   "start": 671.63,
+   "end": 677.63
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Ich gehe zwanzig Minuten zu Fuß.",
+   "ar": "رقم سبعة. أمشي عشرين دقيقة.",
+   "start": 683.31,
+   "end": 687.87
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich gehe zwanzig Minuten zu Fuß. Ihre Runde.",
+   "ar": "مرة أخرى: أمشي عشرين دقيقة. دوركم.",
+   "start": 688.22,
+   "end": 693.66
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Nummer acht. Meine Arbeit beginnt um acht Uhr.",
+   "ar": "رقم ثمانية. عملي يبدأ في الثامنة.",
+   "start": 699.34,
+   "end": 703.9
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Noch einmal: Meine Arbeit beginnt um acht Uhr. Ihre Runde.",
+   "ar": "مرة أخرى: عملي يبدأ في الثامنة. دوركم.",
+   "start": 704.25,
+   "end": 710.77
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Nummer neun. Die Zeit ist wichtiger als das Geld.",
+   "ar": "رقم تسعة. الوقت أهم من المال.",
+   "start": 716.45,
+   "end": 720.81
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Zeit ist wichtiger als das Geld. Ihre Runde.",
+   "ar": "مرة أخرى: الوقت أهم من المال. دوركم.",
+   "start": 721.16,
+   "end": 726.36
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Ich bin wach, ich bin bereit, ich bin zufrieden.",
+   "ar": "رقم عشرة. أنا مستيقظ، أنا مستعد، أنا راضٍ.",
+   "start": 732.04,
+   "end": 737.52
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bin wach, ich bin bereit, ich bin zufrieden. Ihre Runde.",
+   "ar": "مرة أخرى: أنا مستيقظ، أنا مستعد، أنا راضٍ. دوركم.",
+   "start": 737.87,
+   "end": 745.23
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Jetzt kommt die Praxis. Zuerst zehn Wörter, dann vier Fragen, dann acht Sätze zum Nachsprechen.",
+   "ar": "الآن يأتي التدريب. أولاً عشر كلمات، ثم أربعة أسئلة، ثم ثماني جمل للتكرار.",
+   "start": 746.23,
+   "end": 754.07
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "der Wecker. Mein Wecker klingelt um halb sieben. Wiederholen Sie: der Wecker.",
+   "ar": "المنبّه. منبّهي يرن في السادسة والنصف. كرّروا: «der Wecker».",
+   "start": 754.42,
+   "end": 761.7
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "aufstehen. Ich stehe um halb sieben auf. Wiederholen Sie: aufstehen.",
+   "ar": "يقوم. أقوم في السادسة والنصف. كرّروا: «aufstehen».",
+   "start": 762.05,
+   "end": 768.45
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "das Bad. Ich gehe ins Bad. Wiederholen Sie: das Bad.",
+   "ar": "الحمام. أذهب إلى الحمام. كرّروا: «das Bad».",
+   "start": 768.8,
+   "end": 775.84
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "sich waschen. Ich wasche mein Gesicht. Wiederholen Sie: sich waschen.",
+   "ar": "يغسل. أغسل وجهي. كرّروا: «sich waschen».",
+   "start": 776.19,
+   "end": 782.79
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "die Zähne putzen. Ich putze meine Zähne. Wiederholen Sie: die Zähne putzen.",
+   "ar": "ينظّف الأسنان. أنظّف أسناني. كرّروا: «die Zähne putzen».",
+   "start": 783.14,
+   "end": 791.14
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "die Dusche. Das Wasser ist warm. Wiederholen Sie: die Dusche.",
+   "ar": "الدش. الماء دافئ. كرّروا: «die Dusche».",
+   "start": 791.49,
+   "end": 797.85
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "sich anziehen. Ich ziehe mich schnell an. Wiederholen Sie: sich anziehen.",
+   "ar": "يلبس. ألبس بسرعة. كرّروا: «sich anziehen».",
+   "start": 798.2,
+   "end": 804.4
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "das Frühstück. Ich mache das Frühstück. Wiederholen Sie: das Frühstück.",
+   "ar": "الفطور. أُعدّ الفطور. كرّروا: «das Frühstück».",
+   "start": 804.75,
+   "end": 812.27
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "der Tee. Ich trinke schwarzen Tee. Wiederholen Sie: der Tee.",
+   "ar": "الشاي. أشرب شاياً أسود. كرّروا: «der Tee».",
+   "start": 812.62,
+   "end": 819.5
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "die Arbeit. Meine Arbeit beginnt um acht Uhr. Wiederholen Sie: die Arbeit.",
+   "ar": "العمل. عملي يبدأ في الثامنة. كرّروا: «die Arbeit».",
+   "start": 819.85,
+   "end": 828.09
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Gut. Jetzt vier Fragen. Ich stelle die Frage, Sie antworten laut, dann hören Sie die Antwort.",
+   "ar": "جيد. الآن أربعة أسئلة. أطرح السؤال، تجيبون بصوت عالٍ، ثم تسمعون الجواب.",
+   "start": 829.09,
+   "end": 837.65
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Frage eins. Wann klingelt Annas Wecker?",
+   "ar": "السؤال الأول. متى يرن منبّه آنا؟",
+   "start": 838.0,
+   "end": 842.08
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Um halb sieben.",
+   "ar": "في السادسة والنصف.",
+   "start": 842.43,
+   "end": 844.27
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Frage zwei. Wie lange bleibt Anna im Bett?",
+   "ar": "السؤال الثاني. كم تبقى آنا في السرير؟",
+   "start": 844.62,
+   "end": 848.54
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Fünf Minuten.",
+   "ar": "خمس دقائق.",
+   "start": 848.89,
+   "end": 850.65
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Frage drei. Was trinkt Anna zum Frühstück?",
+   "ar": "السؤال الثالث. ماذا تشرب آنا في الفطور؟",
+   "start": 851.0,
+   "end": 854.72
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Schwarzen Tee mit etwas Milch.",
+   "ar": "شاياً أسود مع قليل من الحليب.",
+   "start": 855.07,
+   "end": 858.15
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Frage vier. Wann geht Anna aus dem Haus?",
+   "ar": "السؤال الرابع. متى تخرج آنا من البيت؟",
+   "start": 858.5,
+   "end": 862.78
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Um Viertel nach sieben.",
+   "ar": "في السابعة والربع.",
+   "start": 863.13,
+   "end": 865.09
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Hören wir die vier Antworten noch einmal, ohne Pause.",
+   "ar": "لنسمع الأجوبة الأربعة مرة أخرى، دون توقف.",
+   "start": 865.44,
+   "end": 869.4
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprechen Sie nach, ohne zu lesen.",
+   "ar": "ثماني جمل للنهاية. كرّروا بعدي، دون قراءة.",
+   "start": 870.4,
+   "end": 875.28
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Ich stehe nicht sofort auf.",
+   "ar": "لا أقوم فوراً.",
+   "start": 875.63,
+   "end": 878.15
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Ich öffne das Fenster und die Luft ist frisch.",
+   "ar": "أفتح النافذة والهواء منعش.",
+   "start": 878.5,
+   "end": 882.26
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Ich putze meine Zähne zwei Minuten, nicht mehr.",
+   "ar": "أنظّف أسناني دقيقتين، لا أكثر.",
+   "start": 882.61,
+   "end": 887.09
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Die Dusche macht mich wach.",
+   "ar": "الاستحمام يوقظني.",
+   "start": 887.44,
+   "end": 889.68
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Zuerst trinke ich ein großes Glas Wasser.",
+   "ar": "أولاً أشرب كأس ماء كبيراً.",
+   "start": 890.03,
+   "end": 893.95
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Ich esse Brot mit Käse und ein Ei.",
+   "ar": "آكل خبزاً مع جبن وبيضة.",
+   "start": 894.3,
+   "end": 898.3
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Ich gehe zwanzig Minuten zu Fuß.",
+   "ar": "أمشي عشرين دقيقة.",
+   "start": 898.65,
+   "end": 901.45
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Ein einfacher Morgen, aber gut organisiert.",
+   "ar": "صباح بسيط، لكنه منظّم جيداً.",
+   "start": 901.8,
+   "end": 905.48
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Das sind Ihre Hausaufgaben für heute.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 906.48,
+   "end": 909.36
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreiben Sie Ihren Morgen mit fünf Uhrzeiten.",
+   "ar": "الواجب الأول: اكتبوا صباحكم بخمس أوقات. مثلاً: أقوم في السابعة.",
+   "start": 909.71,
+   "end": 914.95
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: sagen Sie drei Dinge, die Sie am Morgen machen.",
+   "ar": "الواجب الثاني: قولوا ثلاثة أشياء تفعلونها في الصباح. مثلاً: أغسل وجهي، ألبس، أشرب شاياً.",
+   "start": 915.3,
+   "end": 920.38
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: sagen Sie, wann Sie aus dem Haus gehen.",
+   "ar": "الواجب الثالث: قولوا متى تخرجون من البيت. مثلاً: أخرج في الثامنة إلا ربعاً.",
+   "start": 920.73,
+   "end": 925.49
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: sagen Sie Ihre drei Sätze am Morgen: Ich bin wach, ich bin bereit, ich bin zufrieden.",
+   "ar": "الواجب الرابع: قولوا جملكم الثلاث في الصباح: أنا مستيقظ، أنا مستعد، أنا راضٍ.",
+   "start": 925.84,
+   "end": 935.32
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge erzähle ich von meiner Stadt.",
+   "ar": "في الحلقة القادمة أحكي عن مدينتي.",
+   "start": 935.67,
+   "end": 939.19
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Wir lernen, eine Stadt zu beschreiben: die Straßen, die Geschäfte und die Menschen.",
+   "ar": "سنتعلّم وصف مدينة: الشوارع، والمحلات، والناس.",
+   "start": 939.54,
+   "end": 946.62
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة على «دويتش أينفاخ».",
+   "start": 946.97,
+   "end": 950.65
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 193,
+  "ver": "5d08e4d0",
+  "prefix": "de-a1-ep11"
+ }
+}
