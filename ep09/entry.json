@@ -1,0 +1,1594 @@
+{
+ "id": "de-a1-ep09",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 9,
+ "titleEn": "Der erste Deutschkurs",
+ "titleAr": "أول درس للألمانية",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 811.52,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen bei «Deutsch Einfach», dem Podcast, der dir Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بكم في «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.56
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A1, Folge neun.",
+   "ar": "هذا المستوى المبتدئ الأول، الحلقة التاسعة.",
+   "start": 6.91,
+   "end": 10.47
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Heute beginnt Anna einen Deutschkurs. Sie lernt ihre Lehrerin kennen, stellt Fragen und übt mit der Klasse.",
+   "ar": "اليوم تبدأ آنا دورة لغة ألمانية. تتعرّف على معلّمتها، وتطرح أسئلة، وتتدرّب مع الصف.",
+   "start": 10.82,
+   "end": 19.78
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Höre das Gespräch, dann höre noch einmal und sprich laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 20.13,
+   "end": 25.33
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Wir benutzen einfache Wörter: der Kurs, die Lehrerin, das Buch, die Übung, die Frage und die Antwort.",
+   "ar": "سنستخدم كلمات بسيطة: الدورة، والمعلّمة، والكتاب، والتدريب، والسؤال، والجواب.",
+   "start": 25.68,
+   "end": 38.04
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Viele dieser Wörter kennst du schon aus deinen täglichen Videos.",
+   "ar": "أنتم تعرفون كثيراً من هذه الكلمات من خلال فيديوهاتكم اليومية.",
+   "start": 38.39,
+   "end": 42.83
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 43.18,
+   "end": 49.62
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn wichtige Sätze.",
+   "ar": "وفي النهاية نراجع معاً عشر جمل أساسية.",
+   "start": 49.97,
+   "end": 53.89
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Bist du bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 54.24,
+   "end": 56.72
+  },
+  {
+   "n": 10,
+   "speaker": "Lehrerin",
+   "en": "Guten Morgen! Sind Sie neu hier?",
+   "ar": "صباح الخير! هل أنت جديدة هنا؟",
+   "start": 57.72,
+   "end": 60.2
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Ja, ich bin neu. Mein Name ist Anna.",
+   "ar": "نعم، أنا جديدة. اسمي آنا.",
+   "start": 60.55,
+   "end": 63.67
+  },
+  {
+   "n": 12,
+   "speaker": "Lehrerin",
+   "en": "Willkommen, Anna. Ich bin Frau Berger.",
+   "ar": "أهلاً بك يا آنا. أنا السيدة بيرغر.",
+   "start": 64.02,
+   "end": 67.66
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Guten Morgen, Frau Berger. Freut mich.",
+   "ar": "صباح الخير يا سيدة بيرغر. تشرفنا.",
+   "start": 68.01,
+   "end": 70.89
+  },
+  {
+   "n": 14,
+   "speaker": "Lehrerin",
+   "en": "Wie lange lernen Sie schon Deutsch?",
+   "ar": "منذ متى تتعلّمين الألمانية؟",
+   "start": 71.24,
+   "end": 73.8
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Seit drei Monaten. Ich wohne hier.",
+   "ar": "منذ ثلاثة أشهر. أنا أسكن هنا.",
+   "start": 74.15,
+   "end": 77.11
+  },
+  {
+   "n": 16,
+   "speaker": "Lehrerin",
+   "en": "Sehr gut. Der Kurs ist zweimal pro Woche.",
+   "ar": "جيد جداً. الدورة مرتين في الأسبوع.",
+   "start": 77.46,
+   "end": 81.54
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Wann ist der Kurs?",
+   "ar": "متى الدورة؟",
+   "start": 81.89,
+   "end": 83.37
+  },
+  {
+   "n": 18,
+   "speaker": "Lehrerin",
+   "en": "Am Montag und am Mittwoch, von sechs bis acht.",
+   "ar": "يوم الاثنين والأربعاء، من السادسة إلى الثامنة.",
+   "start": 83.72,
+   "end": 87.88
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Am Abend? Das ist gut für mich.",
+   "ar": "في المساء؟ هذا جيد لي.",
+   "start": 88.23,
+   "end": 91.15
+  },
+  {
+   "n": 20,
+   "speaker": "Lehrerin",
+   "en": "Ja. Sie brauchen ein Buch und ein Heft.",
+   "ar": "نعم. تحتاجين كتاباً ودفتراً.",
+   "start": 91.5,
+   "end": 95.58
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Wo kaufe ich das Buch?",
+   "ar": "أين أشتري الكتاب؟",
+   "start": 95.93,
+   "end": 98.13
+  },
+  {
+   "n": 22,
+   "speaker": "Lehrerin",
+   "en": "Im Büro, im zweiten Stock.",
+   "ar": "في المكتب، في الطابق الثاني.",
+   "start": 98.48,
+   "end": 101.12
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Danke. Und wie viele Personen sind im Kurs?",
+   "ar": "شكراً. وكم شخصاً في الدورة؟",
+   "start": 101.47,
+   "end": 105.75
+  },
+  {
+   "n": 24,
+   "speaker": "Lehrerin",
+   "en": "Zwölf Personen. Aus acht Ländern.",
+   "ar": "اثنا عشر شخصاً. من ثمانية بلدان.",
+   "start": 106.1,
+   "end": 109.62
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Das ist interessant.",
+   "ar": "هذا مثير للاهتمام.",
+   "start": 109.97,
+   "end": 111.73
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Teil eins. Anna kommt in den Kurs und spricht zum ersten Mal mit der Lehrerin.",
+   "ar": "الجزء الأول. تدخل آنا الدورة وتتحدث مع المعلّمة للمرة الأولى.",
+   "start": 112.73,
+   "end": 119.65
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Sind Sie neu hier?",
+   "ar": "هل أنت جديدة هنا؟",
+   "start": 120.0,
+   "end": 121.8
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Ja, ich bin neu. Mein Name ist Anna.",
+   "ar": "نعم، أنا جديدة. اسمي آنا.",
+   "start": 122.15,
+   "end": 125.55
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Wie lange lernen Sie schon Deutsch?",
+   "ar": "منذ متى تتعلّمين الألمانية؟",
+   "start": 125.9,
+   "end": 128.58
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Seit drei Monaten.",
+   "ar": "منذ ثلاثة أشهر.",
+   "start": 128.93,
+   "end": 130.93
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Der Kurs ist zweimal pro Woche.",
+   "ar": "الدورة مرتين في الأسبوع.",
+   "start": 131.28,
+   "end": 134.4
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Sie brauchen ein Buch und ein Heft.",
+   "ar": "تحتاجين كتاباً ودفتراً.",
+   "start": 134.75,
+   "end": 138.15
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Wo kaufe ich das Buch?",
+   "ar": "أين أشتري الكتاب؟",
+   "start": 138.5,
+   "end": 140.66
+  },
+  {
+   "n": 34,
+   "speaker": "Lehrerin",
+   "en": "So, fangen wir an. Öffnen Sie das Buch auf Seite zwölf.",
+   "ar": "حسناً، لنبدأ. افتحوا الكتاب على الصفحة الثانية عشرة.",
+   "start": 141.66,
+   "end": 146.42
+  },
+  {
+   "n": 35,
+   "speaker": "Lehrerin",
+   "en": "Hören Sie die Sätze und sprechen Sie nach.",
+   "ar": "استمعوا إلى الجمل وكرّروا بعدي.",
+   "start": 146.77,
+   "end": 150.13
+  },
+  {
+   "n": 36,
+   "speaker": "Lehrerin",
+   "en": "Ich heiße Anna. Ich komme aus Ägypten.",
+   "ar": "اسمي آنا. أنا من مصر.",
+   "start": 150.48,
+   "end": 154.12
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Ich heiße Anna. Ich komme aus Ägypten.",
+   "ar": "اسمي آنا. أنا من مصر.",
+   "start": 154.47,
+   "end": 158.15
+  },
+  {
+   "n": 38,
+   "speaker": "Lehrerin",
+   "en": "Sehr gut. Und jetzt Sie, bitte.",
+   "ar": "جيد جداً. والآن أنت، من فضلك.",
+   "start": 158.5,
+   "end": 161.54
+  },
+  {
+   "n": 39,
+   "speaker": "Mitschüler",
+   "en": "Ich heiße Karim. Ich komme aus Marokko.",
+   "ar": "اسمي كريم. أنا من المغرب.",
+   "start": 161.89,
+   "end": 165.69
+  },
+  {
+   "n": 40,
+   "speaker": "Lehrerin",
+   "en": "Danke, Karim. Anna, haben Sie eine Frage?",
+   "ar": "شكراً يا كريم. آنا، هل لديك سؤال؟",
+   "start": 166.04,
+   "end": 169.92
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Ja. Was bedeutet «die Übung»?",
+   "ar": "نعم. ماذا تعني «die Übung»؟",
+   "start": 170.27,
+   "end": 173.35
+  },
+  {
+   "n": 42,
+   "speaker": "Lehrerin",
+   "en": "«Die Übung» ist exercise. Verstehen Sie?",
+   "ar": "«die Übung» تعني التمرين. هل فهمتِ؟",
+   "start": 173.7,
+   "end": 177.94
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Ja, jetzt verstehe ich.",
+   "ar": "نعم، الآن فهمت.",
+   "start": 178.29,
+   "end": 180.89
+  },
+  {
+   "n": 44,
+   "speaker": "Lehrerin",
+   "en": "Gut. Machen wir Übung drei. Lesen Sie den Satz, Anna.",
+   "ar": "جيد. لنعمل التمرين الثالث. اقرئي الجملة يا آنا.",
+   "start": 181.24,
+   "end": 185.84
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "«Wo wohnen Sie?» Ich wohne in der Gartenstraße.",
+   "ar": "«أين تسكنون؟» أسكن في شارع الحديقة.",
+   "start": 186.19,
+   "end": 190.55
+  },
+  {
+   "n": 46,
+   "speaker": "Lehrerin",
+   "en": "Perfekt. Karim, fragen Sie Anna.",
+   "ar": "ممتاز. كريم، اسأل آنا.",
+   "start": 190.9,
+   "end": 194.34
+  },
+  {
+   "n": 47,
+   "speaker": "Mitschüler",
+   "en": "Woher kommen Sie, Anna?",
+   "ar": "من أين أنت يا آنا؟",
+   "start": 194.69,
+   "end": 196.49
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Ich komme aus Ägypten, aber ich wohne jetzt in Deutschland.",
+   "ar": "أنا من مصر، لكنني أسكن الآن في ألمانيا.",
+   "start": 196.84,
+   "end": 201.36
+  },
+  {
+   "n": 49,
+   "speaker": "Lehrerin",
+   "en": "Sehr gut. Sie sprechen schon gut.",
+   "ar": "جيد جداً. أنت تتحدثين جيداً بالفعل.",
+   "start": 201.71,
+   "end": 205.11
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Danke. Ich übe jeden Tag zu Hause.",
+   "ar": "شكراً. أتدرّب كل يوم في البيت.",
+   "start": 205.46,
+   "end": 208.54
+  },
+  {
+   "n": 51,
+   "speaker": "Lehrerin",
+   "en": "Das ist der richtige Weg.",
+   "ar": "هذا هو الطريق الصحيح.",
+   "start": 208.89,
+   "end": 211.05
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Teil zwei. Im Unterricht liest Anna laut, stellt eine Frage und antwortet.",
+   "ar": "الجزء الثاني. في الدرس تقرأ آنا بصوت عالٍ، وتطرح سؤالاً، وتجيب.",
+   "start": 212.05,
+   "end": 218.73
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Öffnen Sie das Buch auf Seite zwölf.",
+   "ar": "افتحوا الكتاب على الصفحة الثانية عشرة.",
+   "start": 219.08,
+   "end": 221.96
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Hören Sie die Sätze und sprechen Sie nach.",
+   "ar": "استمعوا إلى الجمل وكرّروا بعدي.",
+   "start": 222.31,
+   "end": 225.51
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Haben Sie eine Frage?",
+   "ar": "هل لديك سؤال؟",
+   "start": 225.86,
+   "end": 227.54
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Was bedeutet «die Übung»?",
+   "ar": "ماذا تعني «die Übung»؟",
+   "start": 227.89,
+   "end": 230.89
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Jetzt verstehe ich.",
+   "ar": "الآن فهمت.",
+   "start": 231.24,
+   "end": 233.08
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Woher kommen Sie?",
+   "ar": "من أين أنت؟",
+   "start": 233.43,
+   "end": 234.87
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Ich übe jeden Tag zu Hause.",
+   "ar": "أتدرّب كل يوم في البيت.",
+   "start": 235.22,
+   "end": 237.86
+  },
+  {
+   "n": 60,
+   "speaker": "Mitschüler",
+   "en": "Anna, wie war der Kurs für dich?",
+   "ar": "آنا، كيف كانت الدورة بالنسبة لك؟",
+   "start": 238.86,
+   "end": 241.7
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Gut. Aber die Grammatik ist schwierig.",
+   "ar": "جيدة. لكن القواعد صعبة.",
+   "start": 242.05,
+   "end": 245.25
+  },
+  {
+   "n": 62,
+   "speaker": "Mitschüler",
+   "en": "Ja, sehr schwierig. Die Artikel!",
+   "ar": "نعم، صعبة جداً. أدوات التعريف!",
+   "start": 245.6,
+   "end": 248.88
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Der, die, das. Ich mache viele Fehler.",
+   "ar": "«der» و«die» و«das». أخطئ كثيراً.",
+   "start": 249.23,
+   "end": 253.95
+  },
+  {
+   "n": 64,
+   "speaker": "Mitschüler",
+   "en": "Ich auch. Aber Frau Berger hilft immer.",
+   "ar": "وأنا أيضاً. لكن السيدة بيرغر تساعد دائماً.",
+   "start": 254.3,
+   "end": 257.7
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Ja. Sie spricht langsam und deutlich.",
+   "ar": "نعم. هي تتحدث ببطء ووضوح.",
+   "start": 258.05,
+   "end": 262.33
+  },
+  {
+   "n": 66,
+   "speaker": "Mitschüler",
+   "en": "Machen wir die Hausaufgaben zusammen?",
+   "ar": "هل نعمل الواجبات معاً؟",
+   "start": 262.68,
+   "end": 265.56
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Gern. Wann hast du Zeit?",
+   "ar": "بسرور. متى لديك وقت؟",
+   "start": 265.91,
+   "end": 268.59
+  },
+  {
+   "n": 68,
+   "speaker": "Mitschüler",
+   "en": "Am Donnerstag nach der Arbeit.",
+   "ar": "يوم الخميس بعد العمل.",
+   "start": 268.94,
+   "end": 272.06
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Gut. Um sieben im Café neben der Schule?",
+   "ar": "جيد. في السابعة في المقهى بجانب المدرسة؟",
+   "start": 272.41,
+   "end": 275.85
+  },
+  {
+   "n": 70,
+   "speaker": "Mitschüler",
+   "en": "Perfekt. Bis Donnerstag!",
+   "ar": "ممتاز. إلى الخميس!",
+   "start": 276.2,
+   "end": 278.52
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Anna? Du bist spät. Wie war der Kurs?",
+   "ar": "آنا؟ لقد تأخرتِ. كيف كانت الدورة؟",
+   "start": 279.52,
+   "end": 283.28
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Sehr gut. Ich habe neue Wörter gelernt.",
+   "ar": "جيدة جداً. تعلّمت كلمات جديدة.",
+   "start": 283.63,
+   "end": 287.11
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Welche Wörter?",
+   "ar": "أي كلمات؟",
+   "start": 287.46,
+   "end": 289.3
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Die Übung, die Frage, die Antwort und der Fehler.",
+   "ar": "التمرين، والسؤال، والجواب، والخطأ.",
+   "start": 289.65,
+   "end": 296.97
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Der Fehler? Du machst keine Fehler!",
+   "ar": "الخطأ؟ أنت لا تخطئين!",
+   "start": 297.32,
+   "end": 300.32
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Doch. Aber Fehler sind normal. Fehler sind gut.",
+   "ar": "بلى. لكن الأخطاء طبيعية. الأخطاء جيدة.",
+   "start": 300.67,
+   "end": 304.95
+  },
+  {
+   "n": 77,
+   "speaker": "Jonas",
+   "en": "Das sagt meine Lehrerin auch immer.",
+   "ar": "هذا ما تقوله معلّمتي أيضاً دائماً.",
+   "start": 305.3,
+   "end": 307.62
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Teil drei. Nach dem Kurs sprechen Anna und Karim über die Grammatik, und zu Hause fragt Jonas nach.",
+   "ar": "الجزء الثالث. بعد الدرس تتحدث آنا وكريم عن القواعد، وفي البيت يسأل يوناس.",
+   "start": 308.62,
+   "end": 317.14
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Wie war der Kurs für dich?",
+   "ar": "كيف كانت الدورة بالنسبة لك؟",
+   "start": 317.49,
+   "end": 319.69
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Die Grammatik ist schwierig.",
+   "ar": "القواعد صعبة.",
+   "start": 320.04,
+   "end": 322.56
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Ich mache viele Fehler.",
+   "ar": "أخطئ كثيراً.",
+   "start": 322.91,
+   "end": 325.23
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Sie spricht langsam und deutlich.",
+   "ar": "هي تتحدث ببطء ووضوح.",
+   "start": 325.58,
+   "end": 328.46
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Machen wir die Hausaufgaben zusammen?",
+   "ar": "هل نعمل الواجبات معاً؟",
+   "start": 328.81,
+   "end": 331.41
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Ich habe neue Wörter gelernt.",
+   "ar": "تعلّمت كلمات جديدة.",
+   "start": 331.76,
+   "end": 334.32
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Fehler sind normal. Fehler sind gut.",
+   "ar": "الأخطاء طبيعية. الأخطاء جيدة.",
+   "start": 334.67,
+   "end": 338.11
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir die Wörter. Ich sage jedes Wort zweimal. Sprich nach.",
+   "ar": "الآن نتدرّب على الكلمات. أقول كل كلمة مرتين. كرّروا بعدي.",
+   "start": 339.11,
+   "end": 345.07
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "der Kurs",
+   "ar": "الدورة",
+   "start": 345.42,
+   "end": 346.98
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "der Kurs",
+   "ar": "الدورة",
+   "start": 347.33,
+   "end": 348.73
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "die Lehrerin",
+   "ar": "المعلّمة",
+   "start": 349.08,
+   "end": 350.92
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "die Lehrerin",
+   "ar": "المعلّمة",
+   "start": 351.27,
+   "end": 353.11
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "das Buch",
+   "ar": "الكتاب",
+   "start": 353.46,
+   "end": 354.78
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "das Buch",
+   "ar": "الكتاب",
+   "start": 355.13,
+   "end": 356.53
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "das Heft",
+   "ar": "الدفتر",
+   "start": 356.88,
+   "end": 358.32
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "das Heft",
+   "ar": "الدفتر",
+   "start": 358.67,
+   "end": 360.15
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "die Übung",
+   "ar": "التمرين",
+   "start": 360.5,
+   "end": 362.18
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "die Übung",
+   "ar": "التمرين",
+   "start": 362.53,
+   "end": 363.97
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "die Frage",
+   "ar": "السؤال",
+   "start": 364.32,
+   "end": 365.76
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "die Frage",
+   "ar": "السؤال",
+   "start": 366.11,
+   "end": 367.47
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "die Antwort",
+   "ar": "الجواب",
+   "start": 367.82,
+   "end": 369.18
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "die Antwort",
+   "ar": "الجواب",
+   "start": 369.53,
+   "end": 371.13
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "der Fehler",
+   "ar": "الخطأ",
+   "start": 371.48,
+   "end": 372.68
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "der Fehler",
+   "ar": "الخطأ",
+   "start": 373.03,
+   "end": 374.51
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "die Grammatik",
+   "ar": "القواعد",
+   "start": 374.86,
+   "end": 376.42
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "die Grammatik",
+   "ar": "القواعد",
+   "start": 376.77,
+   "end": 378.61
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "verstehen",
+   "ar": "يفهم",
+   "start": 378.96,
+   "end": 380.28
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "verstehen",
+   "ar": "يفهم",
+   "start": 380.63,
+   "end": 382.03
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Vier Fragen. Hören Sie die Frage und antworten Sie laut. Ihre Runde.",
+   "ar": "أربعة أسئلة. استمعوا إلى السؤال وأجيبوا بصوت عالٍ. دوركم.",
+   "start": 383.03,
+   "end": 389.31
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Wann ist der Kurs?",
+   "ar": "متى الدورة؟",
+   "start": 394.99,
+   "end": 396.91
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Wie viele Personen sind im Kurs? Ihre Runde.",
+   "ar": "كم شخصاً في الدورة؟ دوركم.",
+   "start": 397.26,
+   "end": 401.66
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Was bedeutet «die Übung»?",
+   "ar": "ماذا تعني «die Übung»؟",
+   "start": 407.34,
+   "end": 409.94
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Wann machen Anna und Karim die Hausaufgaben? Ihre Runde.",
+   "ar": "متى تعمل آنا وكريم الواجبات؟ دوركم.",
+   "start": 410.29,
+   "end": 415.29
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Ein kleines Gespräch im Kurs. Hören Sie zu und sprechen Sie dann die zweite Zeile.",
+   "ar": "حوار صغير في الدرس. استمعوا، ثم قولوا السطر الثاني.",
+   "start": 416.29,
+   "end": 423.05
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Entschuldigung, was bedeutet dieses Wort?",
+   "ar": "المعذرة، ماذا تعني هذه الكلمة؟",
+   "start": 423.4,
+   "end": 426.96
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Das bedeutet «Übung».",
+   "ar": "هذه تعني «التمرين».",
+   "start": 427.31,
+   "end": 429.55
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Können Sie das bitte wiederholen?",
+   "ar": "هل يمكنكم تكرار ذلك من فضلكم؟",
+   "start": 429.9,
+   "end": 432.46
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Ja, natürlich. Übung.",
+   "ar": "نعم، بالطبع. تمرين.",
+   "start": 432.81,
+   "end": 435.73
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Danke, jetzt verstehe ich.",
+   "ar": "شكراً، الآن فهمت.",
+   "start": 436.08,
+   "end": 438.6
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Und noch ein kleines Gespräch, diesmal in der Pause.",
+   "ar": "وحوار صغير آخر، هذه المرة في الاستراحة.",
+   "start": 439.6,
+   "end": 443.64
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Woher kommst du?",
+   "ar": "من أين أنت؟",
+   "start": 443.99,
+   "end": 445.51
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Ich komme aus Marokko. Und du?",
+   "ar": "أنا من المغرب. وأنتِ؟",
+   "start": 445.86,
+   "end": 448.86
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Ich komme aus Ägypten.",
+   "ar": "أنا من مصر.",
+   "start": 449.21,
+   "end": 451.41
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Wie lange bist du schon hier?",
+   "ar": "منذ متى أنت هنا؟",
+   "start": 451.76,
+   "end": 453.96
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Seit drei Monaten.",
+   "ar": "منذ ثلاثة أشهر.",
+   "start": 454.31,
+   "end": 456.39
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Noch ein kleines Gespräch, diesmal am Telefon.",
+   "ar": "وحوار صغير آخر، هذه المرة على الهاتف.",
+   "start": 457.39,
+   "end": 460.95
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Hallo Anna, hier ist Karim. Hast du das Buch?",
+   "ar": "مرحباً آنا، أنا كريم. هل عندك الكتاب؟",
+   "start": 461.3,
+   "end": 465.22
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Ja, ich habe es gekauft.",
+   "ar": "نعم، اشتريته.",
+   "start": 465.57,
+   "end": 467.89
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Super. Bringst du es morgen mit?",
+   "ar": "رائع. هل تحضره غداً؟",
+   "start": 468.24,
+   "end": 470.76
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Ja, natürlich. Bis morgen!",
+   "ar": "نعم، بالطبع. إلى الغد!",
+   "start": 471.11,
+   "end": 473.79
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Eine schnelle Wiederholung. Ich sage den Satz, Sie wiederholen ihn.",
+   "ar": "مراجعة سريعة. أقول الجملة، وتكرّرونها.",
+   "start": 474.79,
+   "end": 479.71
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Sind Sie neu hier?",
+   "ar": "هل أنت جديدة هنا؟",
+   "start": 480.06,
+   "end": 481.66
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Wie lange lernen Sie schon Deutsch?",
+   "ar": "منذ متى تتعلّمين الألمانية؟",
+   "start": 482.01,
+   "end": 484.93
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Öffnen Sie das Buch auf Seite zwölf.",
+   "ar": "افتحوا الكتاب على الصفحة الثانية عشرة.",
+   "start": 485.28,
+   "end": 488.52
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Haben Sie eine Frage? Ihre Runde.",
+   "ar": "هل لديك سؤال؟ دوركم.",
+   "start": 488.87,
+   "end": 491.67
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Was bedeutet dieses Wort?",
+   "ar": "ماذا تعني هذه الكلمة؟",
+   "start": 497.35,
+   "end": 499.91
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Können Sie das bitte wiederholen?",
+   "ar": "هل يمكنكم تكرار ذلك من فضلكم؟",
+   "start": 500.26,
+   "end": 502.58
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Ich mache viele Fehler.",
+   "ar": "أخطئ كثيراً.",
+   "start": 502.93,
+   "end": 505.13
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Fehler sind normal.",
+   "ar": "الأخطاء طبيعية.",
+   "start": 505.48,
+   "end": 507.48
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: fragen im Kurs. Drei Sätze, die immer helfen.",
+   "ar": "نقطة أخيرة: السؤال في الدرس. ثلاث جمل تساعد دائماً.",
+   "start": 508.48,
+   "end": 514.64
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Wie sagt man das auf Deutsch?",
+   "ar": "كيف نقول ذلك بالألمانية؟",
+   "start": 514.99,
+   "end": 517.03
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Können Sie das bitte wiederholen?",
+   "ar": "هل يمكنكم تكرار ذلك من فضلكم؟",
+   "start": 517.38,
+   "end": 519.78
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Ich verstehe das nicht. Können Sie mir helfen?",
+   "ar": "أنا لا أفهم ذلك. هل يمكنكم مساعدتي؟",
+   "start": 520.13,
+   "end": 523.73
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprechen Sie nach, ohne zu lesen.",
+   "ar": "ثماني جمل للنهاية. كرّروا بعدي، دون قراءة.",
+   "start": 524.73,
+   "end": 529.37
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Ich bin neu hier.",
+   "ar": "أنا جديدة هنا.",
+   "start": 529.72,
+   "end": 531.28
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Wie lange lernen Sie Deutsch?",
+   "ar": "منذ متى تتعلّمون الألمانية؟",
+   "start": 531.63,
+   "end": 534.35
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Ich verstehe das nicht.",
+   "ar": "أنا لا أفهم ذلك.",
+   "start": 534.7,
+   "end": 536.9
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Wie sagt man das auf Deutsch?",
+   "ar": "كيف نقول ذلك بالألمانية؟",
+   "start": 537.25,
+   "end": 539.65
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Können Sie das wiederholen?",
+   "ar": "هل يمكنكم تكرار ذلك؟",
+   "start": 540.0,
+   "end": 542.08
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Ich übe jeden Tag.",
+   "ar": "أتدرّب كل يوم.",
+   "start": 542.43,
+   "end": 544.67
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Ich mache noch Fehler.",
+   "ar": "ما زلت أخطئ.",
+   "start": 545.02,
+   "end": 547.14
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Danke für Ihre Hilfe!",
+   "ar": "شكراً على مساعدتكم!",
+   "start": 547.49,
+   "end": 549.61
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze für den Unterricht.",
+   "ar": "آخر تدريب: ست جمل للدرس.",
+   "start": 550.61,
+   "end": 554.65
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Entschuldigung, ich habe eine Frage.",
+   "ar": "المعذرة، عندي سؤال.",
+   "start": 555.0,
+   "end": 557.32
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Wie schreibt man das?",
+   "ar": "كيف يُكتب ذلك؟",
+   "start": 557.67,
+   "end": 559.59
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Sprechen Sie bitte langsam.",
+   "ar": "تحدثوا ببطء من فضلكم.",
+   "start": 559.94,
+   "end": 562.5
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Ich habe die Hausaufgaben gemacht.",
+   "ar": "لقد عملت الواجبات.",
+   "start": 562.85,
+   "end": 565.57
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Können wir die Übung zusammen machen?",
+   "ar": "هل يمكننا عمل التمرين معاً؟",
+   "start": 565.92,
+   "end": 568.52
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Bis zum nächsten Kurs!",
+   "ar": "إلى الدرس القادم!",
+   "start": 568.87,
+   "end": 570.83
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Jetzt ist Zeit für die Wiederholung. Zehn wichtige Sätze aus der Geschichte von heute.",
+   "ar": "الآن وقت المراجعة. عشر جمل أساسية من قصة اليوم.",
+   "start": 571.83,
+   "end": 578.31
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Ich sage jeden Satz zweimal. Beim zweiten Mal sprechen Sie mit.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية قولوها معي.",
+   "start": 578.66,
+   "end": 583.7
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich bin neu hier.",
+   "ar": "رقم واحد. أنا جديدة هنا.",
+   "start": 584.05,
+   "end": 587.17
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bin neu hier. Ihre Runde.",
+   "ar": "مرة أخرى: أنا جديدة هنا. دوركم.",
+   "start": 587.52,
+   "end": 592.0
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Wie lange lernen Sie Deutsch?",
+   "ar": "رقم اثنان. منذ متى تتعلّمون الألمانية؟",
+   "start": 597.68,
+   "end": 601.84
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wie lange lernen Sie Deutsch? Ihre Runde.",
+   "ar": "مرة أخرى: منذ متى تتعلّمون الألمانية؟ دوركم.",
+   "start": 602.19,
+   "end": 607.39
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Nummer drei. Der Kurs ist zweimal pro Woche.",
+   "ar": "رقم ثلاثة. الدورة مرتين في الأسبوع.",
+   "start": 613.07,
+   "end": 617.23
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Noch einmal: Der Kurs ist zweimal pro Woche. Ihre Runde.",
+   "ar": "مرة أخرى: الدورة مرتين في الأسبوع. دوركم.",
+   "start": 617.58,
+   "end": 623.7
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Nummer vier. Ich brauche ein Buch und ein Heft.",
+   "ar": "رقم أربعة. أحتاج كتاباً ودفتراً.",
+   "start": 629.38,
+   "end": 634.18
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich brauche ein Buch und ein Heft. Ihre Runde.",
+   "ar": "مرة أخرى: أحتاج كتاباً ودفتراً. دوركم.",
+   "start": 634.53,
+   "end": 640.01
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Öffnen Sie das Buch auf Seite zwölf.",
+   "ar": "رقم خمسة. افتحوا الكتاب على الصفحة الثانية عشرة.",
+   "start": 645.69,
+   "end": 650.29
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Noch einmal: Öffnen Sie das Buch auf Seite zwölf. Ihre Runde.",
+   "ar": "مرة أخرى: افتحوا الكتاب على الصفحة الثانية عشرة. دوركم.",
+   "start": 650.64,
+   "end": 656.36
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Was bedeutet dieses Wort?",
+   "ar": "رقم ستة. ماذا تعني هذه الكلمة؟",
+   "start": 662.04,
+   "end": 665.8
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Noch einmal: Was bedeutet dieses Wort? Ihre Runde.",
+   "ar": "مرة أخرى: ماذا تعني هذه الكلمة؟ دوركم.",
+   "start": 666.15,
+   "end": 671.39
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Können Sie das bitte wiederholen?",
+   "ar": "رقم سبعة. هل يمكنكم تكرار ذلك من فضلكم؟",
+   "start": 677.07,
+   "end": 680.79
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Noch einmal: Können Sie das bitte wiederholen? Ihre Runde.",
+   "ar": "مرة أخرى: هل يمكنكم تكرار ذلك من فضلكم؟ دوركم.",
+   "start": 681.14,
+   "end": 685.98
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Nummer acht. Jetzt verstehe ich.",
+   "ar": "رقم ثمانية. الآن فهمت.",
+   "start": 691.66,
+   "end": 694.9
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Noch einmal: Jetzt verstehe ich. Ihre Runde.",
+   "ar": "مرة أخرى: الآن فهمت. دوركم.",
+   "start": 695.25,
+   "end": 699.65
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ich mache noch viele Fehler.",
+   "ar": "رقم تسعة. ما زلت أخطئ كثيراً.",
+   "start": 705.33,
+   "end": 709.01
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich mache noch viele Fehler. Ihre Runde.",
+   "ar": "مرة أخرى: ما زلت أخطئ كثيراً. دوركم.",
+   "start": 709.36,
+   "end": 714.6
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Machen wir die Hausaufgaben zusammen?",
+   "ar": "رقم عشرة. هل نعمل الواجبات معاً؟",
+   "start": 720.28,
+   "end": 724.32
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Noch einmal: Machen wir die Hausaufgaben zusammen? Ihre Runde.",
+   "ar": "مرة أخرى: هل نعمل الواجبات معاً؟ دوركم.",
+   "start": 724.67,
+   "end": 730.51
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Das sind Ihre Hausaufgaben für heute.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 731.51,
+   "end": 734.27
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: lernen Sie zehn Wörter aus dem Kurs.",
+   "ar": "الواجب الأول: تعلّموا عشر كلمات من الدرس.",
+   "start": 734.62,
+   "end": 739.78
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreiben Sie drei Fragen für die Lehrerin.",
+   "ar": "الواجب الثاني: اكتبوا ثلاثة أسئلة للمعلّمة.",
+   "start": 740.13,
+   "end": 745.05
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: lesen Sie eine Seite laut.",
+   "ar": "الواجب الثالث: اقرأوا صفحة بصوت عالٍ.",
+   "start": 745.4,
+   "end": 749.36
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: üben Sie «verstehen» und «wiederholen».",
+   "ar": "الواجب الرابع: تدرّبوا على «verstehen» و«wiederholen».",
+   "start": 749.71,
+   "end": 754.95
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Sprechen Sie Ihre Sätze heute dreimal laut. Laut ist das Geheimnis.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي هو السر.",
+   "start": 755.3,
+   "end": 760.86
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hören Sie die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة مرة أخرى غداً.",
+   "start": 761.21,
+   "end": 766.29
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge zieht Anna in eine neue Wohnung.",
+   "ar": "في الحلقة القادمة تنتقل آنا إلى شقة جديدة.",
+   "start": 766.64,
+   "end": 770.92
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil Ihrer Reise mit Ihren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 771.27,
+   "end": 776.19
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Sehen Sie Ihr Video jeden Tag, lernen Sie Ihre Sätze und hören Sie den Podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 776.54,
+   "end": 783.42
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werden Sie Deutsch sprechen.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 783.77,
+   "end": 788.85
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Danke, dass Sie «Deutsch Einfach» gehört haben, Niveau A1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الأول.",
+   "start": 789.2,
+   "end": 794.16
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسامة، وإلى لقاء قريب.",
+   "start": 794.51,
+   "end": 798.27
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 798.62,
+   "end": 804.14
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 804.49,
+   "end": 808.13
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة على «دويتش أينفاخ».",
+   "start": 808.48,
+   "end": 811.52
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 195,
+  "ver": "d462d091",
+  "prefix": "de-a1-ep09"
+ }
+}

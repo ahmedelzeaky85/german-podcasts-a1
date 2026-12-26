@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep09",
+ "order": 9,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Der erste Deutschkurs",
+ "titleAr": "أول درس للألمانية",
+ "durationSeconds": 811.52,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17273505,
+   "sha256": "753eb55ecf4dd3f659b8e5fafd02afb6d26b60a61721bf20c7de7c36fcd2b774"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 12162327,
+   "sha256": "2c19e338646b989476c75feff6a08f42ca05ed9c7a1cffc5bd62376c69a55ae0"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 10010942,
+   "sha256": "98c6dba5230476903cec213805800e137ac75138f258944bc800c67769f64840"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 195,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 195,
+  "ver": "d462d091",
+  "prefix": "de-a1-ep09"
+ },
+ "arVtt": "ep09.ar.vtt",
+ "arVttBytes": 17060,
+ "arVttSha256": "5c787e22d4c686c81ce642ee92f13e8c0fe93c393a9a324f8e35525c8694aa1f",
+ "arabicLatinLines": []
+}
