@@ -1,0 +1,1512 @@
+{
+ "id": "de-a1-ep19",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 19,
+ "titleEn": "Was noch schwierig ist",
+ "titleAr": "ما زال صعباً",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 897.48,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep19/720.mp4",
+   "bytes": 22334833,
+   "producerVerified": false,
+   "sha256": "7a69a3d47776a01c0e238b1ea19c7972451825021ec4501f66fda82e0902b506"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep19/480.mp4",
+   "bytes": 14869829,
+   "producerVerified": false,
+   "sha256": "4a2d22de227ac115378a55e455f15eab09795e347c3e54805176b9e1e365439e"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep19/240.mp4",
+   "bytes": 12176031,
+   "producerVerified": false,
+   "sha256": "8cdab78dcc5a6be83e0196b3ca6b199aed52dee2fca8fbb0a505fd0aaad55c42"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep19/ep19.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen bei «Deutsch Einfach», Niveau A1, Folge neunzehn.",
+   "ar": "أهلاً بكم في «دويتش أينفاخ»، المستوى المبتدئ الأول، الحلقة التاسعة عشرة.",
+   "start": 0.0,
+   "end": 5.16
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Heute erzähle ich, was für mich noch schwierig ist. Ich sage die Wahrheit: es ist noch viel.",
+   "ar": "اليوم أحكي ما ما زال صعباً بالنسبة لي. أقول الحقيقة: ما زال هناك كثير.",
+   "start": 5.51,
+   "end": 12.39
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Wir benutzen einfache Wörter: der Fehler, die Angst, die Geduld, die Übung und der Mut.",
+   "ar": "سنستخدم كلمات بسيطة: الخطأ، والخوف، والصبر، والتمرين، والشجاعة.",
+   "start": 12.74,
+   "end": 22.42
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Hört zu und sprecht laut nach.",
+   "ar": "استمعوا وكرّروا بصوت عالٍ.",
+   "start": 22.77,
+   "end": 25.77
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Bist du bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 26.12,
+   "end": 28.64
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Erster Teil: die Artikel.",
+   "ar": "الجزء الأول: أدوات التعريف.",
+   "start": 29.64,
+   "end": 32.2
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Der, die, das. Drei kleine Wörter, ein großes Problem.",
+   "ar": "«der» و«die» و«das». ثلاث كلمات صغيرة، ومشكلة كبيرة.",
+   "start": 32.55,
+   "end": 38.39
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Ich weiß die Regel. Aber ich denke zu langsam.",
+   "ar": "أعرف القاعدة. لكنني أفكر ببطء شديد.",
+   "start": 38.74,
+   "end": 42.82
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Im Gespräch habe ich keine Zeit. Ich sage schnell «die» und es ist falsch.",
+   "ar": "في الحديث ليس عندي وقت. أقول «die» بسرعة ويكون خطأ.",
+   "start": 43.17,
+   "end": 48.29
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Der Tisch, die Tür, das Fenster. Ich sage manchmal: die Tisch.",
+   "ar": "الطاولة، والباب، والنافذة. أقول أحياناً: «die Tisch».",
+   "start": 48.64,
+   "end": 55.48
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Meine Kollegin sagt dann freundlich: der Tisch.",
+   "ar": "زميلتي تقول حينها بلطف: «der Tisch».",
+   "start": 55.83,
+   "end": 59.31
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Sie korrigiert mich nicht laut. Sie sagt es einfach noch einmal.",
+   "ar": "لا تصححني بصوت عالٍ. تقولها ببساطة مرة أخرى.",
+   "start": 59.66,
+   "end": 64.14
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Das ist die beste Methode. Ich höre es und ich merke es mir.",
+   "ar": "هذه أفضل طريقة. أسمعها وأحفظها.",
+   "start": 64.49,
+   "end": 69.37
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Ich habe ein Heft für die Artikel. Drei Spalten: der, die, das.",
+   "ar": "عندي دفتر لأدوات التعريف. ثلاثة أعمدة: «der» و«die» و«das».",
+   "start": 69.72,
+   "end": 76.76
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Jeden Abend schreibe ich fünf neue Wörter hinein.",
+   "ar": "كل مساء أكتب فيه خمس كلمات جديدة.",
+   "start": 77.11,
+   "end": 81.03
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Es ist langsam. Aber es wird besser. Langsam ist auch gut.",
+   "ar": "الأمر بطيء. لكنه يتحسن. البطء جيد أيضاً.",
+   "start": 81.38,
+   "end": 86.38
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Jetzt wiederholen wir die Sätze.",
+   "ar": "الآن نكرّر الجمل.",
+   "start": 86.73,
+   "end": 89.33
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Der, die, das. Drei kleine Wörter, ein großes Problem.",
+   "ar": "«der» و«die» و«das». ثلاث كلمات صغيرة، ومشكلة كبيرة.",
+   "start": 89.68,
+   "end": 96.56
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Ich weiß die Regel, aber ich denke zu langsam.",
+   "ar": "أعرف القاعدة، لكنني أفكر ببطء شديد.",
+   "start": 96.91,
+   "end": 100.79
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Im Gespräch habe ich keine Zeit.",
+   "ar": "في الحديث ليس عندي وقت.",
+   "start": 101.14,
+   "end": 103.7
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Sie korrigiert mich nicht laut.",
+   "ar": "هي لا تصححني بصوت عالٍ.",
+   "start": 104.05,
+   "end": 106.53
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Ich habe ein Heft für die Artikel.",
+   "ar": "عندي دفتر لأدوات التعريف.",
+   "start": 106.88,
+   "end": 109.52
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Jeden Abend schreibe ich fünf Wörter hinein.",
+   "ar": "كل مساء أكتب فيه خمس كلمات.",
+   "start": 109.87,
+   "end": 113.51
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Langsam ist auch gut.",
+   "ar": "البطء جيد أيضاً.",
+   "start": 113.86,
+   "end": 116.22
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Zweiter Teil: die Leute sprechen zu schnell.",
+   "ar": "الجزء الثاني: الناس يتحدثون بسرعة كبيرة.",
+   "start": 117.22,
+   "end": 121.02
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Im Kurs sprechen alle langsam. Auf der Straße ist es anders.",
+   "ar": "في الدورة الجميع يتحدثون ببطء. في الشارع الأمر مختلف.",
+   "start": 121.37,
+   "end": 126.85
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Die Leute sagen nicht «Ich habe» - sie sagen «Ich hab».",
+   "ar": "الناس لا يقولون «Ich habe» بل يقولون «Ich hab».",
+   "start": 127.2,
+   "end": 131.72
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Sie sagen nicht «das ist» - sie sagen «des is».",
+   "ar": "لا يقولون «das ist» بل يقولون «des is».",
+   "start": 132.07,
+   "end": 136.67
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Am Anfang habe ich gedacht: Das ist eine andere Sprache!",
+   "ar": "في البداية فكرت: هذه لغة أخرى!",
+   "start": 137.02,
+   "end": 141.22
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Ich habe oft nur die Hälfte verstanden. Und ich habe genickt.",
+   "ar": "كثيراً ما فهمت النصف فقط. وكنت أُومئ.",
+   "start": 141.57,
+   "end": 146.17
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Heute sage ich: Moment, bitte. Ich verstehe nicht alles.",
+   "ar": "اليوم أقول: لحظة، من فضلك. لا أفهم كل شيء.",
+   "start": 146.52,
+   "end": 151.4
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Die Leute sind freundlich. Sie sprechen dann langsamer.",
+   "ar": "الناس ودودون. حينها يتحدثون ببطء أكثر.",
+   "start": 151.75,
+   "end": 155.71
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Man muss nicht schüchtern sein. Man muss nur fragen.",
+   "ar": "لا يجب أن يكون المرء خجولاً. يجب فقط أن يسأل.",
+   "start": 156.06,
+   "end": 159.82
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Sehr gut. Jetzt der dritte Teil.",
+   "ar": "جيد جداً. الآن الجزء الثالث.",
+   "start": 160.17,
+   "end": 163.01
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Im Kurs sprechen alle langsam.",
+   "ar": "في الدورة الجميع يتحدثون ببطء.",
+   "start": 163.36,
+   "end": 166.8
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Auf der Straße ist es anders.",
+   "ar": "في الشارع الأمر مختلف.",
+   "start": 167.15,
+   "end": 169.83
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Ich habe oft nur die Hälfte verstanden.",
+   "ar": "كثيراً ما فهمت النصف فقط.",
+   "start": 170.18,
+   "end": 173.38
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Moment, bitte. Ich verstehe nicht alles.",
+   "ar": "لحظة، من فضلك. لا أفهم كل شيء.",
+   "start": 173.73,
+   "end": 177.25
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Sie sprechen dann langsamer.",
+   "ar": "حينها يتحدثون ببطء أكثر.",
+   "start": 177.6,
+   "end": 180.48
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Man muss nicht schüchtern sein.",
+   "ar": "لا يجب أن يكون المرء خجولاً.",
+   "start": 180.83,
+   "end": 182.99
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Man muss nur fragen.",
+   "ar": "يجب فقط أن يسأل.",
+   "start": 183.34,
+   "end": 185.18
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Dritter Teil: die Angst.",
+   "ar": "الجزء الثالث: الخوف.",
+   "start": 186.18,
+   "end": 188.86
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Ich habe oft Angst, einen Fehler zu machen. Besonders am Telefon.",
+   "ar": "كثيراً ما أخاف من ارتكاب خطأ. خصوصاً في الهاتف.",
+   "start": 189.21,
+   "end": 194.37
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Ich denke: Die Person denkt, ich bin dumm.",
+   "ar": "أفكر: الشخص يظن أنني غبية.",
+   "start": 194.72,
+   "end": 198.6
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Aber das ist nicht wahr. Die Leute denken das nicht.",
+   "ar": "لكن هذا ليس صحيحاً. الناس لا يظنون ذلك.",
+   "start": 198.95,
+   "end": 202.91
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Sie denken: Sie lernt Deutsch. Das ist gut.",
+   "ar": "هم يظنون: إنها تتعلّم الألمانية. هذا جيد.",
+   "start": 203.26,
+   "end": 207.3
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Ein Kollege hat mir gesagt: Ich spreche kein Arabisch. Du sprichst Deutsch!",
+   "ar": "زميل قال لي: أنا لا أتحدث العربية. أنت تتحدثين الألمانية!",
+   "start": 207.65,
+   "end": 212.85
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Das hat mir geholfen. Ich bin mutiger als früher.",
+   "ar": "هذا ساعدني. أنا أشجع من قبل.",
+   "start": 213.2,
+   "end": 216.88
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Mut heißt nicht, keine Angst haben. Mut heißt: mit Angst sprechen.",
+   "ar": "الشجاعة لا تعني عدم الخوف. الشجاعة تعني: التحدث مع الخوف.",
+   "start": 217.23,
+   "end": 222.99
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Sehr gut. Jetzt der vierte Teil.",
+   "ar": "جيد جداً. الآن الجزء الرابع.",
+   "start": 223.34,
+   "end": 226.42
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Ich habe Angst, einen Fehler zu machen.",
+   "ar": "أخاف من ارتكاب خطأ.",
+   "start": 226.77,
+   "end": 229.81
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Besonders am Telefon.",
+   "ar": "خصوصاً في الهاتف.",
+   "start": 230.16,
+   "end": 232.28
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Die Leute denken das nicht.",
+   "ar": "الناس لا يظنون ذلك.",
+   "start": 232.63,
+   "end": 234.79
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Ich bin mutiger als früher.",
+   "ar": "أنا أشجع من قبل.",
+   "start": 235.14,
+   "end": 237.74
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Mut heißt: mit Angst sprechen.",
+   "ar": "الشجاعة تعني: التحدث مع الخوف.",
+   "start": 238.09,
+   "end": 241.37
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Sie lernt Deutsch. Das ist gut.",
+   "ar": "إنها تتعلّم الألمانية. هذا جيد.",
+   "start": 241.72,
+   "end": 244.52
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Vierter Teil: die Geduld.",
+   "ar": "الجزء الرابع: الصبر.",
+   "start": 245.52,
+   "end": 248.52
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Ich möchte schnell lernen. Aber Sprache braucht Zeit.",
+   "ar": "أريد أن أتعلّم بسرعة. لكن اللغة تحتاج وقتاً.",
+   "start": 248.87,
+   "end": 253.55
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Manchmal lerne ich eine Woche lang und nichts passiert.",
+   "ar": "أحياناً أتعلّم أسبوعاً كاملاً ولا يحدث شيء.",
+   "start": 253.9,
+   "end": 257.94
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Dann höre ich einen Satz im Bus und verstehe ihn sofort. Plötzlich!",
+   "ar": "ثم أسمع جملة في الباص وأفهمها فوراً. فجأة!",
+   "start": 258.29,
+   "end": 263.49
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "So funktioniert Lernen. Es ist nicht gerade. Es ist wie eine Treppe.",
+   "ar": "هكذا يعمل التعلّم. ليس مستقيماً. إنه مثل السلّم.",
+   "start": 263.84,
+   "end": 269.84
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Manchmal steht man still. Dann kommt ein Schritt.",
+   "ar": "أحياناً يقف المرء مكانه. ثم تأتي خطوة.",
+   "start": 270.19,
+   "end": 274.51
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Ich habe Geduld gelernt. Das ist vielleicht das Wichtigste.",
+   "ar": "تعلّمت الصبر. ربما هذا هو الأهم.",
+   "start": 274.86,
+   "end": 279.22
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Jeden Tag ein bisschen. Nicht viel, aber jeden Tag.",
+   "ar": "كل يوم قليلاً. ليس كثيراً، لكن كل يوم.",
+   "start": 279.57,
+   "end": 284.01
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Jetzt fassen wir zusammen.",
+   "ar": "الآن نلخّص.",
+   "start": 284.36,
+   "end": 286.6
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Ich möchte schnell lernen.",
+   "ar": "أريد أن أتعلّم بسرعة.",
+   "start": 286.95,
+   "end": 289.75
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Sprache braucht Zeit.",
+   "ar": "اللغة تحتاج وقتاً.",
+   "start": 290.1,
+   "end": 292.42
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Plötzlich verstehe ich einen Satz.",
+   "ar": "فجأة أفهم جملة.",
+   "start": 292.77,
+   "end": 295.73
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Lernen ist wie eine Treppe.",
+   "ar": "التعلّم مثل السلّم.",
+   "start": 296.08,
+   "end": 298.68
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Jeden Tag ein bisschen.",
+   "ar": "كل يوم قليلاً.",
+   "start": 299.03,
+   "end": 301.63
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Noch etwas: meine lustigsten Fehler.",
+   "ar": "وشيء آخر: أطرف أخطائي.",
+   "start": 302.63,
+   "end": 305.91
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Einmal habe ich «Ich bin heiß» gesagt. Ich wollte sagen: Mir ist warm.",
+   "ar": "مرة قلت «Ich bin heiß». كنت أريد أن أقول: أشعر بالحر.",
+   "start": 306.26,
+   "end": 312.26
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Alle haben gelacht. Dann haben sie es mir erklärt.",
+   "ar": "الجميع ضحكوا. ثم شرحوا لي الأمر.",
+   "start": 312.61,
+   "end": 316.53
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Ein anderes Mal habe ich «Gift» gesagt. Ich meinte ein Geschenk.",
+   "ar": "مرة أخرى قلت «Gift». كنت أقصد هدية.",
+   "start": 316.88,
+   "end": 321.8
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "«Gift» heißt auf Deutsch «سُم». Das war ein großes Missverständnis!",
+   "ar": "«Gift» بالألمانية تعني «سُم». كان سوء فهم كبيراً!",
+   "start": 322.15,
+   "end": 327.87
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Meine Kollegin hat gesagt: Bitte sag nie wieder, du bringst Gift mit.",
+   "ar": "زميلتي قالت: من فضلك لا تقولي مرة أخرى إنك تحضرين سُماً.",
+   "start": 328.22,
+   "end": 333.46
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Fehler sind wie kleine Geschichten. Man erinnert sich an sie.",
+   "ar": "الأخطاء مثل قصص صغيرة. المرء يتذكرها.",
+   "start": 333.81,
+   "end": 338.25
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Fehler sind wie kleine Geschichten.",
+   "ar": "كرّروا: الأخطاء مثل قصص صغيرة.",
+   "start": 338.6,
+   "end": 343.4
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Einmal habe ich «Ich bin heiß» gesagt.",
+   "ar": "مرة قلت «Ich bin heiß».",
+   "start": 343.75,
+   "end": 347.11
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Ich wollte sagen: Mir ist warm.",
+   "ar": "كنت أريد أن أقول: أشعر بالحر.",
+   "start": 347.46,
+   "end": 350.14
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Alle haben gelacht.",
+   "ar": "الجميع ضحكوا.",
+   "start": 350.49,
+   "end": 352.53
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Das war ein großes Missverständnis.",
+   "ar": "كان سوء فهم كبيراً.",
+   "start": 352.88,
+   "end": 355.56
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Man erinnert sich an Fehler.",
+   "ar": "المرء يتذكر الأخطاء.",
+   "start": 355.91,
+   "end": 358.31
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Noch etwas: das Schreiben.",
+   "ar": "وشيء آخر: الكتابة.",
+   "start": 359.31,
+   "end": 361.91
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Sprechen ist schwer. Schreiben ist auch schwer, aber anders.",
+   "ar": "الكلام صعب. والكتابة صعبة أيضاً، لكن بشكل مختلف.",
+   "start": 362.26,
+   "end": 366.86
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Beim Schreiben habe ich Zeit. Ich kann nachdenken.",
+   "ar": "عند الكتابة عندي وقت. أستطيع التفكير.",
+   "start": 367.21,
+   "end": 371.21
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Ich schreibe jeden Tag drei Sätze in ein Heft.",
+   "ar": "أكتب كل يوم ثلاث جمل في دفتر.",
+   "start": 371.56,
+   "end": 375.72
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Meine Nachbarin liest sie und korrigiert sie mit einem roten Stift.",
+   "ar": "جارتي تقرأها وتصححها بقلم أحمر.",
+   "start": 376.07,
+   "end": 380.75
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Am Anfang war jede Seite rot. Jetzt ist es weniger.",
+   "ar": "في البداية كانت كل صفحة حمراء. الآن أصبح أقل.",
+   "start": 381.1,
+   "end": 385.58
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Ich schreibe auch E-Mails in der Arbeit. Kurz und einfach.",
+   "ar": "أكتب أيضاً رسائل في العمل. قصيرة وبسيطة.",
+   "start": 385.93,
+   "end": 390.65
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Mein Chef hat gesagt: Ihre E-Mails sind klar. Das ist gut.",
+   "ar": "مديري قال: رسائلكم واضحة. هذا جيد.",
+   "start": 391.0,
+   "end": 396.04
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Schreiben hilft beim Sprechen. Man hört die Sätze im Kopf.",
+   "ar": "الكتابة تساعد في الكلام. يسمع المرء الجمل في رأسه.",
+   "start": 396.39,
+   "end": 401.07
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Schreiben hilft beim Sprechen.",
+   "ar": "كرّروا: الكتابة تساعد في الكلام.",
+   "start": 401.42,
+   "end": 406.02
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Beim Schreiben habe ich Zeit.",
+   "ar": "عند الكتابة عندي وقت.",
+   "start": 406.37,
+   "end": 408.89
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Ich schreibe jeden Tag drei Sätze.",
+   "ar": "أكتب كل يوم ثلاث جمل.",
+   "start": 409.24,
+   "end": 412.6
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Sie korrigiert sie mit einem roten Stift.",
+   "ar": "تصححها بقلم أحمر.",
+   "start": 412.95,
+   "end": 416.71
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Meine E-Mails sind klar.",
+   "ar": "رسائلي واضحة.",
+   "start": 417.06,
+   "end": 419.18
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Schreiben hilft beim Sprechen.",
+   "ar": "الكتابة تساعد في الكلام.",
+   "start": 419.53,
+   "end": 422.01
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Und noch etwas: der Humor.",
+   "ar": "وشيء آخر: الفكاهة.",
+   "start": 423.01,
+   "end": 425.73
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Humor ist das Schwierigste in einer fremden Sprache.",
+   "ar": "الفكاهة هي الأصعب في لغة أجنبية.",
+   "start": 426.08,
+   "end": 430.0
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Ein Witz funktioniert mit Wörtern, die man kennt. Ich kenne noch nicht alle.",
+   "ar": "النكتة تعمل بكلمات يعرفها المرء. أنا لا أعرفها كلها بعد.",
+   "start": 430.35,
+   "end": 435.67
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Wenn alle lachen, lache ich auch. Aber manchmal verstehe ich nicht warum.",
+   "ar": "عندما يضحك الجميع أضحك أيضاً. لكن أحياناً لا أفهم لماذا.",
+   "start": 436.02,
+   "end": 440.98
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Dann frage ich später: Warum war das lustig?",
+   "ar": "حينها أسأل لاحقاً: لماذا كان ذلك مضحكاً؟",
+   "start": 441.33,
+   "end": 445.45
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Meine Kollegen erklären es mir. Es ist oft eine kleine Geschichte.",
+   "ar": "زملائي يشرحون لي. غالباً تكون قصة صغيرة.",
+   "start": 445.8,
+   "end": 450.28
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Deutscher Humor ist manchmal trocken. Ich mag ihn.",
+   "ar": "الفكاهة الألمانية جافة أحياناً. أنا أحبها.",
+   "start": 450.63,
+   "end": 454.95
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Humor ist das Schwierigste.",
+   "ar": "كرّروا: الفكاهة هي الأصعب.",
+   "start": 455.3,
+   "end": 459.26
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Humor ist das Schwierigste in einer fremden Sprache.",
+   "ar": "الفكاهة هي الأصعب في لغة أجنبية.",
+   "start": 459.61,
+   "end": 463.45
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Wenn alle lachen, lache ich auch.",
+   "ar": "عندما يضحك الجميع أضحك أيضاً.",
+   "start": 463.8,
+   "end": 466.6
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Manchmal verstehe ich nicht warum.",
+   "ar": "أحياناً لا أفهم لماذا.",
+   "start": 466.95,
+   "end": 469.59
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Deutscher Humor ist manchmal trocken.",
+   "ar": "الفكاهة الألمانية جافة أحياناً.",
+   "start": 469.94,
+   "end": 473.02
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Ich mag ihn.",
+   "ar": "أنا أحبها.",
+   "start": 473.37,
+   "end": 474.81
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Und noch etwas: die Prüfung.",
+   "ar": "وشيء آخر: الامتحان.",
+   "start": 475.81,
+   "end": 478.81
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Im Sommer mache ich eine Prüfung. Niveau A1.",
+   "ar": "في الصيف سأدخل امتحاناً. المستوى المبتدئ الأول.",
+   "start": 479.16,
+   "end": 483.68
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Die Prüfung hat vier Teile: Hören, Lesen, Schreiben und Sprechen.",
+   "ar": "الامتحان فيه أربعة أجزاء: الاستماع، والقراءة، والكتابة، والتحدث.",
+   "start": 484.03,
+   "end": 491.39
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Vor dem Hören habe ich keine Angst. Ich höre jeden Tag Podcasts.",
+   "ar": "قبل الاستماع لا أخاف. أسمع البودكاست كل يوم.",
+   "start": 491.74,
+   "end": 496.62
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Vor dem Sprechen habe ich ein bisschen Angst. Man spricht mit Fremden.",
+   "ar": "قبل التحدث أخاف قليلاً. يتحدث المرء مع غرباء.",
+   "start": 496.97,
+   "end": 501.93
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Aber ich übe mit Sofia. Wir stellen uns Fragen und antworten.",
+   "ar": "لكني أتدرّب مع صوفيا. نطرح أسئلة على أنفسنا ونجيب.",
+   "start": 502.28,
+   "end": 507.64
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Die Prüfung kostet Geld, aber sie ist wichtig für die Arbeit.",
+   "ar": "الامتحان يكلّف مالاً، لكنه مهم للعمل.",
+   "start": 507.99,
+   "end": 512.67
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Im Sommer mache ich eine Prüfung.",
+   "ar": "كرّروا: في الصيف سأدخل امتحاناً.",
+   "start": 513.02,
+   "end": 517.38
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Im Sommer mache ich eine Prüfung.",
+   "ar": "في الصيف سأدخل امتحاناً.",
+   "start": 517.73,
+   "end": 520.77
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Die Prüfung hat vier Teile.",
+   "ar": "الامتحان فيه أربعة أجزاء.",
+   "start": 521.12,
+   "end": 523.52
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Hören, Lesen, Schreiben und Sprechen.",
+   "ar": "الاستماع، والقراءة، والكتابة، والتحدث.",
+   "start": 523.87,
+   "end": 528.11
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Vor dem Sprechen habe ich ein bisschen Angst.",
+   "ar": "قبل التحدث أخاف قليلاً.",
+   "start": 528.46,
+   "end": 531.46
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Ich übe mit Sofia.",
+   "ar": "أتدرّب مع صوفيا.",
+   "start": 531.81,
+   "end": 534.45
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Nummer eins. Der, die, das ist noch schwierig für mich.",
+   "ar": "رقم واحد. «der» و«die» و«das» ما زال صعباً بالنسبة لي.",
+   "start": 534.8,
+   "end": 540.68
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Noch einmal: Der, die, das ist noch schwierig für mich. Ihre Runde.",
+   "ar": "مرة أخرى: «der» و«die» و«das» ما زال صعباً بالنسبة لي. دوركم.",
+   "start": 541.03,
+   "end": 547.95
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Ich denke zu langsam im Gespräch.",
+   "ar": "رقم اثنان. أفكر ببطء شديد في الحديث.",
+   "start": 553.63,
+   "end": 557.79
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich denke zu langsam im Gespräch. Ihre Runde.",
+   "ar": "مرة أخرى: أفكر ببطء شديد في الحديث. دوركم.",
+   "start": 558.14,
+   "end": 563.46
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Nummer drei. Die Leute sprechen zu schnell.",
+   "ar": "رقم ثلاثة. الناس يتحدثون بسرعة كبيرة.",
+   "start": 569.14,
+   "end": 573.02
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Leute sprechen zu schnell. Ihre Runde.",
+   "ar": "مرة أخرى: الناس يتحدثون بسرعة كبيرة. دوركم.",
+   "start": 573.37,
+   "end": 579.09
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Nummer vier. Ich sage: Moment, bitte.",
+   "ar": "رقم أربعة. أقول: لحظة، من فضلك.",
+   "start": 584.77,
+   "end": 588.89
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich sage: Moment, bitte. Ihre Runde.",
+   "ar": "مرة أخرى: أقول: لحظة، من فضلك. دوركم.",
+   "start": 589.24,
+   "end": 595.2
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Ich habe Angst, einen Fehler zu machen.",
+   "ar": "رقم خمسة. أخاف من ارتكاب خطأ.",
+   "start": 600.88,
+   "end": 605.8
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe Angst, einen Fehler zu machen. Ihre Runde.",
+   "ar": "مرة أخرى: أخاف من ارتكاب خطأ. دوركم.",
+   "start": 606.15,
+   "end": 612.07
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Aber ich spreche trotzdem.",
+   "ar": "رقم ستة. لكنني أتحدث رغم ذلك.",
+   "start": 617.75,
+   "end": 620.99
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Noch einmal: Aber ich spreche trotzdem. Ihre Runde.",
+   "ar": "مرة أخرى: لكنني أتحدث رغم ذلك. دوركم.",
+   "start": 621.34,
+   "end": 626.34
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Mut heißt: mit Angst sprechen.",
+   "ar": "رقم سبعة. الشجاعة تعني: التحدث مع الخوف.",
+   "start": 632.02,
+   "end": 637.34
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Noch einmal: Mut heißt: mit Angst sprechen. Ihre Runde.",
+   "ar": "مرة أخرى: الشجاعة تعني: التحدث مع الخوف. دوركم.",
+   "start": 637.69,
+   "end": 643.49
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Nummer acht. Sprache braucht Zeit.",
+   "ar": "رقم ثمانية. اللغة تحتاج وقتاً.",
+   "start": 649.17,
+   "end": 652.77
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Noch einmal: Sprache braucht Zeit. Ihre Runde.",
+   "ar": "مرة أخرى: اللغة تحتاج وقتاً. دوركم.",
+   "start": 653.12,
+   "end": 657.92
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Nummer neun. Lernen ist wie eine Treppe.",
+   "ar": "رقم تسعة. التعلّم مثل السلّم.",
+   "start": 663.6,
+   "end": 668.28
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Noch einmal: Lernen ist wie eine Treppe. Ihre Runde.",
+   "ar": "مرة أخرى: التعلّم مثل السلّم. دوركم.",
+   "start": 668.63,
+   "end": 674.03
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Jeden Tag ein bisschen.",
+   "ar": "رقم عشرة. كل يوم قليلاً.",
+   "start": 679.71,
+   "end": 683.31
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Noch einmal: Jeden Tag ein bisschen. Ihre Runde.",
+   "ar": "مرة أخرى: كل يوم قليلاً. دوركم.",
+   "start": 683.66,
+   "end": 688.34
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Jetzt kommt die Praxis. Zuerst zehn Wörter, dann vier Fragen, dann acht Sätze zum Nachsprechen.",
+   "ar": "الآن يأتي التدريب. أولاً عشر كلمات، ثم أربعة أسئلة، ثم ثماني جمل للتكرار.",
+   "start": 689.34,
+   "end": 697.38
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "der Fehler. Jeder macht Fehler. Wiederholen Sie: der Fehler.",
+   "ar": "الخطأ. كل واحد يخطئ. كرّروا: «der Fehler».",
+   "start": 697.73,
+   "end": 704.45
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "die Angst. Ich habe Angst am Telefon. Wiederholen Sie: die Angst.",
+   "ar": "الخوف. أخاف في الهاتف. كرّروا: «die Angst».",
+   "start": 704.8,
+   "end": 711.92
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "die Geduld. Ich habe Geduld gelernt. Wiederholen Sie: die Geduld.",
+   "ar": "الصبر. تعلّمت الصبر. كرّروا: «die Geduld».",
+   "start": 712.27,
+   "end": 718.67
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "die Übung. Übung hilft immer. Wiederholen Sie: die Übung.",
+   "ar": "التمرين. التمرين يساعد دائماً. كرّروا: «die Übung».",
+   "start": 719.02,
+   "end": 725.26
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "der Mut. Mut heißt: mit Angst sprechen. Wiederholen Sie: der Mut.",
+   "ar": "الشجاعة. الشجاعة تعني: التحدث مع الخوف. كرّروا: «der Mut».",
+   "start": 725.61,
+   "end": 733.09
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "die Regel. Ich kenne die Regel. Wiederholen Sie: die Regel.",
+   "ar": "القاعدة. أعرف القاعدة. كرّروا: «die Regel».",
+   "start": 733.44,
+   "end": 740.32
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "korrigieren. Sie korrigiert mich freundlich. Wiederholen Sie: korrigieren.",
+   "ar": "يصحح. هي تصححني بلطف. كرّروا: «korrigieren».",
+   "start": 740.67,
+   "end": 747.63
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "langsam. Sprechen Sie bitte langsam. Wiederholen Sie: langsam.",
+   "ar": "ببطء. تحدثوا ببطء من فضلكم. كرّروا: «langsam».",
+   "start": 747.98,
+   "end": 756.34
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "plötzlich. Plötzlich verstehe ich alles. Wiederholen Sie: plötzlich.",
+   "ar": "فجأة. فجأة أفهم كل شيء. كرّروا: «plötzlich».",
+   "start": 756.69,
+   "end": 763.69
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "trotzdem. Ich habe Angst, aber ich spreche trotzdem. Wiederholen Sie: trotzdem.",
+   "ar": "رغم ذلك. أخاف، لكنني أتحدث رغم ذلك. كرّروا: «trotzdem».",
+   "start": 764.04,
+   "end": 772.32
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Gut. Jetzt vier Fragen. Ich stelle die Frage, Sie antworten laut, dann hören Sie die Antwort.",
+   "ar": "جيد. الآن أربعة أسئلة. أطرح السؤال، تجيبون بصوت عالٍ، ثم تسمعون الجواب.",
+   "start": 773.32,
+   "end": 781.76
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Frage eins. Was ist für Anna noch schwierig?",
+   "ar": "السؤال الأول. ما ما زال صعباً بالنسبة لآنا؟",
+   "start": 782.11,
+   "end": 786.43
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Die Artikel und das schnelle Sprechen.",
+   "ar": "أدوات التعريف والحديث السريع.",
+   "start": 786.78,
+   "end": 789.46
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Frage zwei. Was sagt sie am Telefon, wenn sie nicht alles versteht?",
+   "ar": "السؤال الثاني. ماذا تقول في الهاتف إذا لم تفهم كل شيء؟",
+   "start": 789.81,
+   "end": 795.45
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Moment, bitte. Ich verstehe nicht alles.",
+   "ar": "لحظة، من فضلك. لا أفهم كل شيء.",
+   "start": 795.8,
+   "end": 799.44
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Frage drei. Was heißt Mut für Anna?",
+   "ar": "السؤال الثالث. ماذا تعني الشجاعة لآنا؟",
+   "start": 799.79,
+   "end": 803.75
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Mit Angst sprechen.",
+   "ar": "التحدث مع الخوف.",
+   "start": 804.1,
+   "end": 806.3
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Frage vier. Wie ist Lernen?",
+   "ar": "السؤال الرابع. كيف يكون التعلّم؟",
+   "start": 806.65,
+   "end": 810.13
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Wie eine Treppe. Manchmal steht man still, dann kommt ein Schritt.",
+   "ar": "مثل السلّم. أحياناً يقف المرء، ثم تأتي خطوة.",
+   "start": 810.48,
+   "end": 815.92
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Hören wir die vier Antworten noch einmal, ohne Pause.",
+   "ar": "لنسمع الأجوبة الأربعة مرة أخرى، دون توقف.",
+   "start": 816.27,
+   "end": 820.07
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprechen Sie nach, ohne zu lesen.",
+   "ar": "ثماني جمل للنهاية. كرّروا بعدي، دون قراءة.",
+   "start": 821.07,
+   "end": 826.11
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Der, die, das ist noch schwierig.",
+   "ar": "«der» و«die» و«das» ما زال صعباً.",
+   "start": 826.46,
+   "end": 830.5
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Die Leute sprechen zu schnell.",
+   "ar": "الناس يتحدثون بسرعة كبيرة.",
+   "start": 830.85,
+   "end": 833.33
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Ich sage: Moment, bitte.",
+   "ar": "أقول: لحظة، من فضلك.",
+   "start": 833.68,
+   "end": 836.04
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Ich habe Angst, aber ich spreche.",
+   "ar": "أخاف، لكنني أتحدث.",
+   "start": 836.39,
+   "end": 839.51
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Mut heißt: mit Angst sprechen.",
+   "ar": "الشجاعة تعني: التحدث مع الخوف.",
+   "start": 839.86,
+   "end": 842.82
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Sprache braucht Zeit.",
+   "ar": "اللغة تحتاج وقتاً.",
+   "start": 843.17,
+   "end": 845.45
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Jeden Tag ein bisschen.",
+   "ar": "كل يوم قليلاً.",
+   "start": 845.8,
+   "end": 848.2
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Fehler sind wie kleine Geschichten.",
+   "ar": "الأخطاء مثل قصص صغيرة.",
+   "start": 848.55,
+   "end": 851.35
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Das sind Ihre Hausaufgaben für heute.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 852.35,
+   "end": 855.31
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreiben Sie fünf Wörter mit Artikel in Ihr Heft.",
+   "ar": "الواجب الأول: اكتبوا خمس كلمات مع أدوات التعريف في دفتركم.",
+   "start": 855.66,
+   "end": 861.94
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: sagen Sie am Telefon «Moment, bitte» und «Langsamer, bitte».",
+   "ar": "الواجب الثاني: قولوا في الهاتف «Moment, bitte» و«Langsamer, bitte».",
+   "start": 862.29,
+   "end": 869.65
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: erzählen Sie einen Fehler, den Sie gemacht haben.",
+   "ar": "الواجب الثالث: احكوا خطأً ارتكبتموه.",
+   "start": 870.0,
+   "end": 875.04
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: üben Sie «trotzdem» und «plötzlich».",
+   "ar": "الواجب الرابع: تدرّبوا على «trotzdem» و«plötzlich».",
+   "start": 875.39,
+   "end": 880.63
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "In der letzten Folge fassen wir alles zusammen. Zehn Folgen Geschichten, zehn Folgen Reden.",
+   "ar": "في الحلقة الأخيرة نلخّص كل شيء. عشر حلقات قصص، وعشر حلقات حديث.",
+   "start": 880.98,
+   "end": 888.42
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Ich sage Ihnen, was Sie jetzt können und wie es weitergeht.",
+   "ar": "سأقول لكم ما تستطيعون فعله الآن وكيف يستمر الأمر.",
+   "start": 888.77,
+   "end": 893.45
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Bis zur letzten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة الأخيرة على «دويتش إينفاخ».",
+   "start": 893.8,
+   "end": 897.48
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 182,
+  "ver": "21f009db",
+  "prefix": "de-a1-ep19"
+ }
+}

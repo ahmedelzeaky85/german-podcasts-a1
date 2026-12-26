@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep19",
+ "order": 19,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Was noch schwierig ist",
+ "titleAr": "ما زال صعباً",
+ "durationSeconds": 897.48,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22334833,
+   "sha256": "7a69a3d47776a01c0e238b1ea19c7972451825021ec4501f66fda82e0902b506"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14869829,
+   "sha256": "4a2d22de227ac115378a55e455f15eab09795e347c3e54805176b9e1e365439e"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12176031,
+   "sha256": "8cdab78dcc5a6be83e0196b3ca6b199aed52dee2fca8fbb0a505fd0aaad55c42"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 182,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep19/lines/",
+  "ext": "mp3",
+  "count": 182,
+  "ver": "21f009db",
+  "prefix": "de-a1-ep19"
+ },
+ "arVtt": "ep19.ar.vtt",
+ "arVttBytes": 17816,
+ "arVttSha256": "5ab914de31b1ef6c04bfebb1f9e6f288125a09ecc3b849127d263e123127532d",
+ "arabicLatinLines": []
+}
