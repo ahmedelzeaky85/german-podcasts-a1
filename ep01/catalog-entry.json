@@ -14,7 +14,7 @@
  "renditions": [
   {
    "quality": "720p",
-   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep01/ep01-720.mp4",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep01/720.mp4",
    "bytes": 24476136,
    "producerVerified": false,
    "sha256": "bfce5658197fd039f690d03b1bc00373ca79558b7c3be761cf9bdc2136c17b30"
