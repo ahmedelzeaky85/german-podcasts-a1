@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep02",
+ "order": 2,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Möbel für die Wohnung",
+ "titleAr": "أثاث للشقة",
+ "durationSeconds": 1045.55,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 23530712,
+   "sha256": "9910c03240778197047b02860b1ddf04faa529d35d771eae0e32133a73b1d16b"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 16312278,
+   "sha256": "8c765ff3cba3eb2ffea137cafa614aea3448f52ba68eb43efb555bd8281dcd79"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13139869,
+   "sha256": "434a10e26a3214ccd8bf25e54db0fc998c27372b8bc8851b497b6106f934aefc"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 220,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 220,
+  "ver": "2bfa88c4",
+  "prefix": "de-a1-ep02"
+ },
+ "arVtt": "ep02.ar.vtt",
+ "arVttBytes": 20707,
+ "arVttSha256": "d72e0058015f764e59ef0a4aa30daf65e14453a31f86f27f443e9e3fa7c01997",
+ "arabicLatinLines": []
+}
