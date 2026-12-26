@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep18",
+ "order": 18,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Mein erstes Jahr in Deutschland",
+ "titleAr": "سنتي الأولى في ألمانيا",
+ "durationSeconds": 918.36,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22946881,
+   "sha256": "4663d54d4c9ff17e2b74b2e67c084f2127b0052901b7d189dd182ffff956d86d"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15286975,
+   "sha256": "9d4464b9cd79b0c882a9e78e6dd0fbc6c6693dea302c4ed2c502a0b080af3ae8"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12490122,
+   "sha256": "bb6a39e29b07608901079d60dd5cdc933ca2b790f595260a606c545b857ccde0"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 186,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 186,
+  "ver": "51c1bb13",
+  "prefix": "de-a1-ep18"
+ },
+ "arVtt": "ep18.ar.vtt",
+ "arVttBytes": 17822,
+ "arVttSha256": "8928ca2c09e5a28b7f0e5bea3ed6ffff86988ce069cb6ba1aa21d9317d3fcd06",
+ "arabicLatinLines": []
+}

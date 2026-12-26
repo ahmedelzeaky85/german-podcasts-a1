@@ -1,0 +1,1544 @@
+{
+ "id": "de-a1-ep18",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 18,
+ "titleEn": "Mein erstes Jahr in Deutschland",
+ "titleAr": "سنتي الأولى في ألمانيا",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 918.36,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep18/720.mp4",
+   "bytes": 22946881,
+   "producerVerified": false,
+   "sha256": "4663d54d4c9ff17e2b74b2e67c084f2127b0052901b7d189dd182ffff956d86d"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep18/480.mp4",
+   "bytes": 15286975,
+   "producerVerified": false,
+   "sha256": "9d4464b9cd79b0c882a9e78e6dd0fbc6c6693dea302c4ed2c502a0b080af3ae8"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep18/240.mp4",
+   "bytes": 12490122,
+   "producerVerified": false,
+   "sha256": "bb6a39e29b07608901079d60dd5cdc933ca2b790f595260a606c545b857ccde0"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep18/ep18.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen bei «Deutsch Einfach», Niveau A1, Folge achtzehn.",
+   "ar": "أهلاً بكم في «دويتش أينفاخ»، المستوى المبتدئ الأول، الحلقة الثامنة عشرة.",
+   "start": 0.0,
+   "end": 6.4
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Heute erzähle ich von meinem ersten Jahr in Deutschland. Es war schwer und schön.",
+   "ar": "اليوم أحكي عن سنتي الأولى في ألمانيا. كانت صعبة وجميلة.",
+   "start": 6.75,
+   "end": 13.43
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Wir benutzen einfache Wörter: am Anfang, dann, danach, später und heute.",
+   "ar": "سنستخدم كلمات بسيطة: في البداية، ثم، بعد ذلك، لاحقاً، واليوم.",
+   "start": 13.78,
+   "end": 22.3
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Hört zu und sprecht laut nach.",
+   "ar": "استمعوا وكرّروا بصوت عالٍ.",
+   "start": 22.65,
+   "end": 26.13
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Bist du bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 26.48,
+   "end": 28.96
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Erster Teil: die Ankunft.",
+   "ar": "الجزء الأول: الوصول.",
+   "start": 29.96,
+   "end": 32.24
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Ich bin im Januar angekommen. Es war kalt und dunkel.",
+   "ar": "وصلت في يناير. كان الجو بارداً ومظلماً.",
+   "start": 32.59,
+   "end": 37.87
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Der Flughafen war groß. Ich hatte zwei Koffer und einen Rucksack.",
+   "ar": "المطار كان كبيراً. كان معي حقيبتان وحقيبة ظهر.",
+   "start": 38.22,
+   "end": 44.06
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Ich konnte nur drei Sätze Deutsch: Guten Tag, danke, tschüss.",
+   "ar": "كنت أعرف ثلاث جمل ألمانية فقط: نهارك سعيد، شكراً، وداعاً.",
+   "start": 44.41,
+   "end": 49.45
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Am Anfang habe ich nichts verstanden. Die Leute sprachen zu schnell.",
+   "ar": "في البداية لم أفهم شيئاً. الناس كانوا يتحدثون بسرعة كبيرة.",
+   "start": 49.8,
+   "end": 55.0
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Im Supermarkt habe ich mit dem Finger gezeigt. Das war einfacher.",
+   "ar": "في السوق كنت أشير بإصبعي. كان ذلك أسهل.",
+   "start": 55.35,
+   "end": 59.63
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Ich habe viel genickt und gelächelt. Manchmal war das falsch.",
+   "ar": "كنت أُومئ كثيراً وأبتسم. أحياناً كان ذلك خطأ.",
+   "start": 59.98,
+   "end": 64.74
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Einmal habe ich Ja gesagt, und ich habe zwei Kilo Zwiebeln bekommen.",
+   "ar": "مرة قلت نعم، وحصلت على كيلوغرامين من البصل.",
+   "start": 65.09,
+   "end": 69.89
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Ich habe sie einen Monat lang gegessen. Zwiebelsuppe, Zwiebelreis, Zwiebelbrot.",
+   "ar": "أكلتها شهراً كاملاً. شوربة بصل، وأرز بالبصل، وخبز بالبصل.",
+   "start": 70.24,
+   "end": 76.72
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Heute lache ich darüber. Damals war es nicht lustig.",
+   "ar": "اليوم أضحك على ذلك. حينها لم يكن مضحكاً.",
+   "start": 77.07,
+   "end": 81.07
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Jetzt wiederholen wir die Sätze.",
+   "ar": "الآن نكرّر الجمل.",
+   "start": 81.42,
+   "end": 83.98
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Ich bin im Januar angekommen.",
+   "ar": "وصلت في يناير.",
+   "start": 84.33,
+   "end": 86.73
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Es war kalt und dunkel.",
+   "ar": "كان الجو بارداً ومظلماً.",
+   "start": 87.08,
+   "end": 89.68
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Ich konnte nur drei Sätze Deutsch.",
+   "ar": "كنت أعرف ثلاث جمل ألمانية فقط.",
+   "start": 90.03,
+   "end": 92.83
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Am Anfang habe ich nichts verstanden.",
+   "ar": "في البداية لم أفهم شيئاً.",
+   "start": 93.18,
+   "end": 96.34
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Die Leute sprachen zu schnell.",
+   "ar": "الناس كانوا يتحدثون بسرعة كبيرة.",
+   "start": 96.69,
+   "end": 99.05
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Ich habe viel genickt und gelächelt.",
+   "ar": "كنت أُومئ كثيراً وأبتسم.",
+   "start": 99.4,
+   "end": 102.32
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Heute lache ich darüber.",
+   "ar": "اليوم أضحك على ذلك.",
+   "start": 102.67,
+   "end": 104.79
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Zweiter Teil: die Wohnungssuche.",
+   "ar": "الجزء الثاني: البحث عن شقة.",
+   "start": 105.79,
+   "end": 108.75
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Am Anfang habe ich in einem Zimmer bei einer Familie gewohnt.",
+   "ar": "في البداية سكنت في غرفة عند عائلة.",
+   "start": 109.1,
+   "end": 113.26
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Das Zimmer war klein, aber die Familie war sehr nett.",
+   "ar": "الغرفة كانت صغيرة، لكن العائلة كانت لطيفة جداً.",
+   "start": 113.61,
+   "end": 118.49
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Die Frau hat mir geholfen. Sie hat langsam gesprochen und alles erklärt.",
+   "ar": "المرأة ساعدتني. كانت تتحدث ببطء وتشرح كل شيء.",
+   "start": 118.84,
+   "end": 124.2
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Nach drei Monaten habe ich eine eigene Wohnung gesucht.",
+   "ar": "بعد ثلاثة أشهر بحثت عن شقة خاصة.",
+   "start": 124.55,
+   "end": 128.71
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Das war schwierig. Viele Wohnungen waren zu teuer.",
+   "ar": "كان ذلك صعباً. شقق كثيرة كانت غالية جداً.",
+   "start": 129.06,
+   "end": 133.34
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Ich habe zwanzig Wohnungen gesehen. Zwanzig!",
+   "ar": "رأيت عشرين شقة. عشرين!",
+   "start": 133.69,
+   "end": 137.13
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Manche waren dunkel. Manche waren weit weg. Manche hatten keine Küche.",
+   "ar": "بعضها كانت مظلمة. وبعضها بعيدة. وبعضها بلا مطبخ.",
+   "start": 137.48,
+   "end": 143.64
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Endlich habe ich eine kleine Wohnung gefunden. Zwei Zimmer, viel Licht.",
+   "ar": "أخيراً وجدت شقة صغيرة. غرفتان، وضوء كثير.",
+   "start": 143.99,
+   "end": 149.75
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Die Vermieterin hat gefragt: Haben Sie Arbeit? Ich habe Ja gesagt.",
+   "ar": "سألت المالكة: هل عندك عمل؟ قلت نعم.",
+   "start": 150.1,
+   "end": 155.26
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Sie hat gelächelt. Sie hat gesagt: Willkommen im Haus.",
+   "ar": "ابتسمت. قالت: أهلاً بك في البيت.",
+   "start": 155.61,
+   "end": 160.21
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Sehr gut. Jetzt der dritte Teil.",
+   "ar": "جيد جداً. الآن الجزء الثالث.",
+   "start": 160.56,
+   "end": 164.0
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Am Anfang habe ich bei einer Familie gewohnt.",
+   "ar": "في البداية سكنت عند عائلة.",
+   "start": 164.35,
+   "end": 167.71
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Das Zimmer war klein, aber die Familie war nett.",
+   "ar": "الغرفة صغيرة، لكن العائلة لطيفة.",
+   "start": 168.06,
+   "end": 172.06
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Nach drei Monaten habe ich eine Wohnung gesucht.",
+   "ar": "بعد ثلاثة أشهر بحثت عن شقة.",
+   "start": 172.41,
+   "end": 176.01
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Viele Wohnungen waren zu teuer.",
+   "ar": "شقق كثيرة كانت غالية جداً.",
+   "start": 176.36,
+   "end": 179.04
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Ich habe zwanzig Wohnungen gesehen.",
+   "ar": "رأيت عشرين شقة.",
+   "start": 179.39,
+   "end": 182.39
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Endlich habe ich eine Wohnung gefunden.",
+   "ar": "أخيراً وجدت شقة.",
+   "start": 182.74,
+   "end": 185.94
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Willkommen im Haus!",
+   "ar": "أهلاً بك في البيت!",
+   "start": 186.29,
+   "end": 188.21
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Dritter Teil: die Arbeit.",
+   "ar": "الجزء الثالث: العمل.",
+   "start": 189.21,
+   "end": 192.01
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Arbeit zu finden war nicht einfach. Ich hatte keinen deutschen Abschluss.",
+   "ar": "إيجاد عمل لم يكن سهلاً. لم يكن عندي شهادة ألمانية.",
+   "start": 192.36,
+   "end": 197.28
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Ich habe in einem Café gearbeitet. Teller waschen und Kaffee machen.",
+   "ar": "عملت في مقهى. غسل الأطباق وإعداد القهوة.",
+   "start": 197.63,
+   "end": 202.83
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Dort habe ich am meisten Deutsch gelernt. Die Kollegen haben viel gesprochen.",
+   "ar": "هناك تعلّمت الألمانية أكثر من أي مكان. الزملاء كانوا يتحدثون كثيراً.",
+   "start": 203.18,
+   "end": 209.3
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Sie haben gesagt: Frag uns! Wir helfen dir.",
+   "ar": "قالوا: اسألينا! نحن نساعدك.",
+   "start": 209.65,
+   "end": 213.21
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Nach sechs Monaten habe ich einen Kurs gemacht. Vier Stunden am Tag.",
+   "ar": "بعد ستة أشهر عملت دورة. أربع ساعات في اليوم.",
+   "start": 213.56,
+   "end": 218.84
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Danach habe ich eine Stelle im Büro gefunden. Wie ich es wollte.",
+   "ar": "بعد ذلك وجدت وظيفة في مكتب. كما أردت.",
+   "start": 219.19,
+   "end": 223.99
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Heute arbeite ich mit Computer und Telefon. Ich spreche jeden Tag Deutsch.",
+   "ar": "اليوم أعمل بالحاسوب والهاتف. أتحدث الألمانية كل يوم.",
+   "start": 224.34,
+   "end": 230.5
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Sehr gut. Jetzt der vierte Teil.",
+   "ar": "جيد جداً. الآن الجزء الرابع.",
+   "start": 230.85,
+   "end": 233.73
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Arbeit zu finden war nicht einfach.",
+   "ar": "إيجاد عمل لم يكن سهلاً.",
+   "start": 234.08,
+   "end": 237.16
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Ich habe in einem Café gearbeitet.",
+   "ar": "عملت في مقهى.",
+   "start": 237.51,
+   "end": 240.51
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Dort habe ich am meisten Deutsch gelernt.",
+   "ar": "هناك تعلّمت الألمانية أكثر.",
+   "start": 240.86,
+   "end": 243.9
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Frag uns! Wir helfen dir.",
+   "ar": "اسألنا! نحن نساعدك.",
+   "start": 244.25,
+   "end": 246.65
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Nach sechs Monaten habe ich einen Kurs gemacht.",
+   "ar": "بعد ستة أشهر عملت دورة.",
+   "start": 247.0,
+   "end": 250.68
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Ich spreche jeden Tag Deutsch.",
+   "ar": "أتحدث الألمانية كل يوم.",
+   "start": 251.03,
+   "end": 253.75
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Ich arbeite im Büro.",
+   "ar": "أعمل في المكتب.",
+   "start": 254.1,
+   "end": 256.5
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Vierter Teil: was schwer war.",
+   "ar": "الجزء الرابع: ما كان صعباً.",
+   "start": 257.5,
+   "end": 260.7
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Die Grammatik war schwer. Der, die, das! Ich habe viele Fehler gemacht.",
+   "ar": "القواعد كانت صعبة. «der» و«die» و«das»! أخطأت كثيراً.",
+   "start": 261.05,
+   "end": 268.25
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Die Aussprache war auch schwer. Das «ch» und das «r».",
+   "ar": "النطق كان صعباً أيضاً. الصوت «ch» والصوت «r».",
+   "start": 268.6,
+   "end": 273.32
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Ich habe zu Hause laut geübt. Meine Nachbarn haben es gehört.",
+   "ar": "تدربت بصوت عالٍ في البيت. جيراني سمعوني.",
+   "start": 273.67,
+   "end": 278.71
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Einmal hat die Nachbarin geklopft. Sie hat gesagt: Es wird besser!",
+   "ar": "مرة قرعت الجارة الباب. قالت: سيتحسن الأمر!",
+   "start": 279.06,
+   "end": 284.18
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Das war nett und ein bisschen lustig.",
+   "ar": "كان ذلك لطيفاً ومضحكاً قليلاً.",
+   "start": 284.53,
+   "end": 287.45
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Am schwersten war die Einsamkeit. Am Anfang hatte ich keine Freunde.",
+   "ar": "الأصعب كان الوحدة. في البداية لم يكن عندي أصدقاء.",
+   "start": 287.8,
+   "end": 293.44
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Am Sonntag war ich allein. Die Stadt war still, und ich war still.",
+   "ar": "يوم الأحد كنت وحدي. المدينة كانت هادئة، وأنا كنت هادئة.",
+   "start": 293.79,
+   "end": 299.15
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Dann habe ich einen Kurs besucht und Leute kennengelernt.",
+   "ar": "ثم التحقت بدورة وتعرّفت على ناس.",
+   "start": 299.5,
+   "end": 303.86
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Heute habe ich Freunde. Wir kochen zusammen und sprechen über alles.",
+   "ar": "اليوم عندي أصدقاء. نطبخ معاً ونتحدث عن كل شيء.",
+   "start": 304.21,
+   "end": 309.77
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Jetzt fassen wir zusammen.",
+   "ar": "الآن نلخّص.",
+   "start": 310.12,
+   "end": 312.08
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Die Grammatik war schwer.",
+   "ar": "القواعد كانت صعبة.",
+   "start": 312.43,
+   "end": 314.47
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Die Aussprache war auch schwer.",
+   "ar": "النطق كان صعباً أيضاً.",
+   "start": 314.82,
+   "end": 317.14
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Ich habe zu Hause laut geübt.",
+   "ar": "تدربت بصوت عالٍ في البيت.",
+   "start": 317.49,
+   "end": 320.21
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Am schwersten war die Einsamkeit.",
+   "ar": "الأصعب كانت الوحدة.",
+   "start": 320.56,
+   "end": 323.32
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Heute habe ich Freunde.",
+   "ar": "اليوم عندي أصدقاء.",
+   "start": 323.67,
+   "end": 325.79
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Noch etwas: die Wörter für die Zeit.",
+   "ar": "وشيء آخر: كلمات الزمن.",
+   "start": 326.79,
+   "end": 330.15
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Am Anfang war alles neu.",
+   "ar": "في البداية كان كل شيء جديداً.",
+   "start": 330.5,
+   "end": 333.26
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Dann habe ich einen Kurs gemacht.",
+   "ar": "ثم عملت دورة.",
+   "start": 333.61,
+   "end": 336.05
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Danach habe ich Arbeit gefunden.",
+   "ar": "بعد ذلك وجدت عملاً.",
+   "start": 336.4,
+   "end": 339.08
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Später habe ich eine Wohnung gefunden.",
+   "ar": "لاحقاً وجدت شقة.",
+   "start": 339.43,
+   "end": 342.07
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Heute bin ich ruhiger. Ich habe ein Leben hier.",
+   "ar": "اليوم أنا أهدأ. عندي حياة هنا.",
+   "start": 342.42,
+   "end": 346.26
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Diese fünf Wörter helfen sehr: am Anfang, dann, danach, später, heute.",
+   "ar": "هذه الكلمات الخمس تساعد كثيراً: في البداية، ثم، بعد ذلك، لاحقاً، اليوم.",
+   "start": 346.61,
+   "end": 356.37
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: am Anfang, dann, danach, später, heute.",
+   "ar": "كرّروا: في البداية، ثم، بعد ذلك، لاحقاً، اليوم.",
+   "start": 356.72,
+   "end": 366.44
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Am Anfang war alles neu.",
+   "ar": "في البداية كان كل شيء جديداً.",
+   "start": 366.79,
+   "end": 369.43
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Dann habe ich einen Kurs gemacht.",
+   "ar": "ثم عملت دورة.",
+   "start": 369.78,
+   "end": 372.22
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Danach habe ich Arbeit gefunden.",
+   "ar": "بعد ذلك وجدت عملاً.",
+   "start": 372.57,
+   "end": 375.25
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Später habe ich eine Wohnung gefunden.",
+   "ar": "لاحقاً وجدت شقة.",
+   "start": 375.6,
+   "end": 378.6
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Heute habe ich ein Leben hier.",
+   "ar": "اليوم عندي حياة هنا.",
+   "start": 378.95,
+   "end": 381.39
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Noch etwas: die Sprache im Alltag.",
+   "ar": "وشيء آخر: اللغة في الحياة اليومية.",
+   "start": 382.39,
+   "end": 386.03
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Am Anfang habe ich nur im Kurs gesprochen. Draußen war es anders.",
+   "ar": "في البداية تحدثت في الدورة فقط. في الخارج كان الأمر مختلفاً.",
+   "start": 386.38,
+   "end": 391.18
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Beim Bäcker habe ich gesagt: Ein Brot, bitte. Mehr nicht.",
+   "ar": "عند الخباز قلت: خبز واحد، من فضلك. لا أكثر.",
+   "start": 391.53,
+   "end": 395.93
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Beim Arzt habe ich den Zettel gezeigt. Ich konnte nicht erklären.",
+   "ar": "عند الطبيب أظهرت الورقة. لم أستطع الشرح.",
+   "start": 396.28,
+   "end": 401.16
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Am Telefon war es am schwersten. Man sieht den Menschen nicht.",
+   "ar": "في الهاتف كان الأصعب. المرء لا يرى الشخص.",
+   "start": 401.51,
+   "end": 406.11
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: Können Sie bitte langsamer sprechen?",
+   "ar": "كنت أقول: هل يمكنكم التحدث ببطء أكثر؟",
+   "start": 406.46,
+   "end": 410.58
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Die Leute haben gewartet. Sie waren geduldig.",
+   "ar": "الناس كانوا ينتظرون. كانوا صبورين.",
+   "start": 410.93,
+   "end": 414.53
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Heute spreche ich auch draußen. Mit Fehlern, aber ich spreche.",
+   "ar": "اليوم أتحدث في الخارج أيضاً. بأخطاء، لكنني أتحدث.",
+   "start": 414.88,
+   "end": 420.2
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Ich spreche mit Fehlern, aber ich spreche.",
+   "ar": "كرّروا: أتحدث بأخطاء، لكنني أتحدث.",
+   "start": 420.55,
+   "end": 425.71
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Am Anfang habe ich nur im Kurs gesprochen.",
+   "ar": "في البداية تحدثت في الدورة فقط.",
+   "start": 426.06,
+   "end": 429.58
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Ein Brot, bitte.",
+   "ar": "خبز واحد، من فضلك.",
+   "start": 429.93,
+   "end": 431.77
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Am Telefon war es am schwersten.",
+   "ar": "في الهاتف كان الأصعب.",
+   "start": 432.12,
+   "end": 434.76
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Können Sie bitte langsamer sprechen?",
+   "ar": "هل يمكنكم التحدث ببطء أكثر؟",
+   "start": 435.11,
+   "end": 437.95
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Die Leute waren geduldig.",
+   "ar": "الناس كانوا صبورين.",
+   "start": 438.3,
+   "end": 440.7
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Und noch etwas: meine Nachbarn.",
+   "ar": "وشيء آخر: جيراني.",
+   "start": 441.7,
+   "end": 445.02
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Im Haus wohnen sechs Familien. Wir grüßen uns jeden Tag.",
+   "ar": "في البيت ست عائلات. نُسلّم على بعضنا كل يوم.",
+   "start": 445.37,
+   "end": 450.41
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Frau Klein wohnt unten. Sie hat mir am Anfang geholfen.",
+   "ar": "السيدة كلاين تسكن في الأسفل. ساعدتني في البداية.",
+   "start": 450.76,
+   "end": 455.16
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Sie hat mir gezeigt, wo der Müll hinkommt. Das war wichtig!",
+   "ar": "أرتني أين توضع النفايات. كان ذلك مهماً!",
+   "start": 455.51,
+   "end": 459.71
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Herr Yilmaz wohnt oben. Er hat zwei Kinder und einen kleinen Hund.",
+   "ar": "السيد يلماز يسكن في الأعلى. عنده طفلان وكلب صغير.",
+   "start": 460.06,
+   "end": 466.26
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Im Sommer machen wir ein Fest im Hof. Jeder bringt etwas mit.",
+   "ar": "في الصيف نقيم حفلاً في الساحة. كل واحد يحضر شيئاً.",
+   "start": 466.61,
+   "end": 471.81
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Ich mache Reis mit Gemüse. Frau Klein macht Kuchen.",
+   "ar": "أُعدّ أرزاً مع خضار. والسيدة كلاين تصنع كعكاً.",
+   "start": 472.16,
+   "end": 477.48
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "So lernt man Leute. Nicht im Internet, sondern im Haus.",
+   "ar": "هكذا يتعرّف المرء على الناس. لا على الإنترنت، بل في البيت.",
+   "start": 477.83,
+   "end": 482.47
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: So lernt man Leute.",
+   "ar": "كرّروا: هكذا يتعرّف المرء على الناس.",
+   "start": 482.82,
+   "end": 486.42
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Im Haus wohnen sechs Familien.",
+   "ar": "في البيت ست عائلات.",
+   "start": 486.77,
+   "end": 489.93
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Wir grüßen uns jeden Tag.",
+   "ar": "نُسلّم على بعضنا كل يوم.",
+   "start": 490.28,
+   "end": 492.76
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Sie hat mir am Anfang geholfen.",
+   "ar": "ساعدتني في البداية.",
+   "start": 493.11,
+   "end": 495.71
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Im Sommer machen wir ein Fest im Hof.",
+   "ar": "في الصيف نقيم حفلاً في الساحة.",
+   "start": 496.06,
+   "end": 499.54
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "So lernt man Leute.",
+   "ar": "هكذا يتعرّف المرء على الناس.",
+   "start": 499.89,
+   "end": 501.73
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Und was mache ich heute anders?",
+   "ar": "وما الذي أفعله اليوم بشكل مختلف؟",
+   "start": 502.73,
+   "end": 505.49
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Erstens: Ich habe keine Angst mehr vor Fehlern.",
+   "ar": "أولاً: لم أعد أخاف من الأخطاء.",
+   "start": 505.84,
+   "end": 509.6
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Zweitens: Ich frage sofort, wenn ich etwas nicht verstehe.",
+   "ar": "ثانياً: أسأل فوراً إذا لم أفهم شيئاً.",
+   "start": 509.95,
+   "end": 514.63
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Drittens: Ich lese jeden Tag zehn Minuten laut.",
+   "ar": "ثالثاً: أقرأ بصوت عالٍ عشر دقائق كل يوم.",
+   "start": 514.98,
+   "end": 519.98
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Viertens: Ich spreche mit den Nachbarn, auch wenn es langsam geht.",
+   "ar": "رابعاً: أتحدث مع الجيران، حتى لو كان ذلك ببطء.",
+   "start": 520.33,
+   "end": 525.69
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Fünftens: Ich habe Geduld mit mir. Lernen braucht Zeit.",
+   "ar": "خامساً: عندي صبر مع نفسي. التعلّم يحتاج وقتاً.",
+   "start": 526.04,
+   "end": 531.52
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Diese fünf Dinge haben mir geholfen. Vielleicht helfen sie auch Ihnen.",
+   "ar": "هذه الأشياء الخمس ساعدتني. ربما تساعدكم أيضاً.",
+   "start": 531.87,
+   "end": 536.95
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Lernen braucht Zeit.",
+   "ar": "كرّروا: التعلّم يحتاج وقتاً.",
+   "start": 537.3,
+   "end": 541.14
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Ich habe keine Angst mehr vor Fehlern.",
+   "ar": "لم أعد أخاف من الأخطاء.",
+   "start": 541.49,
+   "end": 544.09
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Ich frage sofort, wenn ich etwas nicht verstehe.",
+   "ar": "أسأل فوراً إذا لم أفهم شيئاً.",
+   "start": 544.44,
+   "end": 547.84
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Ich lese jeden Tag zehn Minuten laut.",
+   "ar": "أقرأ بصوت عالٍ عشر دقائق كل يوم.",
+   "start": 548.19,
+   "end": 551.91
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Ich habe Geduld mit mir.",
+   "ar": "عندي صبر مع نفسي.",
+   "start": 552.26,
+   "end": 554.74
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Lernen braucht Zeit.",
+   "ar": "التعلّم يحتاج وقتاً.",
+   "start": 555.09,
+   "end": 557.45
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich bin im Januar in Deutschland angekommen.",
+   "ar": "رقم واحد. وصلت إلى ألمانيا في يناير.",
+   "start": 557.8,
+   "end": 562.32
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bin im Januar in Deutschland angekommen. Ihre Runde.",
+   "ar": "مرة أخرى: وصلت إلى ألمانيا في يناير. دوركم.",
+   "start": 562.67,
+   "end": 568.83
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Am Anfang habe ich nichts verstanden.",
+   "ar": "رقم اثنان. في البداية لم أفهم شيئاً.",
+   "start": 574.51,
+   "end": 579.47
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Noch einmal: Am Anfang habe ich nichts verstanden. Ihre Runde.",
+   "ar": "مرة أخرى: في البداية لم أفهم شيئاً. دوركم.",
+   "start": 579.82,
+   "end": 586.22
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Nummer drei. Ich habe bei einer Familie gewohnt.",
+   "ar": "رقم ثلاثة. سكنت عند عائلة.",
+   "start": 591.9,
+   "end": 596.26
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe bei einer Familie gewohnt. Ihre Runde.",
+   "ar": "مرة أخرى: سكنت عند عائلة. دوركم.",
+   "start": 596.61,
+   "end": 601.97
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Nummer vier. Nach drei Monaten habe ich eine Wohnung gesucht.",
+   "ar": "رقم أربعة. بعد ثلاثة أشهر بحثت عن شقة.",
+   "start": 607.65,
+   "end": 613.17
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Noch einmal: Nach drei Monaten habe ich eine Wohnung gesucht. Ihre Runde.",
+   "ar": "مرة أخرى: بعد ثلاثة أشهر بحثت عن شقة. دوركم.",
+   "start": 613.52,
+   "end": 620.8
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Ich habe in einem Café gearbeitet.",
+   "ar": "رقم خمسة. عملت في مقهى.",
+   "start": 626.48,
+   "end": 631.0
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe in einem Café gearbeitet. Ihre Runde.",
+   "ar": "مرة أخرى: عملت في مقهى. دوركم.",
+   "start": 631.35,
+   "end": 637.51
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Dort habe ich viel Deutsch gelernt.",
+   "ar": "رقم ستة. هناك تعلّمت ألمانية كثيرة.",
+   "start": 643.19,
+   "end": 647.59
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Noch einmal: Dort habe ich viel Deutsch gelernt. Ihre Runde.",
+   "ar": "مرة أخرى: هناك تعلّمت ألمانية كثيرة. دوركم.",
+   "start": 647.94,
+   "end": 654.02
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Danach habe ich einen Kurs gemacht.",
+   "ar": "رقم سبعة. بعد ذلك عملت دورة.",
+   "start": 659.7,
+   "end": 663.82
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Noch einmal: Danach habe ich einen Kurs gemacht. Ihre Runde.",
+   "ar": "مرة أخرى: بعد ذلك عملت دورة. دوركم.",
+   "start": 664.17,
+   "end": 670.17
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Nummer acht. Die Grammatik war schwer.",
+   "ar": "رقم ثمانية. القواعد كانت صعبة.",
+   "start": 675.85,
+   "end": 679.29
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Grammatik war schwer. Ihre Runde.",
+   "ar": "مرة أخرى: القواعد كانت صعبة. دوركم.",
+   "start": 679.64,
+   "end": 684.64
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Nummer neun. Am schwersten war die Einsamkeit.",
+   "ar": "رقم تسعة. الأصعب كانت الوحدة.",
+   "start": 690.32,
+   "end": 694.6
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Noch einmal: Am schwersten war die Einsamkeit. Ihre Runde.",
+   "ar": "مرة أخرى: الأصعب كانت الوحدة. دوركم.",
+   "start": 694.95,
+   "end": 701.11
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Heute habe ich Freunde und ein Leben hier.",
+   "ar": "رقم عشرة. اليوم عندي أصدقاء وحياة هنا.",
+   "start": 706.79,
+   "end": 711.91
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Noch einmal: Heute habe ich Freunde und ein Leben hier. Ihre Runde.",
+   "ar": "مرة أخرى: اليوم عندي أصدقاء وحياة هنا. دوركم.",
+   "start": 712.26,
+   "end": 718.5
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Jetzt kommt die Praxis. Zuerst zehn Wörter, dann vier Fragen, dann acht Sätze zum Nachsprechen.",
+   "ar": "الآن يأتي التدريب. أولاً عشر كلمات، ثم أربعة أسئلة، ثم ثماني جمل للتكرار.",
+   "start": 719.5,
+   "end": 727.9
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "ankommen. Ich bin im Januar angekommen. Wiederholen Sie: ankommen.",
+   "ar": "يصل. وصلت في يناير. كرّروا: «ankommen».",
+   "start": 728.25,
+   "end": 735.41
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "verstehen. Am Anfang habe ich nichts verstanden. Wiederholen Sie: verstehen.",
+   "ar": "يفهم. في البداية لم أفهم شيئاً. كرّروا: «verstehen».",
+   "start": 735.76,
+   "end": 743.16
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "die Wohnung. Ich habe eine Wohnung gesucht. Wiederholen Sie: die Wohnung.",
+   "ar": "الشقة. بحثت عن شقة. كرّروا: «die Wohnung».",
+   "start": 743.51,
+   "end": 750.03
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "die Arbeit. Ich habe Arbeit gefunden. Wiederholen Sie: die Arbeit.",
+   "ar": "العمل. وجدت عملاً. كرّروا: «die Arbeit».",
+   "start": 750.38,
+   "end": 758.14
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "der Kurs. Ich habe einen Kurs gemacht. Wiederholen Sie: der Kurs.",
+   "ar": "الدورة. عملت دورة. كرّروا: «der Kurs».",
+   "start": 758.49,
+   "end": 765.17
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "die Grammatik. Die Grammatik war schwer. Wiederholen Sie: die Grammatik.",
+   "ar": "القواعد. القواعد كانت صعبة. كرّروا: «die Grammatik».",
+   "start": 765.52,
+   "end": 772.28
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "die Aussprache. Die Aussprache war auch schwer. Wiederholen Sie: die Aussprache.",
+   "ar": "النطق. النطق كان صعباً أيضاً. كرّروا: «die Aussprache».",
+   "start": 772.63,
+   "end": 780.75
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "die Einsamkeit. Am schwersten war die Einsamkeit. Wiederholen Sie: die Einsamkeit.",
+   "ar": "الوحدة. الأصعب كانت الوحدة. كرّروا: «die Einsamkeit».",
+   "start": 781.1,
+   "end": 789.66
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "der Freund. Heute habe ich Freunde. Wiederholen Sie: der Freund.",
+   "ar": "الصديق. اليوم عندي أصدقاء. كرّروا: «der Freund».",
+   "start": 790.01,
+   "end": 796.61
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "endlich. Endlich habe ich eine Wohnung gefunden. Wiederholen Sie: endlich.",
+   "ar": "أخيراً. أخيراً وجدت شقة. كرّروا: «endlich».",
+   "start": 796.96,
+   "end": 803.84
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Gut. Jetzt vier Fragen. Ich stelle die Frage, Sie antworten laut, dann hören Sie die Antwort.",
+   "ar": "جيد. الآن أربعة أسئلة. أطرح السؤال، تجيبون بصوت عالٍ، ثم تسمعون الجواب.",
+   "start": 804.84,
+   "end": 812.72
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Frage eins. Wann ist Anna nach Deutschland gekommen?",
+   "ar": "السؤال الأول. متى جاءت آنا إلى ألمانيا؟",
+   "start": 813.07,
+   "end": 817.23
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Im Januar.",
+   "ar": "في يناير.",
+   "start": 817.58,
+   "end": 819.02
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Frage zwei. Wo hat sie am Anfang gewohnt?",
+   "ar": "السؤال الثاني. أين سكنت في البداية؟",
+   "start": 819.37,
+   "end": 823.49
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "In einem Zimmer bei einer Familie.",
+   "ar": "في غرفة عند عائلة.",
+   "start": 823.84,
+   "end": 826.88
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Frage drei. Wo hat sie gearbeitet?",
+   "ar": "السؤال الثالث. أين عملت؟",
+   "start": 827.23,
+   "end": 831.55
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "In einem Café.",
+   "ar": "في مقهى.",
+   "start": 831.9,
+   "end": 833.66
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Frage vier. Was war am schwersten?",
+   "ar": "السؤال الرابع. ما كان الأصعب؟",
+   "start": 834.01,
+   "end": 837.49
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Die Einsamkeit.",
+   "ar": "الوحدة.",
+   "start": 837.84,
+   "end": 839.64
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Hören wir die vier Antworten noch einmal, ohne Pause.",
+   "ar": "لنسمع الأجوبة الأربعة مرة أخرى، دون توقف.",
+   "start": 839.99,
+   "end": 844.47
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprechen Sie nach, ohne zu lesen.",
+   "ar": "ثماني جمل للنهاية. كرّروا بعدي، دون قراءة.",
+   "start": 845.47,
+   "end": 850.63
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Ich bin im Januar angekommen.",
+   "ar": "وصلت في يناير.",
+   "start": 850.98,
+   "end": 853.54
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Am Anfang habe ich nichts verstanden.",
+   "ar": "في البداية لم أفهم شيئاً.",
+   "start": 853.89,
+   "end": 856.77
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Ich habe bei einer Familie gewohnt.",
+   "ar": "سكنت عند عائلة.",
+   "start": 857.12,
+   "end": 859.84
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Dann habe ich eine Wohnung gesucht.",
+   "ar": "ثم بحثت عن شقة.",
+   "start": 860.19,
+   "end": 862.99
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Danach habe ich in einem Café gearbeitet.",
+   "ar": "بعد ذلك عملت في مقهى.",
+   "start": 863.34,
+   "end": 866.82
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Später habe ich einen Kurs gemacht.",
+   "ar": "لاحقاً عملت دورة.",
+   "start": 867.17,
+   "end": 869.85
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Am schwersten war die Einsamkeit.",
+   "ar": "الأصعب كانت الوحدة.",
+   "start": 870.2,
+   "end": 873.08
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Heute habe ich Freunde und ein Leben hier.",
+   "ar": "اليوم عندي أصدقاء وحياة هنا.",
+   "start": 873.43,
+   "end": 876.95
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Das sind Ihre Hausaufgaben für heute.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 877.95,
+   "end": 880.91
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: erzählen Sie von Ihrem ersten Tag in Deutschland.",
+   "ar": "الواجب الأول: احكوا عن يومكم الأول في ألمانيا.",
+   "start": 881.26,
+   "end": 886.78
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreiben Sie fünf Sätze mit «am Anfang» und «heute».",
+   "ar": "الواجب الثاني: اكتبوا خمس جمل باستخدام «am Anfang» و«heute».",
+   "start": 887.13,
+   "end": 894.09
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: sagen Sie, was für Sie schwer war.",
+   "ar": "الواجب الثالث: قولوا ما كان صعباً بالنسبة لكم.",
+   "start": 894.44,
+   "end": 899.04
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: üben Sie «endlich» und «am schwersten».",
+   "ar": "الواجب الرابع: تدرّبوا على «endlich» و«am schwersten».",
+   "start": 899.39,
+   "end": 905.11
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge erzähle ich, was ich noch schwierig finde.",
+   "ar": "في الحلقة القادمة أحكي ما أجده ما زال صعباً.",
+   "start": 905.46,
+   "end": 909.9
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Wir sprechen über Fehler, Angst und Geduld.",
+   "ar": "سنتحدث عن الأخطاء والخوف والصبر.",
+   "start": 910.25,
+   "end": 914.29
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة على «دويتش إينفاخ».",
+   "start": 914.64,
+   "end": 918.36
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep18/lines/",
+  "ext": "mp3",
+  "count": 186,
+  "ver": "51c1bb13",
+  "prefix": "de-a1-ep18"
+ }
+}
