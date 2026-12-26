@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep04",
+ "order": 4,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Beim Arzt",
+ "titleAr": "عند الطبيب",
+ "durationSeconds": 939.24,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 20048617,
+   "sha256": "f1af5b52384bd77ce97ace6cbaa0256c0ed6292e0c4d53675ddc4d634115659e"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14046893,
+   "sha256": "840de59d621471f1114a7d644411267647f312205fbec435e134208376a4a407"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11514492,
+   "sha256": "fda19ea5af05a7958463635afa2be63a06e1326e98d27eb9248cb6a699bd63ac"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 207,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 207,
+  "ver": "03310202",
+  "prefix": "de-a1-ep04"
+ },
+ "arVtt": "ep04.ar.vtt",
+ "arVttBytes": 18503,
+ "arVttSha256": "44ac7eac14205b91f91238907ecc2b2a8250d299a7b2ffeaeb6e59afce521540",
+ "arabicLatinLines": []
+}
