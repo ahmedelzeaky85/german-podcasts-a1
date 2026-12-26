@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep06",
+ "order": 6,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Mittagessen bei Jonas",
+ "titleAr": "الغداء عند يوناس",
+ "durationSeconds": 790.8,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17051471,
+   "sha256": "09a111e6204bf21b84f3bb9f515ce3d736ae59fd9f472d861f162be74b2d2b1c"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11892119,
+   "sha256": "7407bf589815a55e22d8250c8f357f98641d53345aaa594ce548958810895d05"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9724307,
+   "sha256": "1733a79a47d7e55d7aefb66d4a257d2654677b1e8d12ebe9fb0b09620c5c6fba"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 205,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 205,
+  "ver": "05417400",
+  "prefix": "de-a1-ep06"
+ },
+ "arVtt": "ep06.ar.vtt",
+ "arVttBytes": 17774,
+ "arVttSha256": "4f635e17227192562d4139e4ee8315b4a85b33c1ed2fe6efd3e924841ffb6ff2",
+ "arabicLatinLines": []
+}
