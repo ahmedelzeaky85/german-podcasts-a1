@@ -1,0 +1,1656 @@
+{
+ "id": "de-a1-ep07",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 7,
+ "titleEn": "Ein Regentag zu Hause",
+ "titleAr": "يوم مطر في البيت",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 801.47,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep07/720.mp4",
+   "bytes": 17118232,
+   "producerVerified": false,
+   "sha256": "ac3811a0214599ebcd96600f7ab835b6c6411845c3a9ee15c1d9acac19930d19"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep07/480.mp4",
+   "bytes": 11994505,
+   "producerVerified": false,
+   "sha256": "b41298685ea97e7fa661888ee5e6ad5c526f9d5050ff4943de1c7d7a24c1ce30"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep07/240.mp4",
+   "bytes": 9848993,
+   "producerVerified": false,
+   "sha256": "75c507bf0f41ba6c363b2daf6c09a784b77a85371a8947c4b5420bbad8b3068d"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep07/ep07.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen bei «Deutsch Einfach», dem Podcast, der dir Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بكم في «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.24
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A1, Folge sieben.",
+   "ar": "هذا المستوى المبتدئ الأول، الحلقة السابعة.",
+   "start": 6.59,
+   "end": 9.99
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Heute regnet es. Anna bleibt zu Hause, spricht mit ihrer Nachbarin und plant ihren Tag neu.",
+   "ar": "اليوم تمطر. تبقى آنا في البيت، وتتحدث مع جارتها، وتغيّر خطط يومها.",
+   "start": 10.34,
+   "end": 17.54
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Höre das Gespräch, dann höre noch einmal und sprich laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 17.89,
+   "end": 23.73
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Wir benutzen einfache Wörter: der Regen, der Schirm, die Jacke, das Fenster, nass und trocken.",
+   "ar": "سنستخدم كلمات بسيطة: المطر، والمظلة، والسترة، والنافذة، والمبلل، والجاف.",
+   "start": 24.08,
+   "end": 34.36
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Viele dieser Wörter kennst du schon aus deinen täglichen Videos.",
+   "ar": "أنتم تعرفون كثيراً من هذه الكلمات من خلال فيديوهاتكم اليومية.",
+   "start": 34.71,
+   "end": 39.15
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 39.5,
+   "end": 45.46
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn wichtige Sätze.",
+   "ar": "وفي النهاية نراجع معاً عشر جمل أساسية.",
+   "start": 45.81,
+   "end": 50.25
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Bist du bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 50.6,
+   "end": 53.16
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Oh, es regnet. Seit heute Morgen.",
+   "ar": "أوه، إنها تمطر. منذ صباح اليوم.",
+   "start": 54.16,
+   "end": 58.12
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Ja, und es ist kalt. Nur zwölf Grad.",
+   "ar": "نعم، والجو بارد. اثنتا عشرة درجة فقط.",
+   "start": 58.47,
+   "end": 62.55
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Ich wollte heute in den Park gehen.",
+   "ar": "كنت أريد الذهاب إلى الحديقة اليوم.",
+   "start": 62.9,
+   "end": 65.5
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Bei diesem Wetter? Bleib lieber zu Hause.",
+   "ar": "في هذا الطقس؟ الأفضل أن تبقي في البيت.",
+   "start": 65.85,
+   "end": 69.61
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Hast du einen Schirm für mich?",
+   "ar": "هل عندك مظلة لي؟",
+   "start": 69.96,
+   "end": 72.04
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Ja, im Flur. Der blaue Schirm ist meiner.",
+   "ar": "نعم، في المدخل. المظلة الزرقاء لي.",
+   "start": 72.39,
+   "end": 76.15
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Und wo ist meine Jacke?",
+   "ar": "وأين سترتي؟",
+   "start": 76.5,
+   "end": 79.02
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Deine Jacke hängt an der Tür.",
+   "ar": "سترتك معلّقة عند الباب.",
+   "start": 79.37,
+   "end": 81.77
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Die Jacke ist noch nass vom gestern.",
+   "ar": "السترة ما زالت مبللة من أمس.",
+   "start": 82.12,
+   "end": 84.76
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Dann nimm den Mantel. Der ist trocken.",
+   "ar": "إذن خذي المعطف. إنه جاف.",
+   "start": 85.11,
+   "end": 87.95
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Danke. Aber ich gehe heute nicht raus.",
+   "ar": "شكراً. لكنني لن أخرج اليوم.",
+   "start": 88.3,
+   "end": 91.14
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Gut. Ich muss zur Arbeit. Bis heute Abend.",
+   "ar": "جيد. يجب أن أذهب إلى العمل. إلى المساء.",
+   "start": 91.49,
+   "end": 94.81
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Bis heute Abend. Komm nicht nass nach Hause!",
+   "ar": "إلى المساء. لا تعد إلى البيت مبللاً!",
+   "start": 95.16,
+   "end": 98.44
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Teil eins. Es regnet, und Anna entscheidet sich, zu Hause zu bleiben.",
+   "ar": "الجزء الأول. تمطر، وتقرّر آنا أن تبقى في البيت.",
+   "start": 99.44,
+   "end": 105.76
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Es regnet seit heute Morgen.",
+   "ar": "إنها تمطر منذ صباح اليوم.",
+   "start": 106.11,
+   "end": 108.71
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Es ist kalt. Nur zwölf Grad.",
+   "ar": "الجو بارد. اثنتا عشرة درجة فقط.",
+   "start": 109.06,
+   "end": 112.34
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Bei diesem Wetter bleibe ich zu Hause.",
+   "ar": "في هذا الطقس أبقى في البيت.",
+   "start": 112.69,
+   "end": 115.85
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Hast du einen Schirm für mich?",
+   "ar": "هل عندك مظلة لي؟",
+   "start": 116.2,
+   "end": 118.32
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Der blaue Schirm ist meiner.",
+   "ar": "المظلة الزرقاء لي.",
+   "start": 118.67,
+   "end": 120.67
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Deine Jacke hängt an der Tür.",
+   "ar": "سترتك معلّقة عند الباب.",
+   "start": 121.02,
+   "end": 123.58
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Die Jacke ist noch nass.",
+   "ar": "السترة ما زالت مبللة.",
+   "start": 123.93,
+   "end": 126.09
+  },
+  {
+   "n": 31,
+   "speaker": "Nachbarin",
+   "en": "Guten Morgen, Anna. So ein Regen!",
+   "ar": "صباح الخير يا آنا. يا له من مطر!",
+   "start": 127.09,
+   "end": 130.45
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Guten Morgen, Frau Klein. Kommen Sie herein.",
+   "ar": "صباح الخير يا سيدة كلاين. تفضّلي بالدخول.",
+   "start": 130.8,
+   "end": 134.2
+  },
+  {
+   "n": 33,
+   "speaker": "Nachbarin",
+   "en": "Danke. Ich habe zwei Briefe für dich.",
+   "ar": "شكراً. عندي رسالتان لك.",
+   "start": 134.55,
+   "end": 137.59
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Für mich? Danke schön.",
+   "ar": "لي؟ شكراً جزيلاً.",
+   "start": 137.94,
+   "end": 140.1
+  },
+  {
+   "n": 35,
+   "speaker": "Nachbarin",
+   "en": "Der Postbote war schon da. Er war ganz nass.",
+   "ar": "ساعي البريد جاء بالفعل. كان مبللاً تماماً.",
+   "start": 140.45,
+   "end": 144.01
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Armer Mann. Möchten Sie einen Tee?",
+   "ar": "مسكين. هل تريدين شاياً؟",
+   "start": 144.36,
+   "end": 147.96
+  },
+  {
+   "n": 37,
+   "speaker": "Nachbarin",
+   "en": "Ja, gern. Bei diesem Wetter ist Tee gut.",
+   "ar": "نعم، بسرور. في هذا الطقس الشاي جيد.",
+   "start": 148.31,
+   "end": 151.91
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Mit Milch oder mit Zitrone?",
+   "ar": "بالحليب أم بالليمون؟",
+   "start": 152.26,
+   "end": 155.14
+  },
+  {
+   "n": 39,
+   "speaker": "Nachbarin",
+   "en": "Mit Zitrone, bitte.",
+   "ar": "بالليمون، من فضلك.",
+   "start": 155.49,
+   "end": 157.25
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Bitte. Und wie ist das Wetter morgen?",
+   "ar": "تفضّلي. وكيف سيكون الطقس غداً؟",
+   "start": 157.6,
+   "end": 161.08
+  },
+  {
+   "n": 41,
+   "speaker": "Nachbarin",
+   "en": "Morgen wird es besser. Die Sonne kommt zurück.",
+   "ar": "غداً سيكون أفضل. الشمس ستعود.",
+   "start": 161.43,
+   "end": 165.35
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Wirklich? Das ist gut.",
+   "ar": "حقاً؟ هذا جيد.",
+   "start": 165.7,
+   "end": 168.3
+  },
+  {
+   "n": 43,
+   "speaker": "Nachbarin",
+   "en": "Am Nachmittag regnet es nicht mehr.",
+   "ar": "بعد الظهر لن تمطر بعد الآن.",
+   "start": 168.65,
+   "end": 171.53
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Dann gehe ich morgen in den Park.",
+   "ar": "إذن سأذهب غداً إلى الحديقة.",
+   "start": 171.88,
+   "end": 175.16
+  },
+  {
+   "n": 45,
+   "speaker": "Nachbarin",
+   "en": "Und ich gehe morgen zum Markt.",
+   "ar": "وأنا سأذهب غداً إلى السوق.",
+   "start": 175.51,
+   "end": 177.99
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Bei Regen gehen Sie nicht raus?",
+   "ar": "عند المطر لا تخرجين؟",
+   "start": 178.34,
+   "end": 180.98
+  },
+  {
+   "n": 47,
+   "speaker": "Nachbarin",
+   "en": "Nein. Bei Regen bleibe ich zu Hause und lese.",
+   "ar": "لا. عند المطر أبقى في البيت وأقرأ.",
+   "start": 181.33,
+   "end": 185.41
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Das mache ich auch. Ich lese und höre Musik.",
+   "ar": "وأنا أفعل ذلك أيضاً. أقرأ وأسمع الموسيقى.",
+   "start": 185.76,
+   "end": 189.28
+  },
+  {
+   "n": 49,
+   "speaker": "Nachbarin",
+   "en": "Sehr gut. Danke für den Tee, Anna.",
+   "ar": "جيد جداً. شكراً على الشاي يا آنا.",
+   "start": 189.63,
+   "end": 192.67
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Gern. Und danke für die Briefe.",
+   "ar": "بسرور. وشكراً على الرسائل.",
+   "start": 193.02,
+   "end": 195.86
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Teil zwei. Die Nachbarin bringt die Post, und die beiden Frauen sprechen über das Wetter.",
+   "ar": "الجزء الثاني. تجلب الجارة البريد، وتتحدث المرأتان عن الطقس.",
+   "start": 196.86,
+   "end": 203.34
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "So ein Regen!",
+   "ar": "يا له من مطر!",
+   "start": 203.69,
+   "end": 205.57
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Ich habe zwei Briefe für dich.",
+   "ar": "عندي رسالتان لك.",
+   "start": 205.92,
+   "end": 208.24
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Der Postbote war schon da.",
+   "ar": "ساعي البريد جاء بالفعل.",
+   "start": 208.59,
+   "end": 210.99
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Möchten Sie einen Tee?",
+   "ar": "هل تريدين شاياً؟",
+   "start": 211.34,
+   "end": 213.14
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Mit Milch oder mit Zitrone?",
+   "ar": "بالحليب أم بالليمون؟",
+   "start": 213.49,
+   "end": 216.01
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Morgen wird das Wetter besser.",
+   "ar": "غداً سيكون الطقس أفضل.",
+   "start": 216.36,
+   "end": 218.84
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Bei Regen bleibe ich zu Hause.",
+   "ar": "عند المطر أبقى في البيت.",
+   "start": 219.19,
+   "end": 221.79
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "So. Jetzt bin ich allein. Was mache ich heute?",
+   "ar": "حسناً. الآن أنا وحدي. ماذا أفعل اليوم؟",
+   "start": 222.79,
+   "end": 227.31
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Zuerst mache ich das Fenster zu. Der Regen ist laut.",
+   "ar": "أولاً أُغلق النافذة. المطر صاخب.",
+   "start": 227.66,
+   "end": 232.26
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Dann lerne ich zwanzig neue Wörter.",
+   "ar": "ثم أتعلّم عشرين كلمة جديدة.",
+   "start": 232.61,
+   "end": 236.09
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Danach koche ich eine Suppe. Heute mit Kartoffeln.",
+   "ar": "بعد ذلك أطبخ شوربة. اليوم بالبطاطس.",
+   "start": 236.44,
+   "end": 240.68
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Hallo? Ich bin wieder da. Oh, es ist warm hier.",
+   "ar": "مرحباً؟ لقد عدت. أوه، الجو دافئ هنا.",
+   "start": 241.68,
+   "end": 246.16
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Willkommen! Du bist ja ganz nass.",
+   "ar": "أهلاً! إنك مبلل تماماً.",
+   "start": 246.51,
+   "end": 249.27
+  },
+  {
+   "n": 65,
+   "speaker": "Jonas",
+   "en": "Mein Schirm ist kaputt. Der Wind war zu stark.",
+   "ar": "مظلتي تالفة. الريح كانت قوية جداً.",
+   "start": 249.62,
+   "end": 253.5
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Zieh die Jacke aus. Hier ist ein Handtuch.",
+   "ar": "اخلع السترة. هذه منشفة.",
+   "start": 253.85,
+   "end": 256.97
+  },
+  {
+   "n": 67,
+   "speaker": "Jonas",
+   "en": "Danke. Es riecht gut. Was kochst du?",
+   "ar": "شكراً. الرائحة طيبة. ماذا تطبخين؟",
+   "start": 257.32,
+   "end": 260.6
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Kartoffelsuppe. Möchtest du auch?",
+   "ar": "شوربة بطاطس. تريد أيضاً؟",
+   "start": 260.95,
+   "end": 263.43
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Sehr gern. Bei Regen ist Suppe perfekt.",
+   "ar": "بسرور شديد. عند المطر الشوربة مثالية.",
+   "start": 263.78,
+   "end": 267.66
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Setz dich. Ich bringe dir einen Teller.",
+   "ar": "اجلس. سأحضر لك طبقاً.",
+   "start": 268.01,
+   "end": 270.81
+  },
+  {
+   "n": 71,
+   "speaker": "Jonas",
+   "en": "Danke. Und was hast du heute gemacht?",
+   "ar": "شكراً. وماذا فعلتِ اليوم؟",
+   "start": 271.16,
+   "end": 274.28
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Ich habe gelesen, gelernt und gekocht.",
+   "ar": "قرأت، وتعلّمت، وطبخت.",
+   "start": 274.63,
+   "end": 278.39
+  },
+  {
+   "n": 73,
+   "speaker": "Jonas",
+   "en": "Und nicht gearbeitet?",
+   "ar": "ولم تعملي؟",
+   "start": 278.74,
+   "end": 280.74
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Nein. Heute war mein Tag zu Hause.",
+   "ar": "لا. اليوم كان يومي في البيت.",
+   "start": 281.09,
+   "end": 284.25
+  },
+  {
+   "n": 75,
+   "speaker": "Jonas",
+   "en": "Das ist auch wichtig. Morgen gehen wir zusammen raus.",
+   "ar": "هذا مهم أيضاً. غداً نخرج معاً.",
+   "start": 284.6,
+   "end": 288.2
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Gut. Morgen kommt die Sonne.",
+   "ar": "جيد. غداً ستأتي الشمس.",
+   "start": 288.55,
+   "end": 291.35
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Teil drei. Anna verbringt den Tag zu Hause, und am Abend kommt Jonas nass nach Hause.",
+   "ar": "الجزء الثالث. تقضي آنا اليوم في البيت، وفي المساء يعود يوناس مبللاً.",
+   "start": 292.35,
+   "end": 300.35
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Ich mache das Fenster zu.",
+   "ar": "أُغلق النافذة.",
+   "start": 300.7,
+   "end": 302.86
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Der Regen ist laut.",
+   "ar": "المطر صاخب.",
+   "start": 303.21,
+   "end": 305.49
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Du bist ja ganz nass.",
+   "ar": "إنك مبلل تماماً.",
+   "start": 305.84,
+   "end": 307.72
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Mein Schirm ist kaputt.",
+   "ar": "مظلتي تالفة.",
+   "start": 308.07,
+   "end": 309.83
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Zieh die Jacke aus. Hier ist ein Handtuch.",
+   "ar": "اخلع السترة. هذه منشفة.",
+   "start": 310.18,
+   "end": 313.26
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Es riecht gut. Was kochst du?",
+   "ar": "الرائحة طيبة. ماذا تطبخين؟",
+   "start": 313.61,
+   "end": 316.13
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Bei Regen ist Suppe perfekt.",
+   "ar": "عند المطر الشوربة مثالية.",
+   "start": 316.48,
+   "end": 319.24
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Morgen gehen wir zusammen raus.",
+   "ar": "غداً نخرج معاً.",
+   "start": 319.59,
+   "end": 322.31
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir die Wörter. Ich sage jedes Wort zweimal. Sprich nach.",
+   "ar": "الآن نتدرّب على الكلمات. أقول كل كلمة مرتين. كرّروا بعدي.",
+   "start": 323.31,
+   "end": 329.51
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "der Regen",
+   "ar": "المطر",
+   "start": 329.86,
+   "end": 331.22
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "der Regen",
+   "ar": "المطر",
+   "start": 331.57,
+   "end": 333.09
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "der Schirm",
+   "ar": "المظلة",
+   "start": 333.44,
+   "end": 334.96
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "der Schirm",
+   "ar": "المظلة",
+   "start": 335.31,
+   "end": 336.87
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "die Jacke",
+   "ar": "السترة",
+   "start": 337.22,
+   "end": 338.74
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "die Jacke",
+   "ar": "السترة",
+   "start": 339.09,
+   "end": 340.49
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "der Mantel",
+   "ar": "المعطف",
+   "start": 340.84,
+   "end": 342.48
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "der Mantel",
+   "ar": "المعطف",
+   "start": 342.83,
+   "end": 344.47
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "das Fenster",
+   "ar": "النافذة",
+   "start": 344.82,
+   "end": 346.34
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "das Fenster",
+   "ar": "النافذة",
+   "start": 346.69,
+   "end": 348.29
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "die Wolke",
+   "ar": "السحابة",
+   "start": 348.64,
+   "end": 350.2
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "die Wolke",
+   "ar": "السحابة",
+   "start": 350.55,
+   "end": 351.91
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "die Sonne",
+   "ar": "الشمس",
+   "start": 352.26,
+   "end": 353.58
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "die Sonne",
+   "ar": "الشمس",
+   "start": 353.93,
+   "end": 355.29
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "das Wetter",
+   "ar": "الطقس",
+   "start": 355.64,
+   "end": 357.08
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "das Wetter",
+   "ar": "الطقس",
+   "start": 357.43,
+   "end": 358.91
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "nass",
+   "ar": "مبلل",
+   "start": 359.26,
+   "end": 360.54
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "nass",
+   "ar": "مبلل",
+   "start": 360.89,
+   "end": 362.09
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "trocken",
+   "ar": "جاف",
+   "start": 362.44,
+   "end": 363.8
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "trocken",
+   "ar": "جاف",
+   "start": 364.15,
+   "end": 365.27
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Vier Fragen. Hören Sie die Frage und antworten Sie laut. Ihre Runde.",
+   "ar": "أربعة أسئلة. استمعوا إلى السؤال وأجيبوا بصوت عالٍ. دوركم.",
+   "start": 366.27,
+   "end": 372.99
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Wie ist das Wetter heute?",
+   "ar": "كيف الطقس اليوم؟",
+   "start": 378.67,
+   "end": 380.59
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Warum geht Anna nicht in den Park? Ihre Runde.",
+   "ar": "لماذا لا تذهب آنا إلى الحديقة؟ دوركم.",
+   "start": 380.94,
+   "end": 384.82
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Wer bringt die Briefe?",
+   "ar": "من يجلب الرسائل؟",
+   "start": 390.5,
+   "end": 392.38
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Was macht Anna zu Hause? Ihre Runde.",
+   "ar": "ماذا تفعل آنا في البيت؟ دوركم.",
+   "start": 392.73,
+   "end": 396.45
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Ein kleines Gespräch über das Wetter. Hören Sie zu und sprechen Sie dann die zweite Zeile.",
+   "ar": "حوار صغير عن الطقس. استمعوا، ثم قولوا السطر الثاني.",
+   "start": 397.45,
+   "end": 404.89
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Wie ist das Wetter heute?",
+   "ar": "كيف الطقس اليوم؟",
+   "start": 405.24,
+   "end": 407.32
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Es regnet und es ist kalt.",
+   "ar": "تمطر والجو بارد.",
+   "start": 407.67,
+   "end": 410.35
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Und morgen?",
+   "ar": "وغداً؟",
+   "start": 410.7,
+   "end": 412.1
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Morgen kommt die Sonne.",
+   "ar": "غداً ستأتي الشمس.",
+   "start": 412.45,
+   "end": 414.61
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Und noch ein kleines Gespräch, diesmal an der Tür.",
+   "ar": "وحوار صغير آخر، هذه المرة عند الباب.",
+   "start": 415.61,
+   "end": 419.49
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Du bist ja ganz nass!",
+   "ar": "إنك مبلل تماماً!",
+   "start": 419.84,
+   "end": 421.56
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Mein Schirm ist kaputt.",
+   "ar": "مظلتي تالفة.",
+   "start": 421.91,
+   "end": 423.95
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Zieh die Jacke aus.",
+   "ar": "اخلع السترة.",
+   "start": 424.3,
+   "end": 425.82
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Danke. Hast du ein Handtuch?",
+   "ar": "شكراً. هل عندك منشفة؟",
+   "start": 426.17,
+   "end": 428.89
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Ja, hier bitte.",
+   "ar": "نعم، تفضّل.",
+   "start": 429.24,
+   "end": 430.8
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Noch ein kleines Gespräch, diesmal am Telefon.",
+   "ar": "وحوار صغير آخر، هذه المرة على الهاتف.",
+   "start": 431.8,
+   "end": 435.32
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Hallo Anna, hier ist Jonas. Wie ist das Wetter bei dir?",
+   "ar": "مرحباً آنا، أنا يوناس. كيف الطقس عندك؟",
+   "start": 435.67,
+   "end": 439.95
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Es regnet immer noch. Und bei dir?",
+   "ar": "ما زالت تمطر. وعندك؟",
+   "start": 440.3,
+   "end": 443.7
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Hier auch. Nimm den Schirm mit, wenn du rausgehst.",
+   "ar": "عندي أيضاً. خذي المظلة معك إذا خرجت.",
+   "start": 444.05,
+   "end": 447.85
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Ich gehe nicht raus. Ich warte bis morgen.",
+   "ar": "لن أخرج. سأنتظر حتى الغد.",
+   "start": 448.2,
+   "end": 451.52
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Gut. Bis heute Abend.",
+   "ar": "جيد. إلى المساء.",
+   "start": 451.87,
+   "end": 454.27
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Bis heute Abend. Tschüss!",
+   "ar": "إلى المساء. وداعاً!",
+   "start": 454.62,
+   "end": 456.94
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Eine schnelle Wiederholung. Ich sage den Satz, Sie wiederholen ihn.",
+   "ar": "مراجعة سريعة. أقول الجملة، وتكرّرونها.",
+   "start": 457.94,
+   "end": 462.9
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Es regnet seit heute Morgen.",
+   "ar": "إنها تمطر منذ صباح اليوم.",
+   "start": 463.25,
+   "end": 465.93
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Bleib lieber zu Hause.",
+   "ar": "الأفضل أن تبقي في البيت.",
+   "start": 466.28,
+   "end": 468.32
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Hast du einen Schirm für mich?",
+   "ar": "هل عندك مظلة لي؟",
+   "start": 468.67,
+   "end": 470.59
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Die Jacke ist noch nass.",
+   "ar": "السترة ما زالت مبللة.",
+   "start": 470.94,
+   "end": 472.98
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Morgen wird das Wetter besser. Ihre Runde.",
+   "ar": "غداً سيكون الطقس أفضل. دوركم.",
+   "start": 473.33,
+   "end": 476.89
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Bei Regen bleibe ich zu Hause.",
+   "ar": "عند المطر أبقى في البيت.",
+   "start": 482.57,
+   "end": 485.21
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Ich mache das Fenster zu.",
+   "ar": "أُغلق النافذة.",
+   "start": 485.56,
+   "end": 487.64
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Mein Schirm ist kaputt.",
+   "ar": "مظلتي تالفة.",
+   "start": 487.99,
+   "end": 489.79
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: «es» beim Wetter. Hören Sie den Unterschied.",
+   "ar": "نقطة أخيرة: الضمير «es» مع الطقس. استمعوا إلى الفرق.",
+   "start": 490.79,
+   "end": 496.31
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Es regnet.",
+   "ar": "إنها تمطر.",
+   "start": 496.66,
+   "end": 498.1
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Es schneit.",
+   "ar": "إنها تثلج.",
+   "start": 498.45,
+   "end": 499.89
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Es ist kalt.",
+   "ar": "الجو بارد.",
+   "start": 500.24,
+   "end": 501.84
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Deutsch sagt «es» für das Wetter. «Es» ist hier kein Ding.",
+   "ar": "الألمانية تستخدم «es» للطقس. و«es» هنا ليست شيئاً.",
+   "start": 502.19,
+   "end": 507.87
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprechen Sie nach, ohne zu lesen.",
+   "ar": "ثماني جمل للنهاية. كرّروا بعدي، دون قراءة.",
+   "start": 508.87,
+   "end": 513.35
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Es regnet und es ist kalt.",
+   "ar": "تمطر والجو بارد.",
+   "start": 513.7,
+   "end": 516.62
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Heute bleibe ich zu Hause.",
+   "ar": "اليوم أبقى في البيت.",
+   "start": 516.97,
+   "end": 519.57
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Hast du einen Schirm?",
+   "ar": "هل عندك مظلة؟",
+   "start": 519.92,
+   "end": 521.72
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Mein Mantel ist trocken.",
+   "ar": "معطفي جاف.",
+   "start": 522.07,
+   "end": 524.35
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Das Fenster ist zu.",
+   "ar": "النافذة مغلقة.",
+   "start": 524.7,
+   "end": 526.66
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Morgen kommt die Sonne zurück.",
+   "ar": "غداً تعود الشمس.",
+   "start": 527.01,
+   "end": 529.49
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Bei Regen lese ich und höre Musik.",
+   "ar": "عند المطر أقرأ وأسمع الموسيقى.",
+   "start": 529.84,
+   "end": 533.16
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Bis heute Abend!",
+   "ar": "إلى المساء!",
+   "start": 533.51,
+   "end": 535.03
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze für einen Regentag.",
+   "ar": "آخر تدريب: ست جمل ليوم مطر.",
+   "start": 536.03,
+   "end": 540.27
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Nimm den Schirm mit.",
+   "ar": "خذ المظلة معك.",
+   "start": 540.62,
+   "end": 542.42
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Zieh eine Jacke an.",
+   "ar": "ألبس سترة.",
+   "start": 542.77,
+   "end": 544.53
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Ich werde nass.",
+   "ar": "أصبح مبللاً.",
+   "start": 544.88,
+   "end": 546.44
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Warte, bis der Regen aufhört.",
+   "ar": "انتظر حتى يتوقف المطر.",
+   "start": 546.79,
+   "end": 549.19
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Es ist nur ein kleiner Schauer.",
+   "ar": "إنها مجرد زخة مطر صغيرة.",
+   "start": 549.54,
+   "end": 551.62
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Nach dem Regen ist die Luft frisch.",
+   "ar": "بعد المطر الهواء منعش.",
+   "start": 551.97,
+   "end": 555.21
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Es ist nur ein kleiner Schauer.",
+   "ar": "إنها مجرد زخة مطر صغيرة.",
+   "start": 555.56,
+   "end": 557.64
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Warte, bis der Regen aufhört.",
+   "ar": "انتظر حتى يتوقف المطر.",
+   "start": 557.99,
+   "end": 560.55
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Nimm den Schirm mit, wenn du rausgehst.",
+   "ar": "خذ المظلة معك إذا خرجت.",
+   "start": 560.9,
+   "end": 563.5
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Jetzt ist Zeit für die Wiederholung. Zehn wichtige Sätze aus der Geschichte von heute.",
+   "ar": "الآن وقت المراجعة. عشر جمل أساسية من قصة اليوم.",
+   "start": 564.5,
+   "end": 570.38
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Ich sage jeden Satz zweimal. Beim zweiten Mal sprechen Sie mit.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية قولوها معي.",
+   "start": 570.73,
+   "end": 576.01
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Nummer eins. Es regnet seit heute Morgen.",
+   "ar": "رقم واحد. إنها تمطر منذ صباح اليوم.",
+   "start": 576.36,
+   "end": 580.16
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Noch einmal: Es regnet seit heute Morgen. Ihre Runde.",
+   "ar": "مرة أخرى: إنها تمطر منذ صباح اليوم. دوركم.",
+   "start": 580.51,
+   "end": 585.71
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Wie ist das Wetter heute?",
+   "ar": "رقم اثنان. كيف الطقس اليوم؟",
+   "start": 591.39,
+   "end": 595.07
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wie ist das Wetter heute? Ihre Runde.",
+   "ar": "مرة أخرى: كيف الطقس اليوم؟ دوركم.",
+   "start": 595.42,
+   "end": 600.54
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Nummer drei. Bei diesem Wetter bleibe ich zu Hause.",
+   "ar": "رقم ثلاثة. في هذا الطقس أبقى في البيت.",
+   "start": 606.22,
+   "end": 610.82
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Noch einmal: Bei diesem Wetter bleibe ich zu Hause. Ihre Runde.",
+   "ar": "مرة أخرى: في هذا الطقس أبقى في البيت. دوركم.",
+   "start": 611.17,
+   "end": 617.17
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Nummer vier. Hast du einen Schirm für mich?",
+   "ar": "رقم أربعة. هل عندك مظلة لي؟",
+   "start": 622.85,
+   "end": 626.33
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Noch einmal: Hast du einen Schirm für mich? Ihre Runde.",
+   "ar": "مرة أخرى: هل عندك مظلة لي؟ دوركم.",
+   "start": 626.68,
+   "end": 632.08
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Meine Jacke ist noch nass.",
+   "ar": "رقم خمسة. سترتي ما زالت مبللة.",
+   "start": 637.76,
+   "end": 641.36
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Noch einmal: Meine Jacke ist noch nass. Ihre Runde.",
+   "ar": "مرة أخرى: سترتي ما زالت مبللة. دوركم.",
+   "start": 641.71,
+   "end": 646.55
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Möchten Sie einen Tee?",
+   "ar": "رقم ستة. هل تريدين شاياً؟",
+   "start": 652.23,
+   "end": 655.31
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Noch einmal: Möchten Sie einen Tee? Ihre Runde.",
+   "ar": "مرة أخرى: هل تريدين شاياً؟ دوركم.",
+   "start": 655.66,
+   "end": 660.18
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Morgen wird das Wetter besser.",
+   "ar": "رقم سبعة. غداً سيكون الطقس أفضل.",
+   "start": 665.86,
+   "end": 669.78
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Noch einmal: Morgen wird das Wetter besser. Ihre Runde.",
+   "ar": "مرة أخرى: غداً سيكون الطقس أفضل. دوركم.",
+   "start": 670.13,
+   "end": 675.53
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Nummer acht. Ich mache das Fenster zu.",
+   "ar": "رقم ثمانية. أُغلق النافذة.",
+   "start": 681.21,
+   "end": 684.37
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich mache das Fenster zu. Ihre Runde.",
+   "ar": "مرة أخرى: أُغلق النافذة. دوركم.",
+   "start": 684.72,
+   "end": 689.52
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Nummer neun. Mein Schirm ist kaputt.",
+   "ar": "رقم تسعة. مظلتي تالفة.",
+   "start": 695.2,
+   "end": 698.76
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Noch einmal: Mein Schirm ist kaputt. Ihre Runde.",
+   "ar": "مرة أخرى: مظلتي تالفة. دوركم.",
+   "start": 699.11,
+   "end": 703.47
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Morgen gehen wir zusammen raus.",
+   "ar": "رقم عشرة. غداً نخرج معاً.",
+   "start": 709.15,
+   "end": 713.15
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Noch einmal: Morgen gehen wir zusammen raus. Ihre Runde.",
+   "ar": "مرة أخرى: غداً نخرج معاً. دوركم.",
+   "start": 713.5,
+   "end": 718.62
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Das sind Ihre Hausaufgaben für heute.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 719.62,
+   "end": 722.58
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: beschreiben Sie das Wetter heute in drei Sätzen.",
+   "ar": "الواجب الأول: صفوا طقس اليوم في ثلاث جمل.",
+   "start": 722.93,
+   "end": 728.05
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: sagen Sie, was Sie bei Regen machen.",
+   "ar": "الواجب الثاني: قولوا ماذا تفعلون عند المطر.",
+   "start": 728.4,
+   "end": 732.64
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreiben Sie fünf Wörter für das Wetter.",
+   "ar": "الواجب الثالث: اكتبوا خمس كلمات عن الطقس.",
+   "start": 732.99,
+   "end": 737.71
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: üben Sie «nass» und «trocken».",
+   "ar": "الواجب الرابع: تدرّبوا على «nass» و«trocken».",
+   "start": 738.06,
+   "end": 742.9
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Sprechen Sie Ihre Sätze heute dreimal laut. Laut ist das Geheimnis.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي هو السر.",
+   "start": 743.25,
+   "end": 748.93
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hören Sie die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة مرة أخرى غداً.",
+   "start": 749.28,
+   "end": 754.96
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge hat Jonas Geburtstag, und Anna backt einen Kuchen.",
+   "ar": "في الحلقة القادمة عيد ميلاد يوناس، وتخبز آنا كعكة.",
+   "start": 755.31,
+   "end": 760.99
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil Ihrer Reise mit Ihren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 761.34,
+   "end": 766.14
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Sehen Sie Ihr Video jeden Tag, lernen Sie Ihre Sätze und hören Sie den Podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 766.49,
+   "end": 772.81
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werden Sie Deutsch sprechen.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 773.16,
+   "end": 777.96
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Danke, dass Sie «Deutsch Einfach» gehört haben, Niveau A1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الأول.",
+   "start": 778.31,
+   "end": 783.39
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسامة، وإلى لقاء قريب.",
+   "start": 783.74,
+   "end": 788.02
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 788.37,
+   "end": 793.65
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 794.0,
+   "end": 798.0
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة على «دويتش أينفاخ».",
+   "start": 798.35,
+   "end": 801.47
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "da3966ea",
+  "prefix": "de-a1-ep07"
+ }
+}

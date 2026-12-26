@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep07",
+ "order": 7,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Ein Regentag zu Hause",
+ "titleAr": "يوم مطر في البيت",
+ "durationSeconds": 801.47,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 17118232,
+   "sha256": "ac3811a0214599ebcd96600f7ab835b6c6411845c3a9ee15c1d9acac19930d19"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11994505,
+   "sha256": "b41298685ea97e7fa661888ee5e6ad5c526f9d5050ff4943de1c7d7a24c1ce30"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9848993,
+   "sha256": "75c507bf0f41ba6c363b2daf6c09a784b77a85371a8947c4b5420bbad8b3068d"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 200,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "da3966ea",
+  "prefix": "de-a1-ep07"
+ },
+ "arVtt": "ep07.ar.vtt",
+ "arVttBytes": 16933,
+ "arVttSha256": "08f23e4cc19a2c070f3a1e12f6536bf18824807fdefb9db60c7e039f5fb5946a",
+ "arabicLatinLines": []
+}
