@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep05",
+ "order": 5,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Mit der U-Bahn durch die Stadt",
+ "titleAr": "بالمترو في المدينة",
+ "durationSeconds": 992.67,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21584873,
+   "sha256": "f6ba70ca9beb827a8656dc829f7b2aa869d88586b1cd83bb0afcc0b9d7053109"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15110525,
+   "sha256": "cf55483fd0abcaa88ff5a611a3738b6c72ba773e0504a552efd88be6c23df92e"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12250349,
+   "sha256": "7160ba825ec0717ec9896cea84e87ca55a92decdb87c9a6c303f5c8b6dd8f774"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 216,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 216,
+  "ver": "a2981b0e",
+  "prefix": "de-a1-ep05"
+ },
+ "arVtt": "ep05.ar.vtt",
+ "arVttBytes": 20209,
+ "arVttSha256": "d8f88273ed75082d21ee28c981ad17cbf4d3a08e71e543af573b62b60fb88978",
+ "arabicLatinLines": []
+}

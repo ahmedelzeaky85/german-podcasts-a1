@@ -1,0 +1,1784 @@
+{
+ "id": "de-a1-ep05",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 5,
+ "titleEn": "Mit der U-Bahn durch die Stadt",
+ "titleAr": "بالمترو في المدينة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 992.67,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep05/720.mp4",
+   "bytes": 21584873,
+   "producerVerified": false,
+   "sha256": "f6ba70ca9beb827a8656dc829f7b2aa869d88586b1cd83bb0afcc0b9d7053109"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep05/480.mp4",
+   "bytes": 15110525,
+   "producerVerified": false,
+   "sha256": "cf55483fd0abcaa88ff5a611a3738b6c72ba773e0504a552efd88be6c23df92e"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep05/240.mp4",
+   "bytes": 12250349,
+   "producerVerified": false,
+   "sha256": "7160ba825ec0717ec9896cea84e87ca55a92decdb87c9a6c303f5c8b6dd8f774"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep05/ep05.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen bei «Deutsch Einfach», dem Podcast, der dir Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بكم في «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.76
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A1, Folge fünf.",
+   "ar": "هذا المستوى المبتدئ الأول، الحلقة الخامسة.",
+   "start": 7.11,
+   "end": 10.99
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Heute fährt Anna mit der U-Bahn in die Stadt. Sie kauft eine Fahrkarte, fragt nach dem Weg und findet eine Buchhandlung.",
+   "ar": "اليوم تذهب آنا بالمترو إلى وسط المدينة. تشتري تذكرة، وتسأل عن الطريق، وتجد مكتبة.",
+   "start": 11.34,
+   "end": 20.38
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Höre das Gespräch, dann höre noch einmal und sprich laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 20.73,
+   "end": 26.21
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Wir benutzen einfache Wörter: die Fahrkarte, die Linie, der Bahnsteig, die Richtung und der Weg.",
+   "ar": "سنستخدم كلمات بسيطة: التذكرة، والخط، والرصيف، والاتجاه، والطريق.",
+   "start": 26.56,
+   "end": 36.6
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Viele dieser Wörter kennst du schon aus deinen täglichen Videos.",
+   "ar": "أنتم تعرفون كثيراً من هذه الكلمات من خلال فيديوهاتكم اليومية.",
+   "start": 36.95,
+   "end": 41.23
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 41.58,
+   "end": 47.42
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn wichtige Sätze.",
+   "ar": "وفي النهاية نراجع معاً عشر جمل أساسية.",
+   "start": 47.77,
+   "end": 52.81
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Bist du bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 53.16,
+   "end": 55.84
+  },
+  {
+   "n": 10,
+   "speaker": "Jonas",
+   "en": "Guten Morgen, Anna. Fährst du in die Stadt?",
+   "ar": "صباح الخير يا آنا. هل تذهبين إلى المدينة؟",
+   "start": 56.84,
+   "end": 60.0
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Ja, ich möchte eine Buchhandlung suchen.",
+   "ar": "نعم، أريد البحث عن مكتبة.",
+   "start": 60.35,
+   "end": 63.55
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Nimm die U-Bahn. Das ist am einfachsten.",
+   "ar": "خذي المترو. هذا أسهل شيء.",
+   "start": 63.9,
+   "end": 66.86
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Ist die Station weit?",
+   "ar": "هل المحطة بعيدة؟",
+   "start": 67.21,
+   "end": 69.13
+  },
+  {
+   "n": 14,
+   "speaker": "Jonas",
+   "en": "Nein, zehn Minuten zu Fuß.",
+   "ar": "لا، عشر دقائق سيراً على الأقدام.",
+   "start": 69.48,
+   "end": 72.04
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Wie komme ich dorthin?",
+   "ar": "كيف أصل إلى هناك؟",
+   "start": 72.39,
+   "end": 74.23
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Geh aus dem Haus, dann rechts, dann immer geradeaus.",
+   "ar": "اخرجي من البناية، ثم يميناً، ثم إلى الأمام دائماً.",
+   "start": 74.58,
+   "end": 78.98
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Nach der Kirche links?",
+   "ar": "بعد الكنيسة يساراً؟",
+   "start": 79.33,
+   "end": 81.45
+  },
+  {
+   "n": 18,
+   "speaker": "Jonas",
+   "en": "Genau. Die Station ist gegenüber vom Café.",
+   "ar": "بالضبط. المحطة مقابل المقهى.",
+   "start": 81.8,
+   "end": 85.72
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Und wo kaufe ich die Fahrkarte?",
+   "ar": "وأين أشتري التذكرة؟",
+   "start": 86.07,
+   "end": 88.91
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Am Automaten oder am Schalter.",
+   "ar": "من الآلة أو من الشبّاك.",
+   "start": 89.26,
+   "end": 92.06
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Was kostet eine Fahrkarte?",
+   "ar": "كم سعر التذكرة؟",
+   "start": 92.41,
+   "end": 94.73
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Drei Euro fünfzig für eine Fahrt.",
+   "ar": "ثلاثة يورو وخمسون سنتاً للرحلة الواحدة.",
+   "start": 95.08,
+   "end": 97.96
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Danke, Jonas. Bis später!",
+   "ar": "شكراً يا يوناس. إلى وقت لاحق!",
+   "start": 98.31,
+   "end": 100.71
+  },
+  {
+   "n": 24,
+   "speaker": "Kassierer",
+   "en": "Guten Tag. Was kann ich für Sie tun?",
+   "ar": "نهاركم سعيد. ماذا أستطيع أن أفعل لكم؟",
+   "start": 101.06,
+   "end": 104.02
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Eine Fahrkarte in die Stadt, bitte.",
+   "ar": "تذكرة إلى وسط المدينة، من فضلك.",
+   "start": 104.37,
+   "end": 106.97
+  },
+  {
+   "n": 26,
+   "speaker": "Kassierer",
+   "en": "Einfach oder hin und zurück?",
+   "ar": "ذهاب فقط أم ذهاب وعودة؟",
+   "start": 107.32,
+   "end": 109.96
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Hin und zurück, bitte.",
+   "ar": "ذهاب وعودة، من فضلك.",
+   "start": 110.31,
+   "end": 112.07
+  },
+  {
+   "n": 28,
+   "speaker": "Kassierer",
+   "en": "Das macht sieben Euro.",
+   "ar": "المجموع سبعة يورو.",
+   "start": 112.42,
+   "end": 114.66
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Hier bitte. Welche Linie fährt in die Stadt?",
+   "ar": "تفضّل. أي خط يذهب إلى المدينة؟",
+   "start": 115.01,
+   "end": 118.93
+  },
+  {
+   "n": 30,
+   "speaker": "Kassierer",
+   "en": "Die Linie U2. Der Bahnsteig ist unten links.",
+   "ar": "الخط «U2». الرصيف في الأسفل على اليسار.",
+   "start": 119.28,
+   "end": 123.6
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Wie viele Stationen sind es?",
+   "ar": "كم محطة؟",
+   "start": 123.95,
+   "end": 126.35
+  },
+  {
+   "n": 32,
+   "speaker": "Kassierer",
+   "en": "Vier Stationen. Sie steigen am Rathaus um.",
+   "ar": "أربع محطات. تنزلون عند البلدية وتغيّرون الخط.",
+   "start": 126.7,
+   "end": 130.38
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Muss ich umsteigen?",
+   "ar": "هل يجب أن أغيّر الخط؟",
+   "start": 130.73,
+   "end": 132.65
+  },
+  {
+   "n": 34,
+   "speaker": "Kassierer",
+   "en": "Ja, einmal. Am Rathaus, Richtung Hauptbahnhof.",
+   "ar": "نعم، مرة واحدة. عند البلدية، باتجاه المحطة المركزية.",
+   "start": 133.0,
+   "end": 137.56
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Danke schön!",
+   "ar": "شكراً جزيلاً!",
+   "start": 137.91,
+   "end": 139.15
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal. Sprechen Sie nach.",
+   "ar": "كان هذا الجزء الأول. لنستمع مرة أخرى إلى الجمل المهمة. كرّروا بعدي.",
+   "start": 140.15,
+   "end": 146.63
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Wie komme ich dorthin?",
+   "ar": "كيف أصل إلى هناك؟",
+   "start": 146.98,
+   "end": 149.3
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Geh aus dem Haus, dann rechts.",
+   "ar": "اخرج من البناية، ثم يميناً.",
+   "start": 149.65,
+   "end": 152.41
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Wo kaufe ich die Fahrkarte?",
+   "ar": "أين أشتري التذكرة؟",
+   "start": 152.76,
+   "end": 154.92
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Eine Fahrkarte in die Stadt, bitte.",
+   "ar": "تذكرة إلى وسط المدينة، من فضلك.",
+   "start": 155.27,
+   "end": 157.99
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Welche Linie fährt in die Stadt?",
+   "ar": "أي خط يذهب إلى المدينة؟",
+   "start": 158.34,
+   "end": 161.1
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Muss ich umsteigen?",
+   "ar": "هل يجب أن أغيّر الخط؟",
+   "start": 161.45,
+   "end": 163.45
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "«Wie komme ich …?»: Wie komme ich zum Bahnhof? Wie komme ich zur Station?",
+   "ar": "«Wie komme ich …?»: كيف أصل إلى المحطة؟ كيف أصل إلى المترو؟",
+   "start": 163.8,
+   "end": 170.8
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "«zum» und «zur»: zum Bahnhof, zur Schule, zum Rathaus, zur Apotheke.",
+   "ar": "«zum» و«zur»: «zum Bahnhof»، «zur Schule»، «zum Rathaus»، «zur Apotheke».",
+   "start": 171.15,
+   "end": 179.75
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "«einmal», «zweimal»: einmal umsteigen, zweimal umsteigen.",
+   "ar": "«einmal» و«zweimal»: تغيير واحد للخط، تغييران للخط.",
+   "start": 180.1,
+   "end": 186.1
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Entschuldigung, ist das der Zug in die Stadt?",
+   "ar": "المعذرة، هل هذا القطار إلى المدينة؟",
+   "start": 187.1,
+   "end": 190.38
+  },
+  {
+   "n": 47,
+   "speaker": "Passantin",
+   "en": "Ja, die Linie U2. Er kommt in zwei Minuten.",
+   "ar": "نعم، الخط «U2». سيصل بعد دقيقتين.",
+   "start": 190.73,
+   "end": 195.61
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Danke. Fährt er zum Rathaus?",
+   "ar": "شكراً. هل يذهب إلى البلدية؟",
+   "start": 195.96,
+   "end": 198.52
+  },
+  {
+   "n": 49,
+   "speaker": "Passantin",
+   "en": "Ja. Aber Sie müssen dort umsteigen.",
+   "ar": "نعم. لكن يجب أن تغيّري الخط هناك.",
+   "start": 198.87,
+   "end": 201.99
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Wo genau?",
+   "ar": "وأين بالتحديد؟",
+   "start": 202.34,
+   "end": 203.66
+  },
+  {
+   "n": 51,
+   "speaker": "Passantin",
+   "en": "Im Untergeschoss. Folgen Sie dem Schild «Umsteigen».",
+   "ar": "في الطابق السفلي. اتبعي اللافتة «Umsteigen».",
+   "start": 204.01,
+   "end": 208.25
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Und der Ausgang?",
+   "ar": "والمخرج؟",
+   "start": 208.6,
+   "end": 210.28
+  },
+  {
+   "n": 53,
+   "speaker": "Passantin",
+   "en": "Der Ausgang ist oben, neben der Treppe.",
+   "ar": "المخرج في الأعلى، بجانب الدرج.",
+   "start": 210.63,
+   "end": 213.87
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Vielen Dank!",
+   "ar": "شكراً جزيلاً!",
+   "start": 214.22,
+   "end": 215.78
+  },
+  {
+   "n": 55,
+   "speaker": "Schaffner",
+   "en": "Guten Tag. Ihre Fahrkarte, bitte.",
+   "ar": "نهاركم سعيد. تذكرتكم، من فضلكم.",
+   "start": 216.13,
+   "end": 218.89
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Hier bitte.",
+   "ar": "تفضّل.",
+   "start": 219.24,
+   "end": 220.4
+  },
+  {
+   "n": 57,
+   "speaker": "Schaffner",
+   "en": "Danke. Das ist die richtige Richtung.",
+   "ar": "شكراً. هذا هو الاتجاه الصحيح.",
+   "start": 220.75,
+   "end": 223.39
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Wie viele Stationen bis zum Rathaus?",
+   "ar": "كم محطة إلى البلدية؟",
+   "start": 223.74,
+   "end": 226.94
+  },
+  {
+   "n": 59,
+   "speaker": "Schaffner",
+   "en": "Drei Stationen. Dann steigen Sie um.",
+   "ar": "ثلاث محطات. ثم تغيّرون الخط.",
+   "start": 227.29,
+   "end": 230.57
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Vielen Dank.",
+   "ar": "شكراً جزيلاً.",
+   "start": 230.92,
+   "end": 232.32
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Entschuldigung, wo ist die Buchhandlung?",
+   "ar": "المعذرة، أين المكتبة؟",
+   "start": 232.67,
+   "end": 235.75
+  },
+  {
+   "n": 62,
+   "speaker": "Passantin",
+   "en": "Es gibt eine an der Ecke, neben der Apotheke.",
+   "ar": "هناك واحدة عند الزاوية، بجانب الصيدلية.",
+   "start": 236.1,
+   "end": 239.74
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Ist es weit?",
+   "ar": "هل هي بعيدة؟",
+   "start": 240.09,
+   "end": 241.41
+  },
+  {
+   "n": 64,
+   "speaker": "Passantin",
+   "en": "Nein, fünf Minuten zu Fuß.",
+   "ar": "لا، خمس دقائق سيراً على الأقدام.",
+   "start": 241.76,
+   "end": 244.4
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Gehe ich geradeaus?",
+   "ar": "هل أمشي إلى الأمام؟",
+   "start": 244.75,
+   "end": 246.91
+  },
+  {
+   "n": 66,
+   "speaker": "Passantin",
+   "en": "Ja, dann die zweite Straße links.",
+   "ar": "نعم، ثم الشارع الثاني على اليسار.",
+   "start": 247.26,
+   "end": 250.54
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Die Buchhandlung ist auf der rechten Seite?",
+   "ar": "المكتبة على الجانب الأيمن؟",
+   "start": 250.89,
+   "end": 253.97
+  },
+  {
+   "n": 68,
+   "speaker": "Passantin",
+   "en": "Genau. Sie ist groß und grün.",
+   "ar": "بالضبط. إنها كبيرة وخضراء.",
+   "start": 254.32,
+   "end": 257.72
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Danke für Ihre Hilfe!",
+   "ar": "شكراً على مساعدتكم!",
+   "start": 258.07,
+   "end": 260.07
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Hören wir die Schlüsselsätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. لنستمع مرة أخرى إلى الجمل الأساسية.",
+   "start": 261.07,
+   "end": 265.67
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Ist das der Zug in die Stadt?",
+   "ar": "هل هذا القطار إلى المدينة؟",
+   "start": 266.02,
+   "end": 268.42
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Sie müssen dort umsteigen.",
+   "ar": "يجب أن تغيّري الخط هناك.",
+   "start": 268.77,
+   "end": 270.77
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Ihre Fahrkarte, bitte.",
+   "ar": "تذكرتك، من فضلك.",
+   "start": 271.12,
+   "end": 272.96
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Wie viele Stationen bis zum Rathaus?",
+   "ar": "كم محطة إلى البلدية؟",
+   "start": 273.31,
+   "end": 276.31
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Wo ist die Buchhandlung?",
+   "ar": "أين المكتبة؟",
+   "start": 276.66,
+   "end": 278.9
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Die zweite Straße links.",
+   "ar": "الشارع الثاني على اليسار.",
+   "start": 279.25,
+   "end": 282.01
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "«der», «die», «das» im Dativ: im Untergeschoss, an der Ecke, auf der rechten Seite.",
+   "ar": "حالة الجر: «im Untergeschoss»، «an der Ecke»، «auf der rechten Seite».",
+   "start": 282.36,
+   "end": 291.52
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "«geradeaus», «links», «rechts»: Gehen Sie geradeaus, dann links.",
+   "ar": "«geradeaus» و«links» و«rechts»: امشوا إلى الأمام، ثم يساراً.",
+   "start": 291.87,
+   "end": 298.51
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "«weit» und «nah»: Ist es weit? Nein, es ist nah.",
+   "ar": "«weit» و«nah»: هل هي بعيدة؟ لا، إنها قريبة.",
+   "start": 298.86,
+   "end": 304.66
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Guten Tag. Haben Sie Bücher für Deutschlerner?",
+   "ar": "نهاركم سعيد. هل لديكم كتباً لمتعلّمي الألمانية؟",
+   "start": 305.66,
+   "end": 309.5
+  },
+  {
+   "n": 81,
+   "speaker": "Buchhändlerin",
+   "en": "Ja, hier rechts. A1 und A2.",
+   "ar": "نعم، هنا على اليمين. المستويان الأول والثاني.",
+   "start": 309.85,
+   "end": 313.85
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Ich suche ein Buch mit Übungen.",
+   "ar": "أبحث عن كتاب فيه تمارين.",
+   "start": 314.2,
+   "end": 316.92
+  },
+  {
+   "n": 83,
+   "speaker": "Buchhändlerin",
+   "en": "Dieses hier ist gut. Es kostet neunzehn Euro.",
+   "ar": "هذا الكتاب جيد. سعره تسعة عشر يورو.",
+   "start": 317.27,
+   "end": 320.91
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Ist eine CD dabei?",
+   "ar": "هل معه قرص مدمج؟",
+   "start": 321.26,
+   "end": 323.38
+  },
+  {
+   "n": 85,
+   "speaker": "Buchhändlerin",
+   "en": "Ja, mit Dialogen und Übungen.",
+   "ar": "نعم، مع حوارات وتمارين.",
+   "start": 323.73,
+   "end": 326.81
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Dann nehme ich es. Kann ich mit Karte zahlen?",
+   "ar": "إذن سآخذه. هل يمكنني الدفع بالبطاقة؟",
+   "start": 327.16,
+   "end": 330.4
+  },
+  {
+   "n": 87,
+   "speaker": "Buchhändlerin",
+   "en": "Natürlich. Möchten Sie eine Tüte?",
+   "ar": "بالطبع. هل تريدين كيساً؟",
+   "start": 330.75,
+   "end": 333.75
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Nein danke, ich habe eine Tasche.",
+   "ar": "لا شكراً، معي حقيبة.",
+   "start": 334.1,
+   "end": 336.5
+  },
+  {
+   "n": 89,
+   "speaker": "Buchhändlerin",
+   "en": "Hier bitte. Schönen Tag noch!",
+   "ar": "تفضّلي. نهارك سعيد!",
+   "start": 336.85,
+   "end": 339.65
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Danke, Ihnen auch. Auf Wiedersehen.",
+   "ar": "شكراً، ولكم أيضاً. إلى اللقاء.",
+   "start": 340.0,
+   "end": 342.72
+  },
+  {
+   "n": 91,
+   "speaker": "Jonas",
+   "en": "Anna? Wo bist du?",
+   "ar": "آنا؟ أين أنت؟",
+   "start": 343.07,
+   "end": 345.19
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Ich bin in der Stadt. Ich habe das Buch gefunden!",
+   "ar": "أنا في وسط المدينة. لقد وجدت الكتاب!",
+   "start": 345.54,
+   "end": 349.14
+  },
+  {
+   "n": 93,
+   "speaker": "Jonas",
+   "en": "Super! Und wie war die Fahrt?",
+   "ar": "رائع! وكيف كانت الرحلة؟",
+   "start": 349.49,
+   "end": 352.09
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Gut. Ich musste einmal umsteigen.",
+   "ar": "جيدة. اضطررت لتغيير الخط مرة واحدة.",
+   "start": 352.44,
+   "end": 355.2
+  },
+  {
+   "n": 95,
+   "speaker": "Jonas",
+   "en": "Und wann kommst du zurück?",
+   "ar": "ومتى تعودين؟",
+   "start": 355.55,
+   "end": 357.71
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Um vier Uhr. Ich nehme die U2 zurück.",
+   "ar": "في الرابعة. سأستقلّ الخط «U2» في العودة.",
+   "start": 358.06,
+   "end": 361.62
+  },
+  {
+   "n": 97,
+   "speaker": "Jonas",
+   "en": "Willst du danach einen Kaffee?",
+   "ar": "هل تريدين قهوة بعد ذلك؟",
+   "start": 361.97,
+   "end": 364.01
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Gern. Am Café an der Station.",
+   "ar": "بكل سرور. في المقهى عند المحطة.",
+   "start": 364.36,
+   "end": 367.32
+  },
+  {
+   "n": 99,
+   "speaker": "Jonas",
+   "en": "Um halb fünf. Bis dann!",
+   "ar": "في الرابعة والنصف. إلى ذلك الحين!",
+   "start": 367.67,
+   "end": 369.95
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Bis dann!",
+   "ar": "إلى ذلك الحين!",
+   "start": 370.3,
+   "end": 371.54
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Hören wir die wichtigen Sätze noch einmal.",
+   "ar": "كان هذا الجزء الثالث. لنستمع مرة أخرى إلى الجمل المهمة.",
+   "start": 372.54,
+   "end": 376.98
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Haben Sie Bücher für Deutschlerner?",
+   "ar": "هل لديكم كتب لمتعلّمي الألمانية؟",
+   "start": 377.33,
+   "end": 379.97
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Ich suche ein Buch mit Übungen.",
+   "ar": "أبحث عن كتاب فيه تمارين.",
+   "start": 380.32,
+   "end": 383.16
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Kann ich mit Karte zahlen?",
+   "ar": "هل يمكنني الدفع بالبطاقة؟",
+   "start": 383.51,
+   "end": 385.43
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Ich habe das Buch gefunden!",
+   "ar": "لقد وجدت الكتاب!",
+   "start": 385.78,
+   "end": 387.98
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Ich musste einmal umsteigen.",
+   "ar": "اضطررت لتغيير الخط مرة واحدة.",
+   "start": 388.33,
+   "end": 390.49
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Um halb fünf. Bis dann!",
+   "ar": "في الرابعة والنصف. إلى ذلك الحين!",
+   "start": 390.84,
+   "end": 393.36
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "«können» und «müssen»: Kann ich mit Karte zahlen? Ich muss umsteigen.",
+   "ar": "«können» و«müssen»: هل يمكنني الدفع بالبطاقة؟ يجب أن أغيّر الخط.",
+   "start": 393.71,
+   "end": 399.99
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "«zurück»: Ich nehme die U2 zurück. Ich komme um vier zurück.",
+   "ar": "«zurück»: أستقلّ الخط «U2» في العودة. أعود في الرابعة.",
+   "start": 400.34,
+   "end": 406.1
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "«danach»: Danach trinken wir einen Kaffee.",
+   "ar": "«danach»: بعد ذلك نشرب قهوة.",
+   "start": 406.45,
+   "end": 409.85
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Jetzt die Übung. Zuerst zehn Wörter, dann vier Fragen, dann acht Sätze zum Nachsprechen.",
+   "ar": "الآن التدريب. أولاً عشر كلمات، ثم أربعة أسئلة، ثم ثماني جمل نكرّرها.",
+   "start": 410.85,
+   "end": 419.49
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Eins: die Fahrkarte. Ich kaufe eine Fahrkarte. Sprechen Sie nach: die Fahrkarte.",
+   "ar": "واحد: التذكرة. أشتري تذكرة. كرّروا: التذكرة.",
+   "start": 419.84,
+   "end": 428.88
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Zwei: die Linie. Die Linie U2 fährt in die Stadt. Sprechen Sie nach: die Linie.",
+   "ar": "اثنان: الخط. الخط «U2» يذهب إلى المدينة. كرّروا: الخط.",
+   "start": 429.23,
+   "end": 437.51
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Drei: der Bahnsteig. Der Bahnsteig ist unten. Sprechen Sie nach: der Bahnsteig.",
+   "ar": "ثلاثة: الرصيف. الرصيف في الأسفل. كرّروا: الرصيف.",
+   "start": 437.86,
+   "end": 446.06
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Vier: der Zug. Der Zug kommt in zwei Minuten. Sprechen Sie nach: der Zug.",
+   "ar": "أربعة: القطار. القطار يصل بعد دقيقتين. كرّروا: القطار.",
+   "start": 446.41,
+   "end": 455.05
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Fünf: der Ausgang. Der Ausgang ist neben der Treppe. Sprechen Sie nach: der Ausgang.",
+   "ar": "خمسة: المخرج. المخرج بجانب الدرج. كرّروا: المخرج.",
+   "start": 455.4,
+   "end": 464.12
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Sechs: die Richtung. Das ist die richtige Richtung. Sprechen Sie nach: die Richtung.",
+   "ar": "ستة: الاتجاه. هذا هو الاتجاه الصحيح. كرّروا: الاتجاه.",
+   "start": 464.47,
+   "end": 472.35
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Sieben: der Weg. Ich kenne den Weg. Sprechen Sie nach: der Weg.",
+   "ar": "سبعة: الطريق. أنا أعرف الطريق. كرّروا: الطريق.",
+   "start": 472.7,
+   "end": 480.14
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Acht: die Straße. Die Straße ist ruhig. Sprechen Sie nach: die Straße.",
+   "ar": "ثمانية: الشارع. الشارع هادئ. كرّروا: الشارع.",
+   "start": 480.49,
+   "end": 488.29
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Neun: die Ecke. Die Buchhandlung ist an der Ecke. Sprechen Sie nach: die Ecke.",
+   "ar": "تسعة: الزاوية. المكتبة عند الزاوية. كرّروا: الزاوية.",
+   "start": 488.64,
+   "end": 496.68
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Zehn: der Schalter. Die Fahrkarte gibt es am Schalter. Sprechen Sie nach: der Schalter.",
+   "ar": "عشرة: الشبّاك. التذكرة تُشترى من الشبّاك. كرّروا: الشبّاك.",
+   "start": 497.03,
+   "end": 505.39
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Gut. Jetzt vier Fragen. Ich höre die Frage, ich antworte laut, dann höre ich die Antwort. Sie haben vier Sekunden.",
+   "ar": "حسناً. الآن أربعة أسئلة. أسمع السؤال، وأجيب بصوت عالٍ، ثم أسمع الجواب. لديكم أربع ثوانٍ.",
+   "start": 506.39,
+   "end": 516.27
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Wie fährt Anna in die Stadt? Ihre Runde.",
+   "ar": "كيف تذهب آنا إلى المدينة؟ دوركم.",
+   "start": 516.62,
+   "end": 520.46
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Mit der U-Bahn.",
+   "ar": "بالمترو.",
+   "start": 526.14,
+   "end": 527.66
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Wie viel kostet die Fahrkarte hin und zurück? Ihre Runde.",
+   "ar": "كم سعر تذكرة الذهاب والعودة؟ دوركم.",
+   "start": 528.01,
+   "end": 532.45
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Sieben Euro.",
+   "ar": "سبعة يورو.",
+   "start": 538.13,
+   "end": 539.61
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Wo muss Anna umsteigen? Ihre Runde.",
+   "ar": "أين يجب أن تغيّر آنا الخط؟ دوركم.",
+   "start": 539.96,
+   "end": 544.12
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Am Rathaus.",
+   "ar": "عند البلدية.",
+   "start": 549.8,
+   "end": 551.32
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Was kauft Anna? Ihre Runde.",
+   "ar": "ماذا تشتري آنا؟ دوركم.",
+   "start": 551.67,
+   "end": 554.79
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Ein Buch mit Übungen.",
+   "ar": "كتاباً فيه تمارين.",
+   "start": 560.47,
+   "end": 562.63
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Hören wir die vier Antworten noch einmal, ohne Pause.",
+   "ar": "لنستمع مرة أخرى إلى الأجوبة الأربعة، دون توقّف.",
+   "start": 563.63,
+   "end": 567.91
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Mit der U-Bahn.",
+   "ar": "بالمترو.",
+   "start": 568.26,
+   "end": 569.9
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Sieben Euro.",
+   "ar": "سبعة يورو.",
+   "start": 570.25,
+   "end": 571.93
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Am Rathaus.",
+   "ar": "عند البلدية.",
+   "start": 572.28,
+   "end": 574.04
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Ein Buch mit Übungen.",
+   "ar": "كتاباً فيه تمارين.",
+   "start": 574.39,
+   "end": 576.91
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Jetzt ein kleines Gespräch am Schalter. Hören Sie, dann sprechen Sie jeden Satz nach.",
+   "ar": "الآن حوار صغير عند الشبّاك. استمعوا، ثم كرّروا كل جملة.",
+   "start": 577.91,
+   "end": 585.19
+  },
+  {
+   "n": 137,
+   "speaker": "Kassierer",
+   "en": "Guten Tag. Was möchten Sie?",
+   "ar": "نهاركم سعيد. ماذا تريدون؟",
+   "start": 585.54,
+   "end": 588.14
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Eine Fahrkarte in die Stadt, bitte.",
+   "ar": "تذكرة إلى وسط المدينة، من فضلك.",
+   "start": 588.49,
+   "end": 591.13
+  },
+  {
+   "n": 139,
+   "speaker": "Kassierer",
+   "en": "Einfach oder hin und zurück?",
+   "ar": "ذهاب فقط أم ذهاب وعودة؟",
+   "start": 591.48,
+   "end": 594.12
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Hin und zurück.",
+   "ar": "ذهاب وعودة.",
+   "start": 594.47,
+   "end": 596.67
+  },
+  {
+   "n": 141,
+   "speaker": "Kassierer",
+   "en": "Sieben Euro, bitte.",
+   "ar": "سبعة يورو، من فضلك.",
+   "start": 597.02,
+   "end": 598.78
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Welche Linie?",
+   "ar": "أي خط؟",
+   "start": 599.13,
+   "end": 600.93
+  },
+  {
+   "n": 143,
+   "speaker": "Kassierer",
+   "en": "Die U2, Bahnsteig zwei.",
+   "ar": "الخط «U2»، الرصيف الثاني.",
+   "start": 601.28,
+   "end": 604.4
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Danke schön!",
+   "ar": "شكراً جزيلاً!",
+   "start": 604.75,
+   "end": 606.19
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Noch einmal, etwas schneller.",
+   "ar": "مرة أخرى، أسرع قليلاً.",
+   "start": 607.19,
+   "end": 609.63
+  },
+  {
+   "n": 146,
+   "speaker": "Kassierer",
+   "en": "Guten Tag. Was möchten Sie?",
+   "ar": "نهاركم سعيد. ماذا تريدون؟",
+   "start": 609.98,
+   "end": 612.58
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Eine Fahrkarte in die Stadt, bitte.",
+   "ar": "تذكرة إلى وسط المدينة، من فضلك.",
+   "start": 612.93,
+   "end": 615.97
+  },
+  {
+   "n": 148,
+   "speaker": "Kassierer",
+   "en": "Einfach oder hin und zurück?",
+   "ar": "ذهاب فقط أم ذهاب وعودة؟",
+   "start": 616.32,
+   "end": 619.0
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Hin und zurück.",
+   "ar": "ذهاب وعودة.",
+   "start": 619.35,
+   "end": 621.47
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und die Antwort nach jeder Frage.",
+   "ar": "مراجعة سريعة. أربعة أسئلة عن القصة، والجواب بعد كل سؤال.",
+   "start": 622.47,
+   "end": 628.83
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Wo ist die U-Bahn-Station? Ihre Runde.",
+   "ar": "أين محطة المترو؟ دوركم.",
+   "start": 629.18,
+   "end": 632.82
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Gegenüber vom Café.",
+   "ar": "مقابل المقهى.",
+   "start": 638.5,
+   "end": 640.7
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Wie viele Stationen bis zum Rathaus? Ihre Runde.",
+   "ar": "كم محطة إلى البلدية؟ دوركم.",
+   "start": 641.05,
+   "end": 645.45
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Drei Stationen.",
+   "ar": "ثلاث محطات.",
+   "start": 651.13,
+   "end": 652.93
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Wo ist die Buchhandlung? Ihre Runde.",
+   "ar": "أين المكتبة؟ دوركم.",
+   "start": 653.28,
+   "end": 656.96
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "An der Ecke, neben der Apotheke.",
+   "ar": "عند الزاوية، بجانب الصيدلية.",
+   "start": 662.64,
+   "end": 665.6
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Wann treffen sich Anna und Jonas? Ihre Runde.",
+   "ar": "متى تلتقي آنا ويوناس؟ دوركم.",
+   "start": 665.95,
+   "end": 670.35
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Um halb fünf am Café.",
+   "ar": "في الرابعة والنصف عند المقهى.",
+   "start": 676.03,
+   "end": 678.31
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: nach dem Weg fragen. Hören Sie den Unterschied.",
+   "ar": "نقطة أخيرة: السؤال عن الطريق. استمعوا إلى الفرق.",
+   "start": 679.31,
+   "end": 685.03
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Wo ist der Bahnhof?",
+   "ar": "أين محطة القطار؟",
+   "start": 685.38,
+   "end": 687.38
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Wie komme ich zum Bahnhof?",
+   "ar": "كيف أصل إلى محطة القطار؟",
+   "start": 687.73,
+   "end": 690.09
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "«Wo ist …?» fragt nach dem Ort, «Wie komme ich …?» fragt nach dem Weg.",
+   "ar": "«Wo ist …?» تسأل عن المكان، و«Wie komme ich …?» تسأل عن الطريق.",
+   "start": 690.44,
+   "end": 697.12
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprechen Sie nach, ohne zu lesen.",
+   "ar": "ثماني جمل للنهاية. كرّروا بعدي، دون قراءة.",
+   "start": 698.12,
+   "end": 703.28
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Entschuldigung, wo ist die Station?",
+   "ar": "المعذرة، أين المحطة؟",
+   "start": 703.63,
+   "end": 706.51
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Ist es weit zu Fuß?",
+   "ar": "هل هي بعيدة سيراً على الأقدام؟",
+   "start": 706.86,
+   "end": 708.9
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Gehen Sie geradeaus, dann links.",
+   "ar": "امشوا إلى الأمام، ثم يساراً.",
+   "start": 709.25,
+   "end": 712.41
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Ich suche den Ausgang.",
+   "ar": "أبحث عن المخرج.",
+   "start": 712.76,
+   "end": 715.0
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Eine Fahrkarte in die Stadt, bitte.",
+   "ar": "تذكرة إلى وسط المدينة، من فضلك.",
+   "start": 715.35,
+   "end": 718.07
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Muss ich umsteigen?",
+   "ar": "هل يجب أن أغيّر الخط؟",
+   "start": 718.42,
+   "end": 720.18
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Wie viele Stationen sind es?",
+   "ar": "كم محطة؟",
+   "start": 720.53,
+   "end": 722.73
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Danke, Sie sind sehr freundlich.",
+   "ar": "شكراً، أنتم لطفاء جداً.",
+   "start": 723.08,
+   "end": 725.8
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze für die U-Bahn.",
+   "ar": "آخر تدريب: ست جمل للمترو.",
+   "start": 726.8,
+   "end": 730.44
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Eine Tageskarte, bitte.",
+   "ar": "تذكرة يوم، من فضلك.",
+   "start": 730.79,
+   "end": 733.19
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Auf welchem Bahnsteig fährt der Zug?",
+   "ar": "من أي رصيف يذهب القطار؟",
+   "start": 733.54,
+   "end": 736.14
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Wann kommt der nächste Zug?",
+   "ar": "متى يصل القطار القادم؟",
+   "start": 736.49,
+   "end": 738.77
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Vorsicht, die Türen schließen.",
+   "ar": "انتبهوا، الأبواب تُغلق.",
+   "start": 739.12,
+   "end": 741.68
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Ist das die richtige Richtung?",
+   "ar": "هل هذا هو الاتجاه الصحيح؟",
+   "start": 742.03,
+   "end": 744.11
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Danke, gute Fahrt!",
+   "ar": "شكراً، رحلة سعيدة!",
+   "start": 744.46,
+   "end": 746.58
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Jetzt ist Zeit für die Wiederholung. Zehn wichtige Sätze aus der Geschichte von heute.",
+   "ar": "الآن وقت المراجعة. عشر جمل أساسية من قصة اليوم.",
+   "start": 747.58,
+   "end": 753.62
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Ich sage jeden Satz zweimal. Beim zweiten Mal sprechen Sie mit.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية قولوها معي.",
+   "start": 753.97,
+   "end": 759.17
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Nummer eins. Wie komme ich zur U-Bahn?",
+   "ar": "رقم واحد. كيف أصل إلى المترو؟",
+   "start": 759.52,
+   "end": 763.88
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wie komme ich zur U-Bahn? Ihre Runde.",
+   "ar": "مرة أخرى: كيف أصل إلى المترو؟ دوركم.",
+   "start": 764.23,
+   "end": 769.11
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Gehen Sie geradeaus, dann rechts.",
+   "ar": "رقم اثنان. امشوا إلى الأمام، ثم يميناً.",
+   "start": 774.79,
+   "end": 779.43
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Noch einmal: Gehen Sie geradeaus, dann rechts. Ihre Runde.",
+   "ar": "مرة أخرى: امشوا إلى الأمام، ثم يميناً. دوركم.",
+   "start": 779.78,
+   "end": 786.3
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Nummer drei. Eine Fahrkarte in die Stadt, bitte.",
+   "ar": "رقم ثلاثة. تذكرة إلى وسط المدينة، من فضلك.",
+   "start": 791.98,
+   "end": 796.34
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Noch einmal: Eine Fahrkarte in die Stadt, bitte. Ihre Runde.",
+   "ar": "مرة أخرى: تذكرة إلى وسط المدينة، من فضلك. دوركم.",
+   "start": 796.69,
+   "end": 802.33
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Nummer vier. Hin und zurück, bitte.",
+   "ar": "رقم أربعة. ذهاب وعودة، من فضلك.",
+   "start": 808.01,
+   "end": 811.09
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Noch einmal: Hin und zurück, bitte. Ihre Runde.",
+   "ar": "مرة أخرى: ذهاب وعودة، من فضلك. دوركم.",
+   "start": 811.44,
+   "end": 815.8
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Welche Linie fährt in die Stadt?",
+   "ar": "رقم خمسة. أي خط يذهب إلى المدينة؟",
+   "start": 821.48,
+   "end": 825.88
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Noch einmal: Welche Linie fährt in die Stadt? Ihre Runde.",
+   "ar": "مرة أخرى: أي خط يذهب إلى المدينة؟ دوركم.",
+   "start": 826.23,
+   "end": 832.43
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Muss ich umsteigen?",
+   "ar": "رقم ستة. هل يجب أن أغيّر الخط؟",
+   "start": 838.11,
+   "end": 841.39
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Noch einmal: Muss ich umsteigen? Ihre Runde.",
+   "ar": "مرة أخرى: هل يجب أن أغيّر الخط؟ دوركم.",
+   "start": 841.74,
+   "end": 846.66
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Wie viele Stationen sind es?",
+   "ar": "رقم سبعة. كم محطة؟",
+   "start": 852.34,
+   "end": 856.02
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wie viele Stationen sind es? Ihre Runde.",
+   "ar": "مرة أخرى: كم محطة؟ دوركم.",
+   "start": 856.37,
+   "end": 861.77
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Nummer acht. Wo ist der Ausgang?",
+   "ar": "رقم ثمانية. أين المخرج؟",
+   "start": 867.45,
+   "end": 870.45
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wo ist der Ausgang? Ihre Runde.",
+   "ar": "مرة أخرى: أين المخرج؟ دوركم.",
+   "start": 870.8,
+   "end": 875.72
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ich suche eine Buchhandlung.",
+   "ar": "رقم تسعة. أبحث عن مكتبة.",
+   "start": 881.4,
+   "end": 885.48
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich suche eine Buchhandlung. Ihre Runde.",
+   "ar": "مرة أخرى: أبحث عن مكتبة. دوركم.",
+   "start": 885.83,
+   "end": 890.87
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Vielen Dank für Ihre Hilfe!",
+   "ar": "رقم عشرة. شكراً جزيلاً على مساعدتكم!",
+   "start": 896.55,
+   "end": 900.07
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Noch einmal: Vielen Dank für Ihre Hilfe! Ihre Runde.",
+   "ar": "مرة أخرى: شكراً جزيلاً على مساعدتكم! دوركم.",
+   "start": 900.42,
+   "end": 905.3
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Das sind Ihre Hausaufgaben für heute.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 906.3,
+   "end": 908.98
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: beschreiben Sie den Weg von Ihrem Haus zur nächsten Station.",
+   "ar": "الواجب الأول: صفوا الطريق من منزلكم إلى أقرب محطة.",
+   "start": 909.33,
+   "end": 915.29
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: kaufen Sie eine Fahrkarte und fragen Sie nach der Linie.",
+   "ar": "الواجب الثاني: اشتروا تذكرة واسألوا عن الخط.",
+   "start": 915.64,
+   "end": 921.8
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreiben Sie drei Sätze über eine Fahrt mit der U-Bahn.",
+   "ar": "الواجب الثالث: اكتبوا ثلاث جمل عن رحلة بالمترو.",
+   "start": 922.15,
+   "end": 927.67
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: üben Sie «links», «rechts» und «geradeaus».",
+   "ar": "الواجب الرابع: تدرّبوا على «links» و«rechts» و«geradeaus».",
+   "start": 928.02,
+   "end": 934.26
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Sprechen Sie Ihre Sätze heute dreimal laut. Laut ist das Geheimnis.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي هو السر.",
+   "start": 934.61,
+   "end": 940.53
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hören Sie die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة مرة أخرى غداً.",
+   "start": 940.88,
+   "end": 946.04
+  },
+  {
+   "n": 208,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge isst Anna bei Jonas und seiner Familie zu Mittag.",
+   "ar": "في الحلقة القادمة، تتناول آنا الغداء عند يوناس وعائلته.",
+   "start": 946.39,
+   "end": 951.79
+  },
+  {
+   "n": 209,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil Ihrer Reise mit Ihren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 952.14,
+   "end": 957.1
+  },
+  {
+   "n": 210,
+   "speaker": "Anna",
+   "en": "Sehen Sie Ihr Video jeden Tag, lernen Sie Ihre Sätze und hören Sie den Podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 957.45,
+   "end": 964.09
+  },
+  {
+   "n": 211,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werden Sie Deutsch sprechen.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 964.44,
+   "end": 969.04
+  },
+  {
+   "n": 212,
+   "speaker": "Anna",
+   "en": "Danke, dass Sie «Deutsch Einfach» gehört haben, Niveau A1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الأول.",
+   "start": 969.39,
+   "end": 974.43
+  },
+  {
+   "n": 213,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسامة، وإلى لقاء قريب.",
+   "start": 974.78,
+   "end": 978.54
+  },
+  {
+   "n": 214,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 978.89,
+   "end": 984.33
+  },
+  {
+   "n": 215,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 984.68,
+   "end": 988.8
+  },
+  {
+   "n": 216,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة على «دويتش أينفاخ».",
+   "start": 989.15,
+   "end": 992.67
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 216,
+  "ver": "a2981b0e",
+  "prefix": "de-a1-ep05"
+ }
+}
