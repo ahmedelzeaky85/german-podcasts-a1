@@ -1,0 +1,1560 @@
+{
+ "id": "de-a1-ep12",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 12,
+ "titleEn": "Meine Stadt",
+ "titleAr": "مدينتي",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 964.48,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep12/720.mp4",
+   "bytes": 22974853,
+   "producerVerified": false,
+   "sha256": "226964252bd965adc8c4bc430cef7a6781c9071f036cd44d7f1b6a8762baf32b"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep12/480.mp4",
+   "bytes": 15128035,
+   "producerVerified": false,
+   "sha256": "e8a4ef72a2a27252bbadeafcda3148629d9df3dbc83b6d58116b4ca9d9a00454"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep12/240.mp4",
+   "bytes": 12319072,
+   "producerVerified": false,
+   "sha256": "c109501855d6e37d0492df0e010336342abff22776a0d4fa6141a610a7f685f3"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep12/ep12.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen bei «Deutsch Einfach», Niveau A1, Folge zwölf.",
+   "ar": "أهلاً بكم في «دويتش أينفاخ»، المستوى المبتدئ الأول، الحلقة الثانية عشرة.",
+   "start": 0.0,
+   "end": 5.88
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Heute erzähle ich von meiner Stadt. Sie ist nicht groß, aber sie ist lebendig.",
+   "ar": "اليوم أحكي عن مدينتي. إنها ليست كبيرة، لكنها نابضة بالحياة.",
+   "start": 6.23,
+   "end": 12.03
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Wir benutzen einfache Wörter: die Straße, das Geschäft, der Platz, der Park und die Menschen.",
+   "ar": "سنستخدم كلمات بسيطة: الشارع، والمحل، والساحة، والحديقة، والناس.",
+   "start": 12.38,
+   "end": 22.5
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Hört zu und sprecht laut nach.",
+   "ar": "استمعوا وكرّروا بصوت عالٍ.",
+   "start": 22.85,
+   "end": 25.89
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Bist du bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 26.24,
+   "end": 28.84
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Meine Stadt liegt im Norden von Deutschland.",
+   "ar": "مدينتي تقع في شمال ألمانيا.",
+   "start": 29.84,
+   "end": 33.4
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Sie hat hunderttausend Menschen. Das ist nicht klein und nicht groß.",
+   "ar": "فيها مئة ألف إنسان. هذا ليس صغيراً وليس كبيراً.",
+   "start": 33.75,
+   "end": 39.11
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "In der Mitte ist ein großer Platz. Der Platz heißt Marktplatz.",
+   "ar": "في الوسط ساحة كبيرة. الساحة تُسمى ساحة السوق.",
+   "start": 39.46,
+   "end": 44.94
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Am Marktplatz ist das Rathaus. Es ist alt und braun.",
+   "ar": "في ساحة السوق دار البلدية. إنها قديمة وبنية.",
+   "start": 45.29,
+   "end": 50.25
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Vor dem Rathaus gibt es einen Brunnen.",
+   "ar": "أمام دار البلدية توجد نافورة.",
+   "start": 50.6,
+   "end": 53.92
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Die Menschen treffen sich am Brunnen. Sie trinken Kaffee und sprechen.",
+   "ar": "الناس يلتقون عند النافورة. يشربون القهوة ويتحدثون.",
+   "start": 54.27,
+   "end": 59.87
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Neben dem Platz ist die Hauptstraße.",
+   "ar": "بجانب الساحة الشارع الرئيسي.",
+   "start": 60.22,
+   "end": 63.42
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "In der Hauptstraße sind viele Geschäfte: eine Bäckerei, eine Apotheke und ein Supermarkt.",
+   "ar": "في الشارع الرئيسي محلات كثيرة: مخبز، وصيدلية، وسوق كبير.",
+   "start": 63.77,
+   "end": 71.73
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Es gibt auch ein kleines Café. Ich gehe oft dorthin.",
+   "ar": "هناك أيضاً مقهى صغير. أذهب إليه كثيراً.",
+   "start": 72.08,
+   "end": 76.48
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Im Café arbeite ich manchmal. Der Kaffee ist gut und nicht teuer.",
+   "ar": "في المقهى أعمل أحياناً. القهوة جيدة وغير غالية.",
+   "start": 76.83,
+   "end": 82.87
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Hinter der Hauptstraße ist ein Park.",
+   "ar": "خلف الشارع الرئيسي حديقة.",
+   "start": 83.22,
+   "end": 86.42
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Der Park ist groß und grün. Es gibt viele Bäume und Bänke.",
+   "ar": "الحديقة كبيرة وخضراء. فيها أشجار كثيرة ومقاعد.",
+   "start": 86.77,
+   "end": 92.01
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Am Sonntag gehen die Familien in den Park.",
+   "ar": "يوم الأحد تذهب العائلات إلى الحديقة.",
+   "start": 92.36,
+   "end": 96.12
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Die Kinder spielen, und die Eltern sitzen auf den Bänken.",
+   "ar": "الأطفال يلعبون، والآباء يجلسون على المقاعد.",
+   "start": 96.47,
+   "end": 100.95
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Ich gehe am Morgen in den Park. Dann ist es ruhig.",
+   "ar": "أذهب إلى الحديقة في الصباح. حينها تكون هادئة.",
+   "start": 101.3,
+   "end": 105.5
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Das ist meine Stadt. Jetzt wiederholen wir die Sätze.",
+   "ar": "هذه مدينتي. الآن نكرّر الجمل.",
+   "start": 105.85,
+   "end": 110.53
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Meine Stadt ist nicht groß.",
+   "ar": "مدينتي ليست كبيرة.",
+   "start": 110.88,
+   "end": 113.56
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "In der Mitte ist ein großer Platz.",
+   "ar": "في الوسط ساحة كبيرة.",
+   "start": 113.91,
+   "end": 116.79
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Am Marktplatz ist das Rathaus.",
+   "ar": "في ساحة السوق دار البلدية.",
+   "start": 117.14,
+   "end": 119.86
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Die Menschen treffen sich am Brunnen.",
+   "ar": "الناس يلتقون عند النافورة.",
+   "start": 120.21,
+   "end": 123.01
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "In der Hauptstraße sind viele Geschäfte.",
+   "ar": "في الشارع الرئيسي محلات كثيرة.",
+   "start": 123.36,
+   "end": 126.96
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Hinter der Hauptstraße ist ein Park.",
+   "ar": "خلف الشارع الرئيسي حديقة.",
+   "start": 127.31,
+   "end": 130.55
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Am Sonntag gehen die Familien in den Park.",
+   "ar": "يوم الأحد تذهب العائلات إلى الحديقة.",
+   "start": 130.9,
+   "end": 134.9
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Zweiter Teil: unterwegs in der Stadt.",
+   "ar": "الجزء الثاني: في الطريق داخل المدينة.",
+   "start": 135.9,
+   "end": 139.42
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Ich gehe meistens zu Fuß. Die Stadt ist nicht zu groß.",
+   "ar": "أمشي غالباً. المدينة ليست كبيرة جداً.",
+   "start": 139.77,
+   "end": 144.13
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Es gibt auch Busse. Der Bus Nummer drei fährt zum Bahnhof.",
+   "ar": "هناك أيضاً باصات. الباص رقم ثلاثة يذهب إلى محطة القطار.",
+   "start": 144.48,
+   "end": 149.24
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Eine Fahrkarte kostet zwei Euro. Mit dem Rad ist es gratis.",
+   "ar": "التذكرة تكلّف يوروين. بالدراجة مجاناً.",
+   "start": 149.59,
+   "end": 155.19
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Viele Menschen fahren hier Rad. Es gibt viele Radwege.",
+   "ar": "كثير من الناس يستخدمون الدراجة هنا. هناك مسارات كثيرة للدراجات.",
+   "start": 155.54,
+   "end": 160.06
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Der Bahnhof ist im Osten. Von dort fahren die Züge nach Berlin.",
+   "ar": "محطة القطار في الشرق. من هناك تذهب القطارات إلى برلين.",
+   "start": 160.41,
+   "end": 165.65
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Neben dem Bahnhof ist das Kino. Am Freitag gehen wir ins Kino.",
+   "ar": "بجانب المحطة السينما. يوم الجمعة نذهب إلى السينما.",
+   "start": 166.0,
+   "end": 172.04
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Die Bibliothek ist auch in der Nähe. Ich gehe jeden Donnerstag dorthin.",
+   "ar": "المكتبة قريبة أيضاً. أذهب إليها كل خميس.",
+   "start": 172.39,
+   "end": 177.75
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "In der Bibliothek lerne ich Deutsch. Es ist ruhig und warm.",
+   "ar": "في المكتبة أتعلّم الألمانية. إنها هادئة ودافئة.",
+   "start": 178.1,
+   "end": 182.82
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Am Abend sind die Straßen voll. Die Leute gehen nach Hause.",
+   "ar": "في المساء الشوارع ممتلئة. الناس يعودون إلى البيت.",
+   "start": 183.17,
+   "end": 188.21
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Die Lichter sind an, und die Geschäfte sind offen.",
+   "ar": "الأنوار مضاءة، والمحلات مفتوحة.",
+   "start": 188.56,
+   "end": 192.08
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Ich mag meine Stadt am Abend. Sie ist dann warm und freundlich.",
+   "ar": "أحب مدينتي في المساء. تكون حينها دافئة وودودة.",
+   "start": 192.43,
+   "end": 197.71
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Es gibt auch einen Wochenmarkt am Mittwoch. Er ist klein und ruhig.",
+   "ar": "هناك أيضاً سوق أسبوعي يوم الأربعاء. إنه صغير وهادئ.",
+   "start": 198.06,
+   "end": 203.62
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Der Fluss ist im Süden. Im Sommer sitzen die Leute am Wasser.",
+   "ar": "النهر في الجنوب. في الصيف يجلس الناس عند الماء.",
+   "start": 203.97,
+   "end": 209.73
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Über den Fluss geht eine alte Brücke aus Stein.",
+   "ar": "فوق النهر جسر قديم من الحجر.",
+   "start": 210.08,
+   "end": 214.36
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Auf der Brücke kann man die ganze Stadt sehen.",
+   "ar": "على الجسر يمكن رؤية المدينة كلها.",
+   "start": 214.71,
+   "end": 217.87
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Das Krankenhaus ist im Westen, neben der Schule.",
+   "ar": "المستشفى في الغرب، بجانب المدرسة.",
+   "start": 218.22,
+   "end": 222.06
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Die Schule ist neu und gelb. Zweihundert Kinder lernen dort.",
+   "ar": "المدرسة جديدة وصفراء. مئتا طفل يتعلّمون فيها.",
+   "start": 222.41,
+   "end": 228.21
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Und Sie? Wie ist Ihre Stadt? Ihre Runde.",
+   "ar": "وأنتم؟ كيف مدينتكم؟ دوركم.",
+   "start": 228.56,
+   "end": 232.44
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Sagen Sie laut: Meine Stadt ist groß.",
+   "ar": "قولوا بصوت عالٍ: مدينتي كبيرة.",
+   "start": 238.12,
+   "end": 241.92
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Noch einmal: Meine Stadt ist groß. Ihre Runde.",
+   "ar": "مرة أخرى: مدينتي كبيرة. دوركم.",
+   "start": 242.27,
+   "end": 247.87
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Sehr gut. Jetzt der dritte Teil.",
+   "ar": "جيد جداً. الآن الجزء الثالث.",
+   "start": 253.55,
+   "end": 256.43
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Ich gehe meistens zu Fuß.",
+   "ar": "أمشي غالباً.",
+   "start": 256.78,
+   "end": 259.1
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Der Bus Nummer drei fährt zum Bahnhof.",
+   "ar": "الباص رقم ثلاثة يذهب إلى محطة القطار.",
+   "start": 259.45,
+   "end": 263.05
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Es gibt viele Radwege.",
+   "ar": "هناك مسارات كثيرة للدراجات.",
+   "start": 263.4,
+   "end": 265.76
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Neben dem Bahnhof ist das Kino.",
+   "ar": "بجانب المحطة السينما.",
+   "start": 266.11,
+   "end": 269.31
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "In der Bibliothek lerne ich Deutsch.",
+   "ar": "في المكتبة أتعلّم الألمانية.",
+   "start": 269.66,
+   "end": 272.66
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Am Abend sind die Lichter an.",
+   "ar": "في المساء الأنوار مضاءة.",
+   "start": 273.01,
+   "end": 275.61
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Meine Stadt ist groß.",
+   "ar": "مدينتي كبيرة.",
+   "start": 275.96,
+   "end": 278.28
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Dritter Teil: was ich mag und was ich nicht mag.",
+   "ar": "الجزء الثالث: ما أحبه وما لا أحبه.",
+   "start": 279.28,
+   "end": 283.6
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Ich mag den Park am Morgen. Es ist ruhig, und die Vögel singen.",
+   "ar": "أحب الحديقة في الصباح. إنها هادئة، والطيور تغني.",
+   "start": 283.95,
+   "end": 289.11
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Ich mag das Café in der Hauptstraße. Der Kaffee ist sehr gut.",
+   "ar": "أحب المقهى في الشارع الرئيسي. القهوة جيدة جداً.",
+   "start": 289.46,
+   "end": 294.94
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Ich mag den Markt am Samstag. Es gibt Obst und Gemüse aus der Region.",
+   "ar": "أحب السوق يوم السبت. فيه فواكه وخضار من المنطقة.",
+   "start": 295.29,
+   "end": 301.13
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Ich mag die Menschen hier. Sie sind freundlich und geduldig.",
+   "ar": "أحب الناس هنا. إنهم ودودون وصبورون.",
+   "start": 301.48,
+   "end": 305.84
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Ich mag nicht den Verkehr. Am Morgen sind zu viele Autos.",
+   "ar": "لا أحب حركة المرور. في الصباح هناك سيارات كثيرة جداً.",
+   "start": 306.19,
+   "end": 311.19
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Ich mag auch nicht den Regen im November. Es ist dann dunkel und kalt.",
+   "ar": "ولا أحب المطر في نوفمبر. يكون الجو مظلماً وبارداً.",
+   "start": 311.54,
+   "end": 316.98
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Aber der Regen ist gut für den Park. Die Bäume brauchen Wasser.",
+   "ar": "لكن المطر جيد للحديقة. الأشجار تحتاج الماء.",
+   "start": 317.33,
+   "end": 321.97
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Im Sommer ist die Stadt schön. Die Leute sitzen draußen.",
+   "ar": "في الصيف المدينة جميلة. الناس يجلسون في الخارج.",
+   "start": 322.32,
+   "end": 327.4
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Im Winter ist es früh dunkel. Um vier Uhr ist es schon Nacht.",
+   "ar": "في الشتاء يُظلم الجو مبكراً. في الرابعة يكون الليل قد بدأ.",
+   "start": 327.75,
+   "end": 332.99
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Dann bleibe ich zu Hause und lese. Das ist auch schön.",
+   "ar": "حينها أبقى في البيت وأقرأ. هذا جميل أيضاً.",
+   "start": 333.34,
+   "end": 337.58
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Meine Stadt ist nicht perfekt. Aber ich wohne gern hier.",
+   "ar": "مدينتي ليست مثالية. لكنني أحب السكن هنا.",
+   "start": 337.93,
+   "end": 342.65
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Und Sie? Was mögen Sie in Ihrer Stadt? Ihre Runde.",
+   "ar": "وأنتم؟ ماذا تحبون في مدينتكم؟ دوركم.",
+   "start": 343.0,
+   "end": 347.36
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Sagen Sie: Ich mag den Park.",
+   "ar": "قولوا: أحب الحديقة.",
+   "start": 353.04,
+   "end": 356.12
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich mag den Park. Ihre Runde.",
+   "ar": "مرة أخرى: أحب الحديقة. دوركم.",
+   "start": 356.47,
+   "end": 361.35
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Sehr gut. Jetzt der vierte Teil.",
+   "ar": "جيد جداً. الآن الجزء الرابع.",
+   "start": 367.03,
+   "end": 370.23
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Ich mag den Park am Morgen.",
+   "ar": "أحب الحديقة في الصباح.",
+   "start": 370.58,
+   "end": 372.98
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Ich mag das Café in der Hauptstraße.",
+   "ar": "أحب المقهى في الشارع الرئيسي.",
+   "start": 373.33,
+   "end": 376.25
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Der Markt ist am Samstag.",
+   "ar": "السوق يوم السبت.",
+   "start": 376.6,
+   "end": 379.24
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Die Menschen hier sind freundlich.",
+   "ar": "الناس هنا ودودون.",
+   "start": 379.59,
+   "end": 382.15
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Ich mag den Verkehr nicht.",
+   "ar": "لا أحب حركة المرور.",
+   "start": 382.5,
+   "end": 384.82
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Im Sommer sitzen die Leute draußen.",
+   "ar": "في الصيف يجلس الناس في الخارج.",
+   "start": 385.17,
+   "end": 388.09
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Ich wohne gern hier.",
+   "ar": "أحب السكن هنا.",
+   "start": 388.44,
+   "end": 390.32
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Vierter Teil: mein Lieblingsort.",
+   "ar": "الجزء الرابع: مكاني المفضل.",
+   "start": 391.32,
+   "end": 394.36
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Mein Lieblingsort ist der Park hinter der Hauptstraße.",
+   "ar": "مكاني المفضل هو الحديقة خلف الشارع الرئيسي.",
+   "start": 394.71,
+   "end": 398.43
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Dort gibt es eine Bank unter einem großen Baum.",
+   "ar": "هناك مقعد تحت شجرة كبيرة.",
+   "start": 398.78,
+   "end": 402.78
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Am Morgen sitze ich dort und trinke Tee aus meiner Flasche.",
+   "ar": "في الصباح أجلس هناك وأشرب الشاي من قنينتي.",
+   "start": 403.13,
+   "end": 407.29
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Ich schaue den Menschen zu. Ein Mann läuft mit seinem Hund.",
+   "ar": "أراقب الناس. رجل يجري مع كلبه.",
+   "start": 407.64,
+   "end": 412.72
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Zwei Frauen sprechen laut und lachen.",
+   "ar": "امرأتان تتحدثان بصوت عالٍ وتضحكان.",
+   "start": 413.07,
+   "end": 416.63
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Ein Kind spielt mit einem Ball. Der Ball ist rot.",
+   "ar": "طفل يلعب بكرة. الكرة حمراء.",
+   "start": 416.98,
+   "end": 421.26
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Ich höre Musik und lerne zehn Wörter.",
+   "ar": "أسمع الموسيقى وأتعلّم عشر كلمات.",
+   "start": 421.61,
+   "end": 424.81
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Manchmal schreibe ich in mein Heft. Ich schreibe Sätze über die Stadt.",
+   "ar": "أحياناً أكتب في دفتري. أكتب جملاً عن المدينة.",
+   "start": 425.16,
+   "end": 430.88
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Der Park ist gratis. Das ist wichtig für mich.",
+   "ar": "الحديقة مجانية. هذا مهم لي.",
+   "start": 431.23,
+   "end": 434.75
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Jeder kann hier sitzen. Alt und jung, arm und reich.",
+   "ar": "كل واحد يستطيع الجلوس هنا. الكبير والصغير، والفقير والغني.",
+   "start": 435.1,
+   "end": 440.94
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "In meiner Stadt gibt es viele solche Orte. Man muss sie finden.",
+   "ar": "في مدينتي توجد أماكن كثيرة مثل هذه. يجب أن يجدها المرء.",
+   "start": 441.29,
+   "end": 446.01
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Jetzt fassen wir zusammen.",
+   "ar": "الآن نلخّص.",
+   "start": 446.36,
+   "end": 448.44
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Mein Lieblingsort ist der Park.",
+   "ar": "مكاني المفضل هو الحديقة.",
+   "start": 448.79,
+   "end": 451.43
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Ich sitze auf einer Bank unter einem Baum.",
+   "ar": "أجلس على مقعد تحت شجرة.",
+   "start": 451.78,
+   "end": 455.38
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Ich schaue den Menschen zu.",
+   "ar": "أراقب الناس.",
+   "start": 455.73,
+   "end": 458.29
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Ich höre Musik und lerne Wörter.",
+   "ar": "أسمع الموسيقى وأتعلّم كلمات.",
+   "start": 458.64,
+   "end": 461.8
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Der Park ist gratis.",
+   "ar": "الحديقة مجانية.",
+   "start": 462.15,
+   "end": 464.67
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Ein Samstag in meiner Stadt. Hören Sie zu.",
+   "ar": "يوم سبت في مدينتي. استمعوا.",
+   "start": 465.67,
+   "end": 469.95
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Am Morgen gehe ich zum Markt. Ich kaufe Brot, Käse und Tomaten.",
+   "ar": "في الصباح أذهب إلى السوق. أشتري خبزاً وجبناً وطماطم.",
+   "start": 470.3,
+   "end": 476.14
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Der Verkäufer kennt mich. Er sagt immer: Guten Morgen, Anna!",
+   "ar": "البائع يعرفني. يقول دائماً: صباح الخير يا آنا!",
+   "start": 476.49,
+   "end": 481.25
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Dann trinke ich einen Kaffee im Café. Ich lese die Zeitung.",
+   "ar": "ثم أشرب قهوة في المقهى. أقرأ الصحيفة.",
+   "start": 481.6,
+   "end": 486.8
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Am Mittag koche ich zu Hause. Ich koche Reis mit Gemüse.",
+   "ar": "في الظهر أطبخ في البيت. أطبخ أرزاً مع خضار.",
+   "start": 487.15,
+   "end": 493.11
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Am Nachmittag gehe ich in den Park. Ich sitze auf meiner Bank.",
+   "ar": "بعد الظهر أذهب إلى الحديقة. أجلس على مقعدي.",
+   "start": 493.46,
+   "end": 498.7
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Am Abend treffe ich Jonas. Wir gehen ins Kino.",
+   "ar": "في المساء ألتقي يوناس. نذهب إلى السينما.",
+   "start": 499.05,
+   "end": 502.73
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Der Film beginnt um acht Uhr. Er ist auf Deutsch.",
+   "ar": "الفيلم يبدأ في الثامنة. إنه بالألمانية.",
+   "start": 503.08,
+   "end": 507.56
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Ich verstehe nicht alles, aber ich verstehe viel.",
+   "ar": "لا أفهم كل شيء، لكنني أفهم كثيراً.",
+   "start": 507.91,
+   "end": 511.91
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Nach dem Kino gehen wir nach Hause. Die Straßen sind still.",
+   "ar": "بعد السينما نعود إلى البيت. الشوارع هادئة.",
+   "start": 512.26,
+   "end": 516.9
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Das war mein Samstag. Ein einfacher Tag in einer einfachen Stadt.",
+   "ar": "كان هذا سبتي. يوم بسيط في مدينة بسيطة.",
+   "start": 517.25,
+   "end": 522.33
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Am Morgen gehe ich zum Markt.",
+   "ar": "في الصباح أذهب إلى السوق.",
+   "start": 522.68,
+   "end": 525.36
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Ich trinke einen Kaffee im Café.",
+   "ar": "أشرب قهوة في المقهى.",
+   "start": 525.71,
+   "end": 528.71
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Am Nachmittag gehe ich in den Park.",
+   "ar": "بعد الظهر أذهب إلى الحديقة.",
+   "start": 529.06,
+   "end": 532.06
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Am Abend gehen wir ins Kino.",
+   "ar": "في المساء نذهب إلى السينما.",
+   "start": 532.41,
+   "end": 535.81
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Ich verstehe nicht alles, aber ich verstehe viel.",
+   "ar": "لا أفهم كل شيء، لكنني أفهم كثيراً.",
+   "start": 536.16,
+   "end": 539.92
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Noch etwas: meine Stadt im Winter.",
+   "ar": "وشيء آخر: مدينتي في الشتاء.",
+   "start": 540.92,
+   "end": 544.92
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Im Dezember ist es kalt. Manchmal schneit es.",
+   "ar": "في ديسمبر الجو بارد. أحياناً تثلج.",
+   "start": 545.27,
+   "end": 549.79
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Der Schnee liegt auf den Dächern und auf den Bäumen.",
+   "ar": "الثلج يغطي الأسطح والأشجار.",
+   "start": 550.14,
+   "end": 554.22
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Die Menschen tragen warme Mäntel und Mützen.",
+   "ar": "الناس يلبسون معاطف دافئة وقبعات.",
+   "start": 554.57,
+   "end": 558.33
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Auf dem Marktplatz gibt es einen Weihnachtsmarkt.",
+   "ar": "في ساحة السوق يوجد سوق عيد الميلاد.",
+   "start": 558.68,
+   "end": 562.44
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Es riecht nach Lebkuchen und heißem Tee.",
+   "ar": "الرائحة رائحة كعك العيد والشاي الساخن.",
+   "start": 562.79,
+   "end": 566.15
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Die Lichter sind bunt. Die Kinder sind glücklich.",
+   "ar": "الأنوار ملوّنة. الأطفال سعداء.",
+   "start": 566.5,
+   "end": 570.78
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Im Winter ist meine Stadt dunkel, aber warm.",
+   "ar": "في الشتاء مدينتي مظلمة، لكنها دافئة.",
+   "start": 571.13,
+   "end": 574.85
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Im Winter ist meine Stadt warm.",
+   "ar": "كرّروا: في الشتاء مدينتي دافئة.",
+   "start": 575.2,
+   "end": 579.8
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Nummer eins. Meine Stadt ist nicht groß, aber lebendig.",
+   "ar": "رقم واحد. مدينتي ليست كبيرة، لكنها نابضة بالحياة.",
+   "start": 580.15,
+   "end": 585.27
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Noch einmal: Meine Stadt ist nicht groß, aber lebendig. Ihre Runde.",
+   "ar": "مرة أخرى: مدينتي ليست كبيرة، لكنها نابضة بالحياة. دوركم.",
+   "start": 585.62,
+   "end": 593.14
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Nummer zwei. In der Mitte ist ein großer Platz.",
+   "ar": "رقم اثنان. في الوسط ساحة كبيرة.",
+   "start": 598.82,
+   "end": 603.38
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Noch einmal: In der Mitte ist ein großer Platz. Ihre Runde.",
+   "ar": "مرة أخرى: في الوسط ساحة كبيرة. دوركم.",
+   "start": 603.73,
+   "end": 609.81
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Nummer drei. In der Hauptstraße sind viele Geschäfte.",
+   "ar": "رقم ثلاثة. في الشارع الرئيسي محلات كثيرة.",
+   "start": 615.49,
+   "end": 620.41
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Noch einmal: In der Hauptstraße sind viele Geschäfte. Ihre Runde.",
+   "ar": "مرة أخرى: في الشارع الرئيسي محلات كثيرة. دوركم.",
+   "start": 620.76,
+   "end": 625.96
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Nummer vier. Hinter der Hauptstraße ist ein Park.",
+   "ar": "رقم أربعة. خلف الشارع الرئيسي حديقة.",
+   "start": 631.64,
+   "end": 636.68
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Noch einmal: Hinter der Hauptstraße ist ein Park. Ihre Runde.",
+   "ar": "مرة أخرى: خلف الشارع الرئيسي حديقة. دوركم.",
+   "start": 637.03,
+   "end": 643.19
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Ich gehe meistens zu Fuß.",
+   "ar": "رقم خمسة. أمشي غالباً.",
+   "start": 648.87,
+   "end": 652.95
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich gehe meistens zu Fuß. Ihre Runde.",
+   "ar": "مرة أخرى: أمشي غالباً. دوركم.",
+   "start": 653.3,
+   "end": 658.42
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Der Bus Nummer drei fährt zum Bahnhof.",
+   "ar": "رقم ستة. الباص رقم ثلاثة يذهب إلى محطة القطار.",
+   "start": 664.1,
+   "end": 669.02
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Noch einmal: Der Bus Nummer drei fährt zum Bahnhof. Ihre Runde.",
+   "ar": "مرة أخرى: الباص رقم ثلاثة يذهب إلى محطة القطار. دوركم.",
+   "start": 669.37,
+   "end": 675.57
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Nummer sieben. In der Bibliothek lerne ich Deutsch.",
+   "ar": "رقم سبعة. في المكتبة أتعلّم الألمانية.",
+   "start": 681.25,
+   "end": 685.49
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Noch einmal: In der Bibliothek lerne ich Deutsch. Ihre Runde.",
+   "ar": "مرة أخرى: في المكتبة أتعلّم الألمانية. دوركم.",
+   "start": 685.84,
+   "end": 692.0
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Nummer acht. Ich mag die Menschen hier. Sie sind freundlich.",
+   "ar": "رقم ثمانية. أحب الناس هنا. إنهم ودودون.",
+   "start": 697.68,
+   "end": 702.68
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich mag die Menschen hier. Sie sind freundlich. Ihre Runde.",
+   "ar": "مرة أخرى: أحب الناس هنا. إنهم ودودون. دوركم.",
+   "start": 703.03,
+   "end": 709.87
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Nummer neun. Mein Lieblingsort ist der Park.",
+   "ar": "رقم تسعة. مكاني المفضل هو الحديقة.",
+   "start": 715.55,
+   "end": 719.83
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Noch einmal: Mein Lieblingsort ist der Park. Ihre Runde.",
+   "ar": "مرة أخرى: مكاني المفضل هو الحديقة. دوركم.",
+   "start": 720.18,
+   "end": 726.1
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Ich wohne gern in meiner Stadt.",
+   "ar": "رقم عشرة. أحب السكن في مدينتي.",
+   "start": 731.78,
+   "end": 735.58
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich wohne gern in meiner Stadt. Ihre Runde.",
+   "ar": "مرة أخرى: أحب السكن في مدينتي. دوركم.",
+   "start": 735.93,
+   "end": 741.13
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Jetzt kommt die Praxis. Zuerst zehn Wörter, dann vier Fragen, dann acht Sätze zum Nachsprechen.",
+   "ar": "الآن يأتي التدريب. أولاً عشر كلمات، ثم أربعة أسئلة، ثم ثماني جمل للتكرار.",
+   "start": 742.13,
+   "end": 750.57
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "die Stadt. Meine Stadt ist nicht groß. Wiederholen Sie: die Stadt.",
+   "ar": "المدينة. مدينتي ليست كبيرة. كرّروا: «die Stadt».",
+   "start": 750.92,
+   "end": 757.68
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "die Straße. Die Hauptstraße ist lang. Wiederholen Sie: die Straße.",
+   "ar": "الشارع. الشارع الرئيسي طويل. كرّروا: «die Straße».",
+   "start": 758.03,
+   "end": 765.95
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "das Geschäft. Die Geschäfte sind offen. Wiederholen Sie: das Geschäft.",
+   "ar": "المحل. المحلات مفتوحة. كرّروا: «das Geschäft».",
+   "start": 766.3,
+   "end": 773.62
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "der Platz. In der Mitte ist ein Platz. Wiederholen Sie: der Platz.",
+   "ar": "الساحة. في الوسط ساحة. كرّروا: «der Platz».",
+   "start": 773.97,
+   "end": 780.85
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "der Park. Der Park ist grün. Wiederholen Sie: der Park.",
+   "ar": "الحديقة. الحديقة خضراء. كرّروا: «der Park».",
+   "start": 781.2,
+   "end": 787.8
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "der Brunnen. Der Brunnen ist vor dem Rathaus. Wiederholen Sie: der Brunnen.",
+   "ar": "النافورة. النافورة أمام دار البلدية. كرّروا: «der Brunnen».",
+   "start": 788.15,
+   "end": 796.03
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "der Bahnhof. Der Bahnhof ist im Osten. Wiederholen Sie: der Bahnhof.",
+   "ar": "محطة القطار. محطة القطار في الشرق. كرّروا: «der Bahnhof».",
+   "start": 796.38,
+   "end": 803.5
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "die Bibliothek. Ich gehe in die Bibliothek. Wiederholen Sie: die Bibliothek.",
+   "ar": "المكتبة. أذهب إلى المكتبة. كرّروا: «die Bibliothek».",
+   "start": 803.85,
+   "end": 812.13
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "die Menschen. Die Menschen sind freundlich. Wiederholen Sie: die Menschen.",
+   "ar": "الناس. الناس ودودون. كرّروا: «die Menschen».",
+   "start": 812.48,
+   "end": 819.4
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "zu Fuß. Ich gehe zu Fuß. Wiederholen Sie: zu Fuß.",
+   "ar": "سيراً على الأقدام. أمشي سيراً على الأقدام. كرّروا: «zu Fuß».",
+   "start": 819.75,
+   "end": 826.67
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Gut. Jetzt vier Fragen. Ich stelle die Frage, Sie antworten laut, dann hören Sie die Antwort.",
+   "ar": "جيد. الآن أربعة أسئلة. أطرح السؤال، تجيبون بصوت عالٍ، ثم تسمعون الجواب.",
+   "start": 827.67,
+   "end": 836.71
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Frage eins. Wo treffen sich die Menschen in der Stadt?",
+   "ar": "السؤال الأول. أين يلتقي الناس في المدينة؟",
+   "start": 837.06,
+   "end": 841.46
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Am Brunnen vor dem Rathaus.",
+   "ar": "عند النافورة أمام دار البلدية.",
+   "start": 841.81,
+   "end": 844.85
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Frage zwei. Was ist hinter der Hauptstraße?",
+   "ar": "السؤال الثاني. ماذا يوجد خلف الشارع الرئيسي؟",
+   "start": 845.2,
+   "end": 849.16
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Ein großer Park.",
+   "ar": "حديقة كبيرة.",
+   "start": 849.51,
+   "end": 851.31
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Frage drei. Wann ist der Markt?",
+   "ar": "السؤال الثالث. متى السوق؟",
+   "start": 851.66,
+   "end": 855.14
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Am Samstag.",
+   "ar": "يوم السبت.",
+   "start": 855.49,
+   "end": 857.45
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Frage vier. Was ist Annas Lieblingsort?",
+   "ar": "السؤال الرابع. ما مكان آنا المفضل؟",
+   "start": 857.8,
+   "end": 862.0
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Eine Bank im Park, unter einem Baum.",
+   "ar": "مقعد في الحديقة، تحت شجرة.",
+   "start": 862.35,
+   "end": 865.59
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Hören wir die vier Antworten noch einmal, ohne Pause.",
+   "ar": "لنسمع الأجوبة الأربعة مرة أخرى، دون توقف.",
+   "start": 865.94,
+   "end": 869.82
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprechen Sie nach, ohne zu lesen.",
+   "ar": "ثماني جمل للنهاية. كرّروا بعدي، دون قراءة.",
+   "start": 870.82,
+   "end": 875.78
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Meine Stadt liegt im Norden von Deutschland.",
+   "ar": "مدينتي تقع في شمال ألمانيا.",
+   "start": 876.13,
+   "end": 879.57
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "In der Mitte ist ein großer Platz.",
+   "ar": "في الوسط ساحة كبيرة.",
+   "start": 879.92,
+   "end": 882.8
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Die Menschen treffen sich am Brunnen.",
+   "ar": "الناس يلتقون عند النافورة.",
+   "start": 883.15,
+   "end": 885.95
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "In der Hauptstraße sind viele Geschäfte.",
+   "ar": "في الشارع الرئيسي محلات كثيرة.",
+   "start": 886.3,
+   "end": 889.3
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Der Park ist groß und grün.",
+   "ar": "الحديقة كبيرة وخضراء.",
+   "start": 889.65,
+   "end": 892.65
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Ich gehe meistens zu Fuß.",
+   "ar": "أمشي غالباً.",
+   "start": 893.0,
+   "end": 895.56
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Mein Lieblingsort ist der Park.",
+   "ar": "مكاني المفضل هو الحديقة.",
+   "start": 895.91,
+   "end": 898.59
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Ich wohne gern in meiner Stadt.",
+   "ar": "أحب السكن في مدينتي.",
+   "start": 898.94,
+   "end": 901.22
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Der Fluss ist im Süden.",
+   "ar": "النهر في الجنوب.",
+   "start": 901.57,
+   "end": 903.89
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Über den Fluss geht eine alte Brücke.",
+   "ar": "فوق النهر جسر قديم.",
+   "start": 904.24,
+   "end": 907.56
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Auf der Brücke kann man die Stadt sehen.",
+   "ar": "على الجسر يمكن رؤية المدينة.",
+   "start": 907.91,
+   "end": 910.79
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Das Krankenhaus ist im Westen.",
+   "ar": "المستشفى في الغرب.",
+   "start": 911.14,
+   "end": 913.5
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Am Mittag koche ich Reis mit Gemüse.",
+   "ar": "في الظهر أطبخ أرزاً مع خضار.",
+   "start": 913.85,
+   "end": 917.29
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Die Straßen sind am Abend still.",
+   "ar": "الشوارع هادئة في المساء.",
+   "start": 917.64,
+   "end": 920.52
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Ein einfacher Tag in einer einfachen Stadt.",
+   "ar": "يوم بسيط في مدينة بسيطة.",
+   "start": 920.87,
+   "end": 924.31
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Das sind Ihre Hausaufgaben für heute.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 925.31,
+   "end": 927.95
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: beschreiben Sie Ihre Stadt in fünf Sätzen.",
+   "ar": "الواجب الأول: صفوا مدينتكم في خمس جمل.",
+   "start": 928.3,
+   "end": 932.98
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: nennen Sie drei Geschäfte in Ihrer Straße.",
+   "ar": "الواجب الثاني: اذكروا ثلاثة محلات في شارعكم.",
+   "start": 933.33,
+   "end": 938.57
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: sagen Sie, was Sie in Ihrer Stadt mögen und was nicht.",
+   "ar": "الواجب الثالث: قولوا ما تحبونه في مدينتكم وما لا تحبونه.",
+   "start": 938.92,
+   "end": 944.6
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: beschreiben Sie Ihren Lieblingsort.",
+   "ar": "الواجب الرابع: صفوا مكانكم المفضل.",
+   "start": 944.95,
+   "end": 949.51
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge erzähle ich von meiner Arbeit.",
+   "ar": "في الحلقة القادمة أحكي عن عملي.",
+   "start": 949.86,
+   "end": 953.62
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Wir lernen, über die Arbeit zu sprechen: die Kollegen, die Aufgaben und die Pausen.",
+   "ar": "سنتعلّم الحديث عن العمل: الزملاء، والمهام، والاستراحات.",
+   "start": 953.97,
+   "end": 960.73
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة على «دويتش أينفاخ».",
+   "start": 961.08,
+   "end": 964.48
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 188,
+  "ver": "53f1db4b",
+  "prefix": "de-a1-ep12"
+ }
+}

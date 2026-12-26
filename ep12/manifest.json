@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep12",
+ "order": 12,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Meine Stadt",
+ "titleAr": "مدينتي",
+ "durationSeconds": 964.48,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22974853,
+   "sha256": "226964252bd965adc8c4bc430cef7a6781c9071f036cd44d7f1b6a8762baf32b"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15128035,
+   "sha256": "e8a4ef72a2a27252bbadeafcda3148629d9df3dbc83b6d58116b4ca9d9a00454"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12319072,
+   "sha256": "c109501855d6e37d0492df0e010336342abff22776a0d4fa6141a610a7f685f3"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 188,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep12/lines/",
+  "ext": "mp3",
+  "count": 188,
+  "ver": "53f1db4b",
+  "prefix": "de-a1-ep12"
+ },
+ "arVtt": "ep12.ar.vtt",
+ "arVttBytes": 18786,
+ "arVttSha256": "d16dafd9a8a92f8a3fc4f75036bfff736a6085e194c7ccc2c15e491615905fee",
+ "arabicLatinLines": []
+}
