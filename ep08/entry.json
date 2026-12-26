@@ -1,0 +1,1618 @@
+{
+ "id": "de-a1-ep08",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 8,
+ "titleEn": "Jonas hat Geburtstag",
+ "titleAr": "عيد ميلاد يوناس",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 796.14,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen bei «Deutsch Einfach», dem Podcast, der dir Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بكم في «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.24
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A1, Folge acht.",
+   "ar": "هذا المستوى المبتدئ الأول، الحلقة الثامنة.",
+   "start": 6.59,
+   "end": 10.63
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Heute hat Jonas Geburtstag. Anna backt einen Kuchen, kauft ein Geschenk und kommt zur Feier.",
+   "ar": "اليوم عيد ميلاد يوناس. تخبز آنا كعكة، وتشتري هدية، وتأتي إلى الحفلة.",
+   "start": 10.98,
+   "end": 19.82
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Höre das Gespräch, dann höre noch einmal und sprich laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 20.17,
+   "end": 25.01
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Wir benutzen einfache Wörter: der Geburtstag, das Geschenk, die Kerze, der Kuchen, einladen und feiern.",
+   "ar": "سنستخدم كلمات بسيطة: عيد الميلاد، والهدية، والشمعة، والكعكة، والدعوة، والاحتفال.",
+   "start": 25.36,
+   "end": 35.84
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Viele dieser Wörter kennst du schon aus deinen täglichen Videos.",
+   "ar": "أنتم تعرفون كثيراً من هذه الكلمات من خلال فيديوهاتكم اليومية.",
+   "start": 36.19,
+   "end": 40.43
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 40.78,
+   "end": 47.3
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn wichtige Sätze.",
+   "ar": "وفي النهاية نراجع معاً عشر جمل أساسية.",
+   "start": 47.65,
+   "end": 51.57
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Bist du bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 51.92,
+   "end": 54.36
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Jonas, ich habe eine Frage. Wann hast du Geburtstag?",
+   "ar": "يوناس، عندي سؤال. متى عيد ميلادك؟",
+   "start": 55.36,
+   "end": 59.68
+  },
+  {
+   "n": 11,
+   "speaker": "Jonas",
+   "en": "Am Samstag. Ich werde dreißig.",
+   "ar": "يوم السبت. سأصبح ثلاثين.",
+   "start": 60.03,
+   "end": 62.79
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Dreißig! Das ist ein großer Geburtstag.",
+   "ar": "ثلاثون! هذا عيد ميلاد كبير.",
+   "start": 63.14,
+   "end": 66.78
+  },
+  {
+   "n": 13,
+   "speaker": "Jonas",
+   "en": "Ja. Meine Mutter macht eine kleine Feier.",
+   "ar": "نعم. أمي تقيم حفلة صغيرة.",
+   "start": 67.13,
+   "end": 70.69
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Bin ich auch eingeladen?",
+   "ar": "هل أنا مدعوة أيضاً؟",
+   "start": 71.04,
+   "end": 73.0
+  },
+  {
+   "n": 15,
+   "speaker": "Jonas",
+   "en": "Natürlich! Du bist eingeladen.",
+   "ar": "بالطبع! أنت مدعوة.",
+   "start": 73.35,
+   "end": 76.15
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Danke. Was soll ich mitbringen?",
+   "ar": "شكراً. ماذا أحضر معي؟",
+   "start": 76.5,
+   "end": 79.02
+  },
+  {
+   "n": 17,
+   "speaker": "Jonas",
+   "en": "Nichts. Komm einfach.",
+   "ar": "لا شيء. تعالي فقط.",
+   "start": 79.37,
+   "end": 81.57
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Ich möchte aber einen Kuchen backen.",
+   "ar": "لكنني أريد أن أخبز كعكة.",
+   "start": 81.92,
+   "end": 84.6
+  },
+  {
+   "n": 19,
+   "speaker": "Jonas",
+   "en": "Einen Kuchen? Kannst du backen?",
+   "ar": "كعكة؟ هل تعرفين الخَبز؟",
+   "start": 84.95,
+   "end": 87.75
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Ja, ein bisschen. Meine Mutter backt auch immer.",
+   "ar": "نعم، قليلاً. أمي أيضاً تخبز دائماً.",
+   "start": 88.1,
+   "end": 91.26
+  },
+  {
+   "n": 21,
+   "speaker": "Jonas",
+   "en": "Sehr gut. Meine Mutter freut sich.",
+   "ar": "جيد جداً. أمي ستفرح.",
+   "start": 91.61,
+   "end": 94.73
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Und was wünschst du dir? Ich brauche ein Geschenk.",
+   "ar": "وماذا تتمنى؟ أحتاج هدية.",
+   "start": 95.08,
+   "end": 98.92
+  },
+  {
+   "n": 23,
+   "speaker": "Jonas",
+   "en": "Ich wünsche mir nichts Großes. Ein Buch vielleicht.",
+   "ar": "لا أتمنى شيئاً كبيراً. كتاب ربما.",
+   "start": 99.27,
+   "end": 103.11
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Ein Buch. Das ist einfach. Danke, Jonas.",
+   "ar": "كتاب. هذا سهل. شكراً يا يوناس.",
+   "start": 103.46,
+   "end": 107.54
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Teil eins. Anna fragt nach dem Geburtstag und plant Kuchen und Geschenk.",
+   "ar": "الجزء الأول. تسأل آنا عن عيد الميلاد وتخطّط للكعكة والهدية.",
+   "start": 108.54,
+   "end": 115.46
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Wann hast du Geburtstag?",
+   "ar": "متى عيد ميلادك؟",
+   "start": 115.81,
+   "end": 118.89
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Am Samstag. Ich werde dreißig.",
+   "ar": "يوم السبت. سأصبح ثلاثين.",
+   "start": 119.24,
+   "end": 122.28
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Bin ich auch eingeladen?",
+   "ar": "هل أنا مدعوة أيضاً؟",
+   "start": 122.63,
+   "end": 124.63
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Natürlich! Du bist eingeladen.",
+   "ar": "بالطبع! أنت مدعوة.",
+   "start": 124.98,
+   "end": 127.7
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Was soll ich mitbringen?",
+   "ar": "ماذا أحضر معي؟",
+   "start": 128.05,
+   "end": 129.69
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Ich möchte einen Kuchen backen.",
+   "ar": "أريد أن أخبز كعكة.",
+   "start": 130.04,
+   "end": 132.72
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Was wünschst du dir?",
+   "ar": "ماذا تتمنى؟",
+   "start": 133.07,
+   "end": 134.83
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "So, jetzt backe ich. Ich brauche Mehl, Eier, Zucker und Butter.",
+   "ar": "حسناً، الآن أخبز. أحتاج طحيناً وبيضاً وسكراً وزبدة.",
+   "start": 135.83,
+   "end": 142.71
+  },
+  {
+   "n": 34,
+   "speaker": "Lena",
+   "en": "Hallo Anna! Ich bin es, Lena. Was machst du?",
+   "ar": "مرحباً آنا! أنا لينا. ماذا تفعلين؟",
+   "start": 143.71,
+   "end": 148.39
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Ich backe einen Kuchen für Jonas. Er hat am Samstag Geburtstag.",
+   "ar": "أخبز كعكة ليوناس. عيد ميلاده يوم السبت.",
+   "start": 148.74,
+   "end": 153.46
+  },
+  {
+   "n": 36,
+   "speaker": "Lena",
+   "en": "Wie schön! Ich komme auch zur Feier.",
+   "ar": "كم هذا جميل! سآتي أيضاً إلى الحفلة.",
+   "start": 153.81,
+   "end": 157.13
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Super. Hilfst du mir? Ich habe nur zwei Eier.",
+   "ar": "رائع. هل تساعدينني؟ عندي بيضتان فقط.",
+   "start": 157.48,
+   "end": 160.72
+  },
+  {
+   "n": 38,
+   "speaker": "Lena",
+   "en": "Ich habe vier Eier. Ich bringe sie dir.",
+   "ar": "عندي أربع بيضات. سأحضرها لك.",
+   "start": 161.07,
+   "end": 164.99
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Danke! Und wie viel Zucker?",
+   "ar": "شكراً! وكم من السكر؟",
+   "start": 165.34,
+   "end": 167.74
+  },
+  {
+   "n": 40,
+   "speaker": "Lena",
+   "en": "Zweihundert Gramm. Nicht zu viel.",
+   "ar": "مئتا غرام. ليس كثيراً.",
+   "start": 168.09,
+   "end": 171.49
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Und wie lange bleibt der Kuchen im Ofen?",
+   "ar": "وكم تبقى الكعكة في الفرن؟",
+   "start": 171.84,
+   "end": 175.2
+  },
+  {
+   "n": 42,
+   "speaker": "Lena",
+   "en": "Vierzig Minuten. Bei hundertachtzig Grad.",
+   "ar": "أربعين دقيقة. على مئة وثمانين درجة.",
+   "start": 175.55,
+   "end": 179.11
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Gut. Danach kaufe ich noch ein Geschenk.",
+   "ar": "جيد. بعد ذلك سأشتري هدية أيضاً.",
+   "start": 179.46,
+   "end": 182.66
+  },
+  {
+   "n": 44,
+   "speaker": "Lena",
+   "en": "Was kaufst du?",
+   "ar": "ماذا ستشترين؟",
+   "start": 183.01,
+   "end": 184.61
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Ein Buch. Er wünscht sich ein Buch.",
+   "ar": "كتاباً. هو يتمنى كتاباً.",
+   "start": 184.96,
+   "end": 187.96
+  },
+  {
+   "n": 46,
+   "speaker": "Lena",
+   "en": "Ich kaufe eine Karte und Blumen.",
+   "ar": "أنا سأشتري بطاقة وزهوراً.",
+   "start": 188.31,
+   "end": 191.23
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Blumen sind immer gut. Und die Karte schreiben wir zusammen?",
+   "ar": "الزهور دائماً جيدة. والبطاقة نكتبها معاً؟",
+   "start": 191.58,
+   "end": 195.66
+  },
+  {
+   "n": 48,
+   "speaker": "Lena",
+   "en": "Ja, gern. Wir schreiben: Alles Gute zum Geburtstag!",
+   "ar": "نعم، بسرور. نكتب: أطيب التمنيات بعيد الميلاد!",
+   "start": 196.01,
+   "end": 200.57
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Teil zwei. Anna backt, und ihre Freundin Lena hilft ihr.",
+   "ar": "الجزء الثاني. تخبز آنا، وتساعدها صديقتها لينا.",
+   "start": 201.57,
+   "end": 207.29
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Ich backe einen Kuchen für Jonas.",
+   "ar": "أخبز كعكة ليوناس.",
+   "start": 207.64,
+   "end": 211.16
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Ich habe nur zwei Eier.",
+   "ar": "عندي بيضتان فقط.",
+   "start": 211.51,
+   "end": 213.79
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Wie lange bleibt der Kuchen im Ofen?",
+   "ar": "كم تبقى الكعكة في الفرن؟",
+   "start": 214.14,
+   "end": 216.98
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Vierzig Minuten bei hundertachtzig Grad.",
+   "ar": "أربعون دقيقة على مئة وثمانين درجة.",
+   "start": 217.33,
+   "end": 221.01
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Er wünscht sich ein Buch.",
+   "ar": "هو يتمنى كتاباً.",
+   "start": 221.36,
+   "end": 223.6
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Ich kaufe eine Karte und Blumen.",
+   "ar": "سأشتري بطاقة وزهوراً.",
+   "start": 223.95,
+   "end": 226.87
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Alles Gute zum Geburtstag!",
+   "ar": "أطيب التمنيات بعيد الميلاد!",
+   "start": 227.22,
+   "end": 229.9
+  },
+  {
+   "n": 57,
+   "speaker": "Mutter",
+   "en": "Anna! Schön, dass du kommst. Der Kuchen sieht wunderbar aus.",
+   "ar": "آنا! جميل أنك أتيت. الكعكة تبدو رائعة.",
+   "start": 230.9,
+   "end": 235.5
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Danke, Frau Weber. Wo soll ich ihn hinstellen?",
+   "ar": "شكراً يا سيدة فيبر. أين أضعها؟",
+   "start": 235.85,
+   "end": 239.61
+  },
+  {
+   "n": 59,
+   "speaker": "Mutter",
+   "en": "Auf den Tisch, bitte. Neben die Kerzen.",
+   "ar": "على الطاولة من فضلك. بجانب الشموع.",
+   "start": 239.96,
+   "end": 242.76
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Wie viele Kerzen brauchen wir?",
+   "ar": "كم شمعة نحتاج؟",
+   "start": 243.11,
+   "end": 245.35
+  },
+  {
+   "n": 61,
+   "speaker": "Mutter",
+   "en": "Drei Kerzen. Eine für jede zehn Jahre.",
+   "ar": "ثلاث شموع. واحدة لكل عشر سنوات.",
+   "start": 245.7,
+   "end": 249.78
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Das ist eine gute Idee.",
+   "ar": "هذه فكرة جيدة.",
+   "start": 250.13,
+   "end": 252.33
+  },
+  {
+   "n": 63,
+   "speaker": "Jonas",
+   "en": "Alle sind da! Danke, dass ihr gekommen seid.",
+   "ar": "الجميع هنا! شكراً لأنكم أتيتم.",
+   "start": 253.33,
+   "end": 256.81
+  },
+  {
+   "n": 64,
+   "speaker": "Lena",
+   "en": "Alles Gute zum Geburtstag, Jonas!",
+   "ar": "أطيب التمنيات بعيد ميلادك يا يوناس!",
+   "start": 257.16,
+   "end": 260.0
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Alles Gute! Hier ist dein Geschenk.",
+   "ar": "أطيب التمنيات! هذه هديتك.",
+   "start": 260.35,
+   "end": 263.23
+  },
+  {
+   "n": 66,
+   "speaker": "Jonas",
+   "en": "Danke, Anna. Darf ich es aufmachen?",
+   "ar": "شكراً يا آنا. هل أستطيع فتحها؟",
+   "start": 263.58,
+   "end": 266.82
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Ja, natürlich.",
+   "ar": "نعم، بالطبع.",
+   "start": 267.17,
+   "end": 269.09
+  },
+  {
+   "n": 68,
+   "speaker": "Jonas",
+   "en": "Ein Buch! Woher weißt du das?",
+   "ar": "كتاب! كيف عرفتِ؟",
+   "start": 269.44,
+   "end": 272.4
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Du hast es mir gesagt. Am Dienstag.",
+   "ar": "أنت أخبرتني. يوم الثلاثاء.",
+   "start": 272.75,
+   "end": 275.95
+  },
+  {
+   "n": 70,
+   "speaker": "Jonas",
+   "en": "Stimmt. Vielen Dank. Das ist ein schönes Geschenk.",
+   "ar": "صحيح. شكراً جزيلاً. هذه هدية جميلة.",
+   "start": 276.3,
+   "end": 280.58
+  },
+  {
+   "n": 71,
+   "speaker": "Mutter",
+   "en": "Jetzt essen wir Kuchen. Setzt euch alle.",
+   "ar": "الآن نأكل الكعكة. اجلسوا جميعاً.",
+   "start": 280.93,
+   "end": 284.53
+  },
+  {
+   "n": 72,
+   "speaker": "Lena",
+   "en": "Der Kuchen ist sehr lecker, Anna.",
+   "ar": "الكعكة لذيذة جداً يا آنا.",
+   "start": 284.88,
+   "end": 287.76
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Danke. Ohne Lenas Eier wäre er nichts.",
+   "ar": "شكراً. لولا بيض لينا ما كانت شيئاً.",
+   "start": 288.11,
+   "end": 292.27
+  },
+  {
+   "n": 74,
+   "speaker": "Jonas",
+   "en": "Ich bin sehr glücklich heute. Danke euch allen.",
+   "ar": "أنا سعيد جداً اليوم. شكراً لكم جميعاً.",
+   "start": 292.62,
+   "end": 296.26
+  },
+  {
+   "n": 75,
+   "speaker": "Mutter",
+   "en": "Und jetzt Musik! Wer möchte tanzen?",
+   "ar": "والآن الموسيقى! من يريد الرقص؟",
+   "start": 296.61,
+   "end": 299.93
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Teil drei. Die Feier beginnt, und Jonas öffnet sein Geschenk.",
+   "ar": "الجزء الثالث. تبدأ الحفلة، ويفتح يوناس هديته.",
+   "start": 300.93,
+   "end": 306.21
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Der Kuchen sieht wunderbar aus.",
+   "ar": "الكعكة تبدو رائعة.",
+   "start": 306.56,
+   "end": 309.24
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Wo soll ich ihn hinstellen?",
+   "ar": "أين أضعها؟",
+   "start": 309.59,
+   "end": 311.43
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr gekommen seid.",
+   "ar": "شكراً لأنكم أتيتم.",
+   "start": 311.78,
+   "end": 314.02
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Alles Gute zum Geburtstag!",
+   "ar": "أطيب التمنيات بعيد ميلادك!",
+   "start": 314.37,
+   "end": 316.93
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Darf ich es aufmachen?",
+   "ar": "هل أستطيع فتحها؟",
+   "start": 317.28,
+   "end": 319.04
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Das ist ein schönes Geschenk.",
+   "ar": "هذه هدية جميلة.",
+   "start": 319.39,
+   "end": 321.55
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Ich bin sehr glücklich heute.",
+   "ar": "أنا سعيد جداً اليوم.",
+   "start": 321.9,
+   "end": 324.34
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Jetzt üben wir die Wörter. Ich sage jedes Wort zweimal. Sprich nach.",
+   "ar": "الآن نتدرّب على الكلمات. أقول كل كلمة مرتين. كرّروا بعدي.",
+   "start": 325.34,
+   "end": 331.54
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "der Geburtstag",
+   "ar": "عيد الميلاد",
+   "start": 331.89,
+   "end": 333.73
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "der Geburtstag",
+   "ar": "عيد الميلاد",
+   "start": 334.08,
+   "end": 335.72
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "das Geschenk",
+   "ar": "الهدية",
+   "start": 336.07,
+   "end": 337.79
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "das Geschenk",
+   "ar": "الهدية",
+   "start": 338.14,
+   "end": 339.66
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "die Kerze",
+   "ar": "الشمعة",
+   "start": 340.01,
+   "end": 341.37
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "die Kerze",
+   "ar": "الشمعة",
+   "start": 341.72,
+   "end": 343.44
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "der Kuchen",
+   "ar": "الكعكة",
+   "start": 343.79,
+   "end": 345.31
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "der Kuchen",
+   "ar": "الكعكة",
+   "start": 345.66,
+   "end": 346.98
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "die Karte",
+   "ar": "البطاقة",
+   "start": 347.33,
+   "end": 348.85
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "die Karte",
+   "ar": "البطاقة",
+   "start": 349.2,
+   "end": 350.64
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "die Blume",
+   "ar": "الزهرة",
+   "start": 350.99,
+   "end": 352.59
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "die Blume",
+   "ar": "الزهرة",
+   "start": 352.94,
+   "end": 354.26
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "der Gast",
+   "ar": "الضيف",
+   "start": 354.61,
+   "end": 356.49
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "der Gast",
+   "ar": "الضيف",
+   "start": 356.84,
+   "end": 358.32
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "die Musik",
+   "ar": "الموسيقى",
+   "start": 358.67,
+   "end": 360.11
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "die Musik",
+   "ar": "الموسيقى",
+   "start": 360.46,
+   "end": 361.9
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "einladen",
+   "ar": "يدعو",
+   "start": 362.25,
+   "end": 363.81
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "einladen",
+   "ar": "يدعو",
+   "start": 364.16,
+   "end": 365.6
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "feiern",
+   "ar": "يحتفل",
+   "start": 365.95,
+   "end": 367.19
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "feiern",
+   "ar": "يحتفل",
+   "start": 367.54,
+   "end": 368.82
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Vier Fragen. Hören Sie die Frage und antworten Sie laut. Ihre Runde.",
+   "ar": "أربعة أسئلة. استمعوا إلى السؤال وأجيبوا بصوت عالٍ. دوركم.",
+   "start": 369.82,
+   "end": 376.06
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Wann hat Jonas Geburtstag?",
+   "ar": "متى عيد ميلاد يوناس؟",
+   "start": 381.74,
+   "end": 384.22
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Wie alt wird Jonas? Ihre Runde.",
+   "ar": "كم سيصبح عمر يوناس؟ دوركم.",
+   "start": 384.57,
+   "end": 387.69
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Was backt Anna?",
+   "ar": "ماذا تخبز آنا؟",
+   "start": 393.37,
+   "end": 395.29
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Was wünscht sich Jonas? Ihre Runde.",
+   "ar": "ماذا يتمنى يوناس؟ دوركم.",
+   "start": 395.64,
+   "end": 398.92
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Ein kleines Gespräch im Laden. Hören Sie zu und sprechen Sie dann die zweite Zeile.",
+   "ar": "حوار صغير في المتجر. استمعوا، ثم قولوا السطر الثاني.",
+   "start": 399.92,
+   "end": 406.28
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Guten Tag. Ich suche ein Geschenk.",
+   "ar": "نهارك سعيد. أبحث عن هدية.",
+   "start": 406.63,
+   "end": 409.59
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Für wen ist das Geschenk?",
+   "ar": "لمن الهدية؟",
+   "start": 409.94,
+   "end": 412.1
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Für einen Freund. Er hat Geburtstag.",
+   "ar": "لصديق. عيد ميلاده.",
+   "start": 412.45,
+   "end": 415.73
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Wie wäre es mit einem Buch?",
+   "ar": "ما رأيك بكتاب؟",
+   "start": 416.08,
+   "end": 418.2
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Ja, das ist gut. Danke!",
+   "ar": "نعم، هذا جيد. شكراً!",
+   "start": 418.55,
+   "end": 421.35
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Und noch ein kleines Gespräch, diesmal auf der Feier.",
+   "ar": "وحوار صغير آخر، هذه المرة في الحفلة.",
+   "start": 422.35,
+   "end": 426.47
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Alles Gute zum Geburtstag!",
+   "ar": "أطيب التمنيات بعيد ميلادك!",
+   "start": 426.82,
+   "end": 429.5
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Danke! Schön, dass du da bist.",
+   "ar": "شكراً! جميل أنك هنا.",
+   "start": 429.85,
+   "end": 432.53
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Hier ist ein kleines Geschenk.",
+   "ar": "هذه هدية صغيرة.",
+   "start": 432.88,
+   "end": 435.32
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Danke, das ist sehr nett.",
+   "ar": "شكراً، هذا لطف كبير.",
+   "start": 435.67,
+   "end": 437.83
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Viel Glück und Gesundheit!",
+   "ar": "حظاً سعيداً وصحة!",
+   "start": 438.18,
+   "end": 440.74
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Noch ein kleines Gespräch, diesmal im Supermarkt.",
+   "ar": "وحوار صغير آخر، هذه المرة في السوق.",
+   "start": 441.74,
+   "end": 445.58
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Entschuldigung, wo ist das Mehl?",
+   "ar": "المعذرة، أين الطحين؟",
+   "start": 445.93,
+   "end": 448.61
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Hinten links, neben dem Zucker.",
+   "ar": "في الخلف على اليسار، بجانب السكر.",
+   "start": 448.96,
+   "end": 451.6
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Und wie viel kostet die Butter?",
+   "ar": "وكم سعر الزبدة؟",
+   "start": 451.95,
+   "end": 454.11
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Zwei Euro fünfzig.",
+   "ar": "يوروان وخمسون سنتاً.",
+   "start": 454.46,
+   "end": 456.42
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Danke. Ich nehme sie.",
+   "ar": "شكراً. سآخذها.",
+   "start": 456.77,
+   "end": 458.89
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Sonst noch etwas?",
+   "ar": "أي شيء آخر؟",
+   "start": 459.24,
+   "end": 460.88
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Eine schnelle Wiederholung. Ich sage den Satz, Sie wiederholen ihn.",
+   "ar": "مراجعة سريعة. أقول الجملة، وتكرّرونها.",
+   "start": 461.88,
+   "end": 466.92
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Wann hast du Geburtstag?",
+   "ar": "متى عيد ميلادك؟",
+   "start": 467.27,
+   "end": 469.67
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Ich werde dreißig.",
+   "ar": "سأصبح ثلاثين.",
+   "start": 470.02,
+   "end": 471.74
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Bin ich auch eingeladen?",
+   "ar": "هل أنا مدعوة أيضاً؟",
+   "start": 472.09,
+   "end": 474.29
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Ich backe einen Kuchen. Ihre Runde.",
+   "ar": "أخبز كعكة. دوركم.",
+   "start": 474.64,
+   "end": 478.08
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Was wünschst du dir?",
+   "ar": "ماذا تتمنى؟",
+   "start": 483.76,
+   "end": 485.36
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Alles Gute zum Geburtstag!",
+   "ar": "أطيب التمنيات بعيد ميلادك!",
+   "start": 485.71,
+   "end": 488.51
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Darf ich es aufmachen?",
+   "ar": "هل أستطيع فتحها؟",
+   "start": 488.86,
+   "end": 490.78
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Ich bin sehr glücklich heute.",
+   "ar": "أنا سعيد جداً اليوم.",
+   "start": 491.13,
+   "end": 493.45
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: «werden» für das Alter. Hören Sie den Unterschied.",
+   "ar": "نقطة أخيرة: الفعل «werden» مع العمر. استمعوا إلى الفرق.",
+   "start": 494.45,
+   "end": 500.05
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Ich bin dreißig.",
+   "ar": "عمري ثلاثون.",
+   "start": 500.4,
+   "end": 502.0
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Ich werde dreißig.",
+   "ar": "سأصبح ثلاثين.",
+   "start": 502.35,
+   "end": 504.07
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "«Bin» ist heute. «Werde» ist morgen oder am Samstag.",
+   "ar": "«bin» لليوم، و«werde» للغد أو ليوم السبت.",
+   "start": 504.42,
+   "end": 509.5
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprechen Sie nach, ohne zu lesen.",
+   "ar": "ثماني جمل للنهاية. كرّروا بعدي، دون قراءة.",
+   "start": 510.5,
+   "end": 515.34
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Wann hast du Geburtstag?",
+   "ar": "متى عيد ميلادك؟",
+   "start": 515.69,
+   "end": 517.81
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Ich bin eingeladen.",
+   "ar": "أنا مدعو.",
+   "start": 518.16,
+   "end": 520.44
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Ich backe einen Kuchen.",
+   "ar": "أخبز كعكة.",
+   "start": 520.79,
+   "end": 523.23
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Was soll ich mitbringen?",
+   "ar": "ماذا أحضر معي؟",
+   "start": 523.58,
+   "end": 525.5
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "Hier ist dein Geschenk.",
+   "ar": "هذه هديتك.",
+   "start": 525.85,
+   "end": 527.61
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Darf ich es aufmachen?",
+   "ar": "هل أستطيع فتحها؟",
+   "start": 527.96,
+   "end": 529.84
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "Danke, dass ihr gekommen seid.",
+   "ar": "شكراً لأنكم أتيتم.",
+   "start": 530.19,
+   "end": 532.51
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Alles Gute für dich!",
+   "ar": "أطيب التمنيات لك!",
+   "start": 532.86,
+   "end": 534.58
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze für eine Feier.",
+   "ar": "آخر تدريب: ست جمل لحفلة.",
+   "start": 535.58,
+   "end": 539.42
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Herzlichen Glückwunsch!",
+   "ar": "تهانينا القلبية!",
+   "start": 539.77,
+   "end": 541.93
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "Viel Glück und Gesundheit!",
+   "ar": "حظاً سعيداً وصحة!",
+   "start": 542.28,
+   "end": 544.88
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Der Kuchen ist sehr lecker.",
+   "ar": "الكعكة لذيذة جداً.",
+   "start": 545.23,
+   "end": 547.71
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Setzt euch alle, bitte.",
+   "ar": "اجلسوا جميعاً، من فضلكم.",
+   "start": 548.06,
+   "end": 549.9
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Wer möchte noch ein Stück?",
+   "ar": "من يريد قطعة أخرى؟",
+   "start": 550.25,
+   "end": 552.45
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Danke für die Einladung!",
+   "ar": "شكراً على الدعوة!",
+   "start": 552.8,
+   "end": 554.92
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Herzlichen Glückwunsch!",
+   "ar": "تهانينا القلبية!",
+   "start": 555.27,
+   "end": 557.15
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Ich wünsche dir alles Gute.",
+   "ar": "أتمنى لك كل الخير.",
+   "start": 557.5,
+   "end": 559.74
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Der Kuchen ist sehr lecker.",
+   "ar": "الكعكة لذيذة جداً.",
+   "start": 560.09,
+   "end": 563.13
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Jetzt ist Zeit für die Wiederholung. Zehn wichtige Sätze aus der Geschichte von heute.",
+   "ar": "الآن وقت المراجعة. عشر جمل أساسية من قصة اليوم.",
+   "start": 564.13,
+   "end": 569.57
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Ich sage jeden Satz zweimal. Beim zweiten Mal sprechen Sie mit.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية قولوها معي.",
+   "start": 569.92,
+   "end": 575.48
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Nummer eins. Wann hast du Geburtstag?",
+   "ar": "رقم واحد. متى عيد ميلادك؟",
+   "start": 575.83,
+   "end": 579.23
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wann hast du Geburtstag? Ihre Runde.",
+   "ar": "مرة أخرى: متى عيد ميلادك؟ دوركم.",
+   "start": 579.58,
+   "end": 584.14
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Ich werde dreißig.",
+   "ar": "رقم اثنان. سأصبح ثلاثين.",
+   "start": 589.82,
+   "end": 593.14
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich werde dreißig. Ihre Runde.",
+   "ar": "مرة أخرى: سأصبح ثلاثين. دوركم.",
+   "start": 593.49,
+   "end": 598.97
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Nummer drei. Bin ich auch eingeladen?",
+   "ar": "رقم ثلاثة. هل أنا مدعوة أيضاً؟",
+   "start": 604.65,
+   "end": 608.01
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Noch einmal: Bin ich auch eingeladen? Ihre Runde.",
+   "ar": "مرة أخرى: هل أنا مدعوة أيضاً؟ دوركم.",
+   "start": 608.36,
+   "end": 613.04
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Nummer vier. Was soll ich mitbringen?",
+   "ar": "رقم أربعة. ماذا أحضر معي؟",
+   "start": 618.72,
+   "end": 621.88
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Noch einmal: Was soll ich mitbringen? Ihre Runde.",
+   "ar": "مرة أخرى: ماذا أحضر معي؟ دوركم.",
+   "start": 622.23,
+   "end": 626.91
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Ich backe einen Kuchen.",
+   "ar": "رقم خمسة. أخبز كعكة.",
+   "start": 632.59,
+   "end": 636.15
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich backe einen Kuchen. Ihre Runde.",
+   "ar": "مرة أخرى: أخبز كعكة. دوركم.",
+   "start": 636.5,
+   "end": 642.26
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Was wünschst du dir?",
+   "ar": "رقم ستة. ماذا تتمنى؟",
+   "start": 647.94,
+   "end": 651.38
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Noch einmal: Was wünschst du dir? Ihre Runde.",
+   "ar": "مرة أخرى: ماذا تتمنى؟ دوركم.",
+   "start": 651.73,
+   "end": 655.89
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Alles Gute zum Geburtstag!",
+   "ar": "رقم سبعة. أطيب التمنيات بعيد ميلادك!",
+   "start": 661.57,
+   "end": 665.89
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Noch einmal: Alles Gute zum Geburtstag! Ihre Runde.",
+   "ar": "مرة أخرى: أطيب التمنيات بعيد ميلادك! دوركم.",
+   "start": 666.24,
+   "end": 670.84
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Nummer acht. Hier ist dein Geschenk.",
+   "ar": "رقم ثمانية. هذه هديتك.",
+   "start": 676.52,
+   "end": 679.72
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Noch einmal: Hier ist dein Geschenk. Ihre Runde.",
+   "ar": "مرة أخرى: هذه هديتك. دوركم.",
+   "start": 680.07,
+   "end": 685.67
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Nummer neun. Darf ich es aufmachen?",
+   "ar": "رقم تسعة. هل أستطيع فتحها؟",
+   "start": 691.35,
+   "end": 694.35
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Noch einmal: Darf ich es aufmachen? Ihre Runde.",
+   "ar": "مرة أخرى: هل أستطيع فتحها؟ دوركم.",
+   "start": 694.7,
+   "end": 699.22
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Danke, dass ihr gekommen seid.",
+   "ar": "رقم عشرة. شكراً لأنكم أتيتم.",
+   "start": 704.9,
+   "end": 708.54
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Noch einmal: Danke, dass ihr gekommen seid. Ihre Runde.",
+   "ar": "مرة أخرى: شكراً لأنكم أتيتم. دوركم.",
+   "start": 708.89,
+   "end": 713.09
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Das sind Ihre Hausaufgaben für heute.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 714.09,
+   "end": 716.97
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: sagen Sie, wann Sie Geburtstag haben.",
+   "ar": "الواجب الأول: قولوا متى عيد ميلادكم.",
+   "start": 717.32,
+   "end": 721.8
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: schreiben Sie eine Karte für einen Freund.",
+   "ar": "الواجب الثاني: اكتبوا بطاقة لصديق.",
+   "start": 722.15,
+   "end": 727.15
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: laden Sie jemanden zu einer Feier ein.",
+   "ar": "الواجب الثالث: ادعوا شخصاً إلى حفلة.",
+   "start": 727.5,
+   "end": 732.58
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: üben Sie «Geburtstag», «Geschenk» und «Kuchen».",
+   "ar": "الواجب الرابع: تدرّبوا على «Geburtstag» و«Geschenk» و«Kuchen».",
+   "start": 732.93,
+   "end": 738.97
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Sprechen Sie Ihre Sätze heute dreimal laut. Laut ist das Geheimnis.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي هو السر.",
+   "start": 739.32,
+   "end": 745.04
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hören Sie die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة مرة أخرى غداً.",
+   "start": 745.39,
+   "end": 750.63
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge beginnt Anna einen Deutschkurs.",
+   "ar": "في الحلقة القادمة تبدأ آنا دورة لغة ألمانية.",
+   "start": 750.98,
+   "end": 754.74
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil Ihrer Reise mit Ihren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 755.09,
+   "end": 760.21
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Sehen Sie Ihr Video jeden Tag, lernen Sie Ihre Sätze und hören Sie den Podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 760.56,
+   "end": 767.32
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werden Sie Deutsch sprechen.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 767.67,
+   "end": 772.79
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Danke, dass Sie «Deutsch Einfach» gehört haben, Niveau A1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الأول.",
+   "start": 773.14,
+   "end": 778.34
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسامة، وإلى لقاء قريب.",
+   "start": 778.69,
+   "end": 782.57
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 782.92,
+   "end": 788.6
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 788.95,
+   "end": 792.47
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة على «دويتش أينفاخ».",
+   "start": 792.82,
+   "end": 796.14
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 198,
+  "ver": "fbf38832",
+  "prefix": "de-a1-ep08"
+ }
+}

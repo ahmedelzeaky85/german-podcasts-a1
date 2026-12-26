@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep08",
+ "order": 8,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Jonas hat Geburtstag",
+ "titleAr": "عيد ميلاد يوناس",
+ "durationSeconds": 796.14,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 16941761,
+   "sha256": "8566a1281b2693ca6521d7b5f88de2d95c4e3dfb97d6982fb83fcc7290379976"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 11870515,
+   "sha256": "2882292f26a22d297ed092848a7d60fe944dad4090321fbd440acabf92b22a93"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 9788074,
+   "sha256": "483bd9e73e3f5966ae2846495dbafb5128ac0310394e298bd1309687eb168cb1"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 198,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 198,
+  "ver": "fbf38832",
+  "prefix": "de-a1-ep08"
+ },
+ "arVtt": "ep08.ar.vtt",
+ "arVttBytes": 16515,
+ "arVttSha256": "45063efd79907833963cc137d71fe01f1f67cb147d638b1902549d773cfb5bca",
+ "arabicLatinLines": []
+}
