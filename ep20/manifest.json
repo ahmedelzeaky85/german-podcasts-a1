@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep20",
+ "order": 20,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Zwanzig Folgen, ein Jahr",
+ "titleAr": "عشرون حلقة، وسنة",
+ "durationSeconds": 888.15,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22051482,
+   "sha256": "67e1be98bbb2d1aad9aed650f9927e658372e257a3ca5a96780d2e58b69fe21b"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14681643,
+   "sha256": "8cbdbbbdbb6c042c8cd5c757098dea5d60dcb2b1531431cae2f95140f62897d9"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12052614,
+   "sha256": "ef0e63fe9b27cf5e24f7b8cc3e8337bdb169845d5ae60d4db78540f71b701107"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 186,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep20/lines/",
+  "ext": "mp3",
+  "count": 186,
+  "ver": "438346c9",
+  "prefix": "de-a1-ep20"
+ },
+ "arVtt": "ep20.ar.vtt",
+ "arVttBytes": 18420,
+ "arVttSha256": "d2478109a5f7f1745caf07391889c26a68243d6fde2e2023fa040651600015cd",
+ "arabicLatinLines": []
+}
