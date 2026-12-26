@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep13",
+ "order": 13,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Meine Arbeit",
+ "titleAr": "عملي",
+ "durationSeconds": 939.72,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22673144,
+   "sha256": "2447021a2f4233041b5b79e9d02c223b343f23aa55682b5bd71fc805e8491d51"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14859085,
+   "sha256": "1429dcaa2d13d2fc3476393b8bbe2e00880b3983d35dfe0779af062d0e377307"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12078702,
+   "sha256": "aab91679339e4c7be495ad9c9e4ab137f7c31f9512c5c24aa8444f1a970ba925"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 187,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 187,
+  "ver": "9a0cd0c2",
+  "prefix": "de-a1-ep13"
+ },
+ "arVtt": "ep13.ar.vtt",
+ "arVttBytes": 18659,
+ "arVttSha256": "b11528abfdaa90f0389ce35bda513f68864793c99ce37787c216e85eca9c740a",
+ "arabicLatinLines": []
+}

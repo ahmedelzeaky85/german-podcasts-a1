@@ -1,0 +1,1530 @@
+{
+ "id": "de-a1-ep13",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 13,
+ "titleEn": "Meine Arbeit",
+ "titleAr": "عملي",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 939.72,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen bei «Deutsch Einfach», Niveau A1, Folge dreizehn.",
+   "ar": "أهلاً بكم في «دويتش أينفاخ»، المستوى المبتدئ الأول، الحلقة الثالثة عشرة.",
+   "start": 0.0,
+   "end": 5.84
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Heute erzähle ich von meiner Arbeit. Ich arbeite in einem Büro in der Stadt.",
+   "ar": "اليوم أحكي عن عملي. أعمل في مكتب في المدينة.",
+   "start": 6.19,
+   "end": 11.95
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Wir benutzen einfache Wörter: das Büro, der Kollege, die Aufgabe, der Computer und die Pause.",
+   "ar": "سنستخدم كلمات بسيطة: المكتب، والزميل، والمهمة، والحاسوب، والاستراحة.",
+   "start": 12.3,
+   "end": 23.86
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Hört zu und sprecht laut nach.",
+   "ar": "استمعوا وكرّروا بصوت عالٍ.",
+   "start": 24.21,
+   "end": 26.97
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Bist du bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 27.32,
+   "end": 30.08
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Ich arbeite in einem Büro. Das Büro ist klein und hell.",
+   "ar": "أعمل في مكتب. المكتب صغير ومضيء.",
+   "start": 31.08,
+   "end": 36.96
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Es hat vier Tische und vier Computer.",
+   "ar": "فيه أربع طاولات وأربعة حواسيب.",
+   "start": 37.31,
+   "end": 40.79
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Mein Tisch ist am Fenster. Ich sehe die Straße und die Bäume.",
+   "ar": "طاولتي عند النافذة. أرى الشارع والأشجار.",
+   "start": 41.14,
+   "end": 46.34
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Auf meinem Tisch sind ein Computer, ein Telefon und ein Notizbuch.",
+   "ar": "على طاولتي حاسوب وهاتف ودفتر ملاحظات.",
+   "start": 46.69,
+   "end": 52.13
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Neben mir sitzt Frau Klein. Sie ist meine Kollegin.",
+   "ar": "بجانبي تجلس السيدة كلاين. إنها زميلتي.",
+   "start": 52.48,
+   "end": 57.0
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Frau Klein ist fünfzig Jahre alt. Sie arbeitet hier seit zwanzig Jahren.",
+   "ar": "السيدة كلاين عمرها خمسون سنة. تعمل هنا منذ عشرين سنة.",
+   "start": 57.35,
+   "end": 63.19
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Sie hilft mir oft. Sie erklärt die Wörter, die ich nicht kenne.",
+   "ar": "تساعدني كثيراً. تشرح الكلمات التي لا أعرفها.",
+   "start": 63.54,
+   "end": 68.02
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Mein Chef heißt Herr Braun. Er ist freundlich, aber er hat wenig Zeit.",
+   "ar": "مديري اسمه السيد براون. إنه ودود، لكن وقته قليل.",
+   "start": 68.37,
+   "end": 73.85
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Jeden Morgen sagt er: Guten Morgen! Wie geht es Ihnen?",
+   "ar": "كل صباح يقول: صباح الخير! كيف حالكم؟",
+   "start": 74.2,
+   "end": 79.16
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Dann geht er in sein Büro und schließt die Tür.",
+   "ar": "ثم يذهب إلى مكتبه ويغلق الباب.",
+   "start": 79.51,
+   "end": 83.19
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Meine Arbeit beginnt um acht Uhr und endet um vier Uhr.",
+   "ar": "عملي يبدأ في الثامنة وينتهي في الرابعة.",
+   "start": 83.54,
+   "end": 88.1
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Am Freitag arbeite ich nur bis zwei Uhr.",
+   "ar": "يوم الجمعة أعمل حتى الثانية فقط.",
+   "start": 88.45,
+   "end": 92.25
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Die Arbeit ist nicht schwer, aber sie ist viel.",
+   "ar": "العمل ليس صعباً، لكنه كثير.",
+   "start": 92.6,
+   "end": 96.36
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Ich mache viele Aufgaben am Tag. Manchmal zehn oder zwölf.",
+   "ar": "أنجز مهام كثيرة في اليوم. أحياناً عشراً أو اثنتي عشرة.",
+   "start": 96.71,
+   "end": 102.67
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Das ist mein Büro. Jetzt wiederholen wir die Sätze.",
+   "ar": "هذا هو مكتبي. الآن نكرّر الجمل.",
+   "start": 103.02,
+   "end": 108.3
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Ich arbeite in einem Büro.",
+   "ar": "أعمل في مكتب.",
+   "start": 108.65,
+   "end": 110.89
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Mein Tisch ist am Fenster.",
+   "ar": "طاولتي عند النافذة.",
+   "start": 111.24,
+   "end": 113.92
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Neben mir sitzt Frau Klein. Sie ist meine Kollegin.",
+   "ar": "بجانبي تجلس السيدة كلاين. إنها زميلتي.",
+   "start": 114.27,
+   "end": 119.11
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Mein Chef heißt Herr Braun.",
+   "ar": "مديري اسمه السيد براون.",
+   "start": 119.46,
+   "end": 122.14
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Meine Arbeit beginnt um acht Uhr.",
+   "ar": "عملي يبدأ في الثامنة.",
+   "start": 122.49,
+   "end": 125.45
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Am Freitag arbeite ich bis zwei Uhr.",
+   "ar": "يوم الجمعة أعمل حتى الثانية.",
+   "start": 125.8,
+   "end": 129.08
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Die Arbeit ist nicht schwer, aber sie ist viel.",
+   "ar": "العمل ليس صعباً، لكنه كثير.",
+   "start": 129.43,
+   "end": 133.51
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Zweiter Teil: meine Aufgaben.",
+   "ar": "الجزء الثاني: مهامي.",
+   "start": 134.51,
+   "end": 137.59
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Am Morgen lese ich zuerst meine E-Mails.",
+   "ar": "في الصباح أقرأ أولاً بريدي الإلكتروني.",
+   "start": 137.94,
+   "end": 141.38
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Heute sind es fünfzehn E-Mails. Das ist viel.",
+   "ar": "اليوم هناك خمسة عشر بريداً. هذا كثير.",
+   "start": 141.73,
+   "end": 145.73
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Ich antworte kurz und freundlich. Dann lösche ich die alten E-Mails.",
+   "ar": "أجيب باختصار وبلطف. ثم أحذف الرسائل القديمة.",
+   "start": 146.08,
+   "end": 151.28
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Danach schreibe ich Briefe. Die Briefe gehen an die Kunden.",
+   "ar": "بعد ذلك أكتب الرسائل. الرسائل تذهب إلى العملاء.",
+   "start": 151.63,
+   "end": 156.43
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Die Kunden sind Firmen in Deutschland und in Österreich.",
+   "ar": "العملاء شركات في ألمانيا والنمسا.",
+   "start": 156.78,
+   "end": 161.22
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Manchmal telefoniere ich. Ich sage: Guten Tag, hier ist Anna.",
+   "ar": "أحياناً أتحدث في الهاتف. أقول: نهاركم سعيد، أنا آنا.",
+   "start": 161.57,
+   "end": 167.41
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Am Anfang war das Telefon schwierig. Die Leute sprechen schnell.",
+   "ar": "في البداية كان الهاتف صعباً. الناس يتحدثون بسرعة.",
+   "start": 167.76,
+   "end": 172.88
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Ich sagte oft: Können Sie das bitte wiederholen?",
+   "ar": "كنت أقول كثيراً: هل يمكنكم تكرار ذلك من فضلكم؟",
+   "start": 173.23,
+   "end": 176.91
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Jetzt verstehe ich mehr. Ich sage nur noch selten: Wie bitte?",
+   "ar": "الآن أفهم أكثر. أصبحت أقول نادراً: ماذا؟",
+   "start": 177.26,
+   "end": 182.22
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Am Nachmittag habe ich eine Aufgabe mit Zahlen.",
+   "ar": "بعد الظهر عندي مهمة بالأرقام.",
+   "start": 182.57,
+   "end": 186.65
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Ich mache eine Tabelle am Computer. Die Tabelle hat viele Zeilen.",
+   "ar": "أُعدّ جدولاً على الحاسوب. الجدول فيه أسطر كثيرة.",
+   "start": 187.0,
+   "end": 192.44
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Zahlen sind einfacher als Wörter. Ich mag Zahlen.",
+   "ar": "الأرقام أسهل من الكلمات. أحب الأرقام.",
+   "start": 192.79,
+   "end": 196.99
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Und Sie? Was machen Sie bei der Arbeit? Ihre Runde.",
+   "ar": "وأنتم؟ ماذا تفعلون في العمل؟ دوركم.",
+   "start": 197.34,
+   "end": 201.06
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Sagen Sie: Ich arbeite am Computer.",
+   "ar": "قولوا: أعمل على الحاسوب.",
+   "start": 206.74,
+   "end": 210.66
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich arbeite am Computer. Ihre Runde.",
+   "ar": "مرة أخرى: أعمل على الحاسوب. دوركم.",
+   "start": 211.01,
+   "end": 216.69
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Sehr gut. Jetzt der dritte Teil.",
+   "ar": "جيد جداً. الآن الجزء الثالث.",
+   "start": 222.37,
+   "end": 225.29
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Am Morgen lese ich zuerst meine E-Mails.",
+   "ar": "في الصباح أقرأ أولاً بريدي الإلكتروني.",
+   "start": 225.64,
+   "end": 229.0
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Ich antworte kurz und freundlich.",
+   "ar": "أجيب باختصار وبلطف.",
+   "start": 229.35,
+   "end": 232.07
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Die Briefe gehen an die Kunden.",
+   "ar": "الرسائل تذهب إلى العملاء.",
+   "start": 232.42,
+   "end": 234.98
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Manchmal telefoniere ich.",
+   "ar": "أحياناً أتحدث في الهاتف.",
+   "start": 235.33,
+   "end": 237.85
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "Können Sie das bitte wiederholen?",
+   "ar": "هل يمكنكم تكرار ذلك من فضلكم؟",
+   "start": 238.2,
+   "end": 240.4
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Ich mache eine Tabelle am Computer.",
+   "ar": "أُعدّ جدولاً على الحاسوب.",
+   "start": 240.75,
+   "end": 243.75
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Ich arbeite am Computer.",
+   "ar": "أعمل على الحاسوب.",
+   "start": 244.1,
+   "end": 246.62
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Dritter Teil: die Pause.",
+   "ar": "الجزء الثالث: الاستراحة.",
+   "start": 247.62,
+   "end": 250.34
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Um zwölf Uhr machen wir Pause. Die Pause ist dreißig Minuten.",
+   "ar": "في الثانية عشرة نأخذ استراحة. الاستراحة ثلاثون دقيقة.",
+   "start": 250.69,
+   "end": 255.97
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Wir gehen in die Küche. Dort gibt es einen Tisch und eine Kaffeemaschine.",
+   "ar": "نذهب إلى المطبخ. هناك طاولة وآلة قهوة.",
+   "start": 256.32,
+   "end": 262.36
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Frau Klein trinkt Kaffee. Ich trinke Tee.",
+   "ar": "السيدة كلاين تشرب القهوة. وأنا أشرب الشاي.",
+   "start": 262.71,
+   "end": 266.51
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Wir essen Brot mit Käse oder einen Salat.",
+   "ar": "نأكل خبزاً مع جبن أو سلطة.",
+   "start": 266.86,
+   "end": 270.82
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "In der Pause sprechen wir nicht über die Arbeit. Wir sprechen über das Leben.",
+   "ar": "في الاستراحة لا نتحدث عن العمل. نتحدث عن الحياة.",
+   "start": 271.17,
+   "end": 276.65
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Frau Klein erzählt von ihren Kindern. Sie hat zwei Söhne.",
+   "ar": "السيدة كلاين تحكي عن أولادها. لديها ابنان.",
+   "start": 277.0,
+   "end": 281.64
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Ich erzähle von meinem Kurs und von meiner Familie.",
+   "ar": "أحكي عن درسي وعن عائلتي.",
+   "start": 281.99,
+   "end": 286.35
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Die Pause ist kurz, aber sie ist wichtig.",
+   "ar": "الاستراحة قصيرة، لكنها مهمة.",
+   "start": 286.7,
+   "end": 290.34
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Nach der Pause bin ich wieder wach. Der Tee hilft.",
+   "ar": "بعد الاستراحة أكون مستيقظة مرة أخرى. الشاي يساعد.",
+   "start": 290.69,
+   "end": 294.65
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Manchmal gehen wir in der Pause nach draußen. Wir stehen in der Sonne.",
+   "ar": "أحياناً نخرج في الاستراحة. نقف في الشمس.",
+   "start": 295.0,
+   "end": 300.76
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Im Winter bleiben wir drinnen. Es ist zu kalt.",
+   "ar": "في الشتاء نبقى في الداخل. الجو بارد جداً.",
+   "start": 301.11,
+   "end": 304.91
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Um halb eins gehen wir zurück an die Tische.",
+   "ar": "في الثانية عشرة والنصف نعود إلى الطاولات.",
+   "start": 305.26,
+   "end": 308.78
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Sehr gut. Jetzt der vierte Teil.",
+   "ar": "جيد جداً. الآن الجزء الرابع.",
+   "start": 309.13,
+   "end": 312.57
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Um zwölf Uhr machen wir Pause.",
+   "ar": "في الثانية عشرة نأخذ استراحة.",
+   "start": 312.92,
+   "end": 315.8
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Wir gehen in die Küche.",
+   "ar": "نذهب إلى المطبخ.",
+   "start": 316.15,
+   "end": 318.59
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Frau Klein trinkt Kaffee. Ich trinke Tee.",
+   "ar": "السيدة كلاين تشرب القهوة. وأنا أشرب الشاي.",
+   "start": 318.94,
+   "end": 322.94
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "In der Pause sprechen wir über das Leben.",
+   "ar": "في الاستراحة نتحدث عن الحياة.",
+   "start": 323.29,
+   "end": 326.77
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Die Pause ist kurz, aber wichtig.",
+   "ar": "الاستراحة قصيرة، لكنها مهمة.",
+   "start": 327.12,
+   "end": 330.24
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Nach der Pause bin ich wieder wach.",
+   "ar": "بعد الاستراحة أكون مستيقظة مرة أخرى.",
+   "start": 330.59,
+   "end": 333.19
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Um halb eins gehen wir zurück.",
+   "ar": "في الثانية عشرة والنصف نعود.",
+   "start": 333.54,
+   "end": 336.62
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Vierter Teil: was ich über die Arbeit gelernt habe.",
+   "ar": "الجزء الرابع: ما تعلّمته عن العمل.",
+   "start": 337.62,
+   "end": 341.5
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Am Anfang hatte ich Angst am Telefon. Jetzt habe ich keine Angst mehr.",
+   "ar": "في البداية كنت أخاف الهاتف. الآن لم أعد أخاف.",
+   "start": 341.85,
+   "end": 347.33
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Ich habe gelernt: Man muss nicht alles verstehen. Man muss fragen.",
+   "ar": "تعلّمت: لا يجب أن تفهم كل شيء. يجب أن تسأل.",
+   "start": 347.68,
+   "end": 352.4
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Ich habe auch gelernt: Fehler sind nicht schlimm. Fehler sind normal.",
+   "ar": "تعلّمت أيضاً: الأخطاء ليست سيئة. الأخطاء طبيعية.",
+   "start": 352.75,
+   "end": 357.95
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Ein Kollege hat mir gesagt: Du sprichst besser als letztes Jahr.",
+   "ar": "زميل قال لي: أنت تتحدثين أفضل من العام الماضي.",
+   "start": 358.3,
+   "end": 362.7
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Das hat mich sehr gefreut. Ich habe es zu Hause aufgeschrieben.",
+   "ar": "هذا أسعدني جداً. كتبته في البيت.",
+   "start": 363.05,
+   "end": 367.05
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Die Arbeit ist auch ein Sprachkurs. Ich lerne jeden Tag.",
+   "ar": "العمل أيضاً دورة لغة. أتعلّم كل يوم.",
+   "start": 367.4,
+   "end": 371.84
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Am Abend bin ich müde. Aber ich bin zufrieden.",
+   "ar": "في المساء أكون متعبة. لكنني راضية.",
+   "start": 372.19,
+   "end": 376.75
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Jetzt fassen wir zusammen.",
+   "ar": "الآن نلخّص.",
+   "start": 377.1,
+   "end": 379.14
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Ich arbeite in einem Büro in der Stadt.",
+   "ar": "أعمل في مكتب في المدينة.",
+   "start": 379.49,
+   "end": 382.97
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Mein Chef heißt Herr Braun.",
+   "ar": "مديري اسمه السيد براون.",
+   "start": 383.32,
+   "end": 386.28
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Am Morgen lese ich meine E-Mails.",
+   "ar": "في الصباح أقرأ بريدي الإلكتروني.",
+   "start": 386.63,
+   "end": 389.51
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Um zwölf Uhr machen wir Pause.",
+   "ar": "في الثانية عشرة نأخذ استراحة.",
+   "start": 389.86,
+   "end": 392.46
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Fehler sind nicht schlimm.",
+   "ar": "الأخطاء ليست سيئة.",
+   "start": 392.81,
+   "end": 394.89
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Noch etwas: ein schwieriger Tag im Büro.",
+   "ar": "وشيء آخر: يوم صعب في المكتب.",
+   "start": 395.89,
+   "end": 399.29
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Letzte Woche war ein schwieriger Tag. Der Computer war kaputt.",
+   "ar": "الأسبوع الماضي كان يوماً صعباً. الحاسوب كان معطلاً.",
+   "start": 399.64,
+   "end": 405.24
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Ich konnte nicht arbeiten. Alle Tabellen waren weg.",
+   "ar": "لم أستطع العمل. كل الجداول اختفت.",
+   "start": 405.59,
+   "end": 409.55
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Ich habe Herrn Braun gefragt: Was soll ich machen?",
+   "ar": "سألت السيد براون: ماذا أفعل؟",
+   "start": 409.9,
+   "end": 413.06
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Er hat gesagt: Ruhig bleiben. Wir rufen den Techniker.",
+   "ar": "قال: ابقوا هادئين. سنتصل بالفني.",
+   "start": 413.41,
+   "end": 417.41
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Der Techniker ist um zwei Uhr gekommen. Er war sehr nett.",
+   "ar": "جاء الفني في الثانية. كان لطيفاً جداً.",
+   "start": 417.76,
+   "end": 422.4
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Nach einer Stunde war alles wieder gut.",
+   "ar": "بعد ساعة كان كل شيء جيداً مرة أخرى.",
+   "start": 422.75,
+   "end": 426.15
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "An diesem Tag habe ich wenig gearbeitet. Aber ich habe viel gelernt.",
+   "ar": "في ذلك اليوم عملت قليلاً. لكنني تعلّمت كثيراً.",
+   "start": 426.5,
+   "end": 432.5
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Ich habe gelernt: Man muss ruhig bleiben. Dann kommt die Lösung.",
+   "ar": "تعلّمت: يجب أن يبقى المرء هادئاً. حينها يأتي الحل.",
+   "start": 432.85,
+   "end": 437.57
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Ruhig bleiben, dann kommt die Lösung.",
+   "ar": "كرّروا: ابقوا هادئين، حينها يأتي الحل.",
+   "start": 437.92,
+   "end": 443.36
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Der Computer war kaputt.",
+   "ar": "الحاسوب كان معطلاً.",
+   "start": 443.71,
+   "end": 445.99
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Was soll ich machen?",
+   "ar": "ماذا أفعل؟",
+   "start": 446.34,
+   "end": 448.02
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Ruhig bleiben. Wir rufen den Techniker.",
+   "ar": "ابقوا هادئين. سنتصل بالفني.",
+   "start": 448.37,
+   "end": 451.17
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Nach einer Stunde war alles wieder gut.",
+   "ar": "بعد ساعة كان كل شيء جيداً مرة أخرى.",
+   "start": 451.52,
+   "end": 454.84
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Man muss ruhig bleiben.",
+   "ar": "يجب أن يبقى المرء هادئاً.",
+   "start": 455.19,
+   "end": 457.47
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Und noch etwas: mein Traum für die Arbeit.",
+   "ar": "وشيء آخر: حلمي في العمل.",
+   "start": 458.47,
+   "end": 462.19
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "In zwei Jahren möchte ich besser Deutsch sprechen.",
+   "ar": "بعد سنتين أريد أن أتحدث الألمانية أفضل.",
+   "start": 462.54,
+   "end": 466.46
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Vielleicht möchte ich dann eine Ausbildung machen.",
+   "ar": "ربما أريد حينها أن أتعلّم مهنة.",
+   "start": 466.81,
+   "end": 470.05
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Ich möchte mit Menschen arbeiten, nicht nur mit Zahlen.",
+   "ar": "أريد العمل مع الناس، لا بالأرقام فقط.",
+   "start": 470.4,
+   "end": 474.4
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Mein Traum ist ein kleines Büro mit einem Fenster zum Park.",
+   "ar": "حلمي مكتب صغير بنافذة على الحديقة.",
+   "start": 474.75,
+   "end": 479.31
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Und ein Hund unter dem Tisch. Das wäre schön.",
+   "ar": "وكلب تحت الطاولة. سيكون ذلك جميلاً.",
+   "start": 479.66,
+   "end": 483.3
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Träume sind wichtig. Sie helfen uns am Morgen aufzustehen.",
+   "ar": "الأحلام مهمة. تساعدنا على النهوض في الصباح.",
+   "start": 483.65,
+   "end": 488.61
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Träume helfen uns am Morgen aufzustehen.",
+   "ar": "كرّروا: الأحلام تساعدنا على النهوض في الصباح.",
+   "start": 488.96,
+   "end": 494.4
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Und noch etwas: meine Kollegen.",
+   "ar": "وشيء آخر: زملائي.",
+   "start": 495.4,
+   "end": 498.36
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Im Büro arbeiten vier Personen: Frau Klein, Herr Yilmaz, Sofia und ich.",
+   "ar": "في المكتب يعمل أربعة أشخاص: السيدة كلاين، والسيد يلماز، وصوفيا، وأنا.",
+   "start": 498.71,
+   "end": 506.03
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Herr Yilmaz ist der Jüngste. Er ist fünfundzwanzig.",
+   "ar": "السيد يلماز هو الأصغر. عمره خمسة وعشرون.",
+   "start": 506.38,
+   "end": 510.46
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Er trinkt den ganzen Tag Kaffee. Vier oder fünf Tassen!",
+   "ar": "يشرب القهوة طوال اليوم. أربعة أو خمسة أكواب!",
+   "start": 510.81,
+   "end": 516.49
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Sofia ist neu hier, so wie ich. Wir lernen zusammen.",
+   "ar": "صوفيا جديدة هنا، مثلي. نتعلّم معاً.",
+   "start": 516.84,
+   "end": 521.92
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "In der Pause üben wir manchmal deutsche Wörter.",
+   "ar": "في الاستراحة نتدرّب أحياناً على كلمات ألمانية.",
+   "start": 522.27,
+   "end": 526.71
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Sofia sagt: Deutsch ist wie ein Spiel. Man muss jeden Tag spielen.",
+   "ar": "صوفيا تقول: الألمانية مثل اللعبة. يجب أن يلعب المرء كل يوم.",
+   "start": 527.06,
+   "end": 533.06
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Das stimmt. Ein bisschen jeden Tag ist besser als viel einmal.",
+   "ar": "هذا صحيح. قليلاً كل يوم أفضل من كثير مرة واحدة.",
+   "start": 533.41,
+   "end": 538.97
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Im Sommer machen wir ein Fest im Büro. Jeder kocht etwas.",
+   "ar": "في الصيف نقيم حفلاً في المكتب. كل واحد يطبخ شيئاً.",
+   "start": 539.32,
+   "end": 544.32
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Ich mache Reis mit Gemüse. Alle mögen es.",
+   "ar": "أُعدّ أرزاً مع خضار. الجميع يحبه.",
+   "start": 544.67,
+   "end": 548.87
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Im Büro arbeiten vier Personen.",
+   "ar": "في المكتب يعمل أربعة أشخاص.",
+   "start": 549.22,
+   "end": 552.34
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Sofia ist neu hier, so wie ich.",
+   "ar": "صوفيا جديدة هنا، مثلي.",
+   "start": 552.69,
+   "end": 555.53
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Wir lernen zusammen.",
+   "ar": "نتعلّم معاً.",
+   "start": 555.88,
+   "end": 557.72
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Ein bisschen jeden Tag ist besser als viel einmal.",
+   "ar": "قليلاً كل يوم أفضل من كثير مرة واحدة.",
+   "start": 558.07,
+   "end": 562.79
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Im Sommer machen wir ein Fest im Büro.",
+   "ar": "في الصيف نقيم حفلاً في المكتب.",
+   "start": 563.14,
+   "end": 566.54
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich arbeite in einem kleinen Büro.",
+   "ar": "رقم واحد. أعمل في مكتب صغير.",
+   "start": 566.89,
+   "end": 571.29
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich arbeite in einem kleinen Büro. Ihre Runde.",
+   "ar": "مرة أخرى: أعمل في مكتب صغير. دوركم.",
+   "start": 571.64,
+   "end": 577.96
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Mein Tisch ist am Fenster.",
+   "ar": "رقم اثنان. طاولتي عند النافذة.",
+   "start": 583.64,
+   "end": 587.4
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Noch einmal: Mein Tisch ist am Fenster. Ihre Runde.",
+   "ar": "مرة أخرى: طاولتي عند النافذة. دوركم.",
+   "start": 587.75,
+   "end": 592.23
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Nummer drei. Frau Klein ist meine Kollegin.",
+   "ar": "رقم ثلاثة. السيدة كلاين زميلتي.",
+   "start": 597.91,
+   "end": 602.43
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Noch einmal: Frau Klein ist meine Kollegin. Ihre Runde.",
+   "ar": "مرة أخرى: السيدة كلاين زميلتي. دوركم.",
+   "start": 602.78,
+   "end": 608.02
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Nummer vier. Mein Chef heißt Herr Braun.",
+   "ar": "رقم أربعة. مديري اسمه السيد براون.",
+   "start": 613.7,
+   "end": 617.62
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Noch einmal: Mein Chef heißt Herr Braun. Ihre Runde.",
+   "ar": "مرة أخرى: مديري اسمه السيد براون. دوركم.",
+   "start": 617.97,
+   "end": 623.01
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Meine Arbeit beginnt um acht Uhr.",
+   "ar": "رقم خمسة. عملي يبدأ في الثامنة.",
+   "start": 628.69,
+   "end": 633.01
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Noch einmal: Meine Arbeit beginnt um acht Uhr. Ihre Runde.",
+   "ar": "مرة أخرى: عملي يبدأ في الثامنة. دوركم.",
+   "start": 633.36,
+   "end": 639.08
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Am Morgen lese ich meine E-Mails.",
+   "ar": "رقم ستة. في الصباح أقرأ بريدي الإلكتروني.",
+   "start": 644.76,
+   "end": 648.88
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Noch einmal: Am Morgen lese ich meine E-Mails. Ihre Runde.",
+   "ar": "مرة أخرى: في الصباح أقرأ بريدي الإلكتروني. دوركم.",
+   "start": 649.23,
+   "end": 655.35
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Manchmal telefoniere ich mit Kunden.",
+   "ar": "رقم سبعة. أحياناً أتحدث مع العملاء في الهاتف.",
+   "start": 661.03,
+   "end": 665.79
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Noch einmal: Manchmal telefoniere ich mit Kunden. Ihre Runde.",
+   "ar": "مرة أخرى: أحياناً أتحدث مع العملاء في الهاتف. دوركم.",
+   "start": 666.14,
+   "end": 672.06
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Nummer acht. Um zwölf Uhr machen wir Pause.",
+   "ar": "رقم ثمانية. في الثانية عشرة نأخذ استراحة.",
+   "start": 677.74,
+   "end": 681.74
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Noch einmal: Um zwölf Uhr machen wir Pause. Ihre Runde.",
+   "ar": "مرة أخرى: في الثانية عشرة نأخذ استراحة. دوركم.",
+   "start": 682.09,
+   "end": 688.29
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Nummer neun. Fehler sind nicht schlimm.",
+   "ar": "رقم تسعة. الأخطاء ليست سيئة.",
+   "start": 693.97,
+   "end": 697.53
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Noch einmal: Fehler sind nicht schlimm. Ihre Runde.",
+   "ar": "مرة أخرى: الأخطاء ليست سيئة. دوركم.",
+   "start": 697.88,
+   "end": 702.64
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Am Abend bin ich müde, aber zufrieden.",
+   "ar": "رقم عشرة. في المساء أكون متعبة، لكنني راضية.",
+   "start": 708.32,
+   "end": 713.44
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Noch einmal: Am Abend bin ich müde, aber zufrieden. Ihre Runde.",
+   "ar": "مرة أخرى: في المساء أكون متعبة، لكنني راضية. دوركم.",
+   "start": 713.79,
+   "end": 720.59
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Jetzt kommt die Praxis. Zuerst zehn Wörter, dann vier Fragen, dann acht Sätze zum Nachsprechen.",
+   "ar": "الآن يأتي التدريب. أولاً عشر كلمات، ثم أربعة أسئلة، ثم ثماني جمل للتكرار.",
+   "start": 721.59,
+   "end": 729.15
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "das Büro. Das Büro ist klein und hell. Wiederholen Sie: das Büro.",
+   "ar": "المكتب. المكتب صغير ومضيء. كرّروا: «das Büro».",
+   "start": 729.5,
+   "end": 736.94
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "der Kollege. Mein Kollege hilft mir. Wiederholen Sie: der Kollege.",
+   "ar": "الزميل. زميلي يساعدني. كرّروا: «der Kollege».",
+   "start": 737.29,
+   "end": 743.77
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "der Chef. Mein Chef hat wenig Zeit. Wiederholen Sie: der Chef.",
+   "ar": "المدير. مديري وقته قليل. كرّروا: «der Chef».",
+   "start": 744.12,
+   "end": 750.92
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "die Aufgabe. Ich mache viele Aufgaben. Wiederholen Sie: die Aufgabe.",
+   "ar": "المهمة. أنجز مهام كثيرة. كرّروا: «die Aufgabe».",
+   "start": 751.27,
+   "end": 758.15
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "der Computer. Ich arbeite am Computer. Wiederholen Sie: der Computer.",
+   "ar": "الحاسوب. أعمل على الحاسوب. كرّروا: «der Computer».",
+   "start": 758.5,
+   "end": 766.58
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "die E-Mail. Ich lese meine E-Mails. Wiederholen Sie: die E-Mail.",
+   "ar": "البريد الإلكتروني. أقرأ بريدي الإلكتروني. كرّروا: «die E-Mail».",
+   "start": 766.93,
+   "end": 773.85
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "der Kunde. Die Kunden sind Firmen. Wiederholen Sie: der Kunde.",
+   "ar": "العميل. العملاء شركات. كرّروا: «der Kunde».",
+   "start": 774.2,
+   "end": 781.76
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "die Pause. Die Pause ist dreißig Minuten. Wiederholen Sie: die Pause.",
+   "ar": "الاستراحة. الاستراحة ثلاثون دقيقة. كرّروا: «die Pause».",
+   "start": 782.11,
+   "end": 789.51
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "die Tabelle. Die Tabelle hat viele Zeilen. Wiederholen Sie: die Tabelle.",
+   "ar": "الجدول. الجدول فيه أسطر كثيرة. كرّروا: «die Tabelle».",
+   "start": 789.86,
+   "end": 797.26
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "müde. Am Abend bin ich müde. Wiederholen Sie: müde.",
+   "ar": "متعب. في المساء أكون متعباً. كرّروا: «müde».",
+   "start": 797.61,
+   "end": 804.37
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Gut. Jetzt vier Fragen. Ich stelle die Frage, Sie antworten laut, dann hören Sie die Antwort.",
+   "ar": "جيد. الآن أربعة أسئلة. أطرح السؤال، تجيبون بصوت عالٍ، ثم تسمعون الجواب.",
+   "start": 805.37,
+   "end": 813.57
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Frage eins. Wo arbeitet Anna?",
+   "ar": "السؤال الأول. أين تعمل آنا؟",
+   "start": 813.92,
+   "end": 818.04
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "In einem kleinen Büro in der Stadt.",
+   "ar": "في مكتب صغير في المدينة.",
+   "start": 818.39,
+   "end": 821.67
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Frage zwei. Wann beginnt ihre Arbeit?",
+   "ar": "السؤال الثاني. متى يبدأ عملها؟",
+   "start": 822.02,
+   "end": 825.98
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Um acht Uhr.",
+   "ar": "في الثامنة.",
+   "start": 826.33,
+   "end": 828.25
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Frage drei. Was macht sie am Morgen zuerst?",
+   "ar": "السؤال الثالث. ماذا تفعل أولاً في الصباح؟",
+   "start": 828.6,
+   "end": 833.0
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Sie liest ihre E-Mails.",
+   "ar": "تقرأ بريدها الإلكتروني.",
+   "start": 833.35,
+   "end": 835.75
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Frage vier. Was trinkt Anna in der Pause?",
+   "ar": "السؤال الرابع. ماذا تشرب آنا في الاستراحة؟",
+   "start": 836.1,
+   "end": 841.06
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Tee. Frau Klein trinkt Kaffee.",
+   "ar": "شاياً. والسيدة كلاين تشرب القهوة.",
+   "start": 841.41,
+   "end": 844.93
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Hören wir die vier Antworten noch einmal, ohne Pause.",
+   "ar": "لنسمع الأجوبة الأربعة مرة أخرى، دون توقف.",
+   "start": 845.28,
+   "end": 849.68
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprechen Sie nach, ohne zu lesen.",
+   "ar": "ثماني جمل للنهاية. كرّروا بعدي، دون قراءة.",
+   "start": 850.68,
+   "end": 855.52
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Ich arbeite in einem Büro.",
+   "ar": "أعمل في مكتب.",
+   "start": 855.87,
+   "end": 858.35
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Mein Tisch ist am Fenster.",
+   "ar": "طاولتي عند النافذة.",
+   "start": 858.7,
+   "end": 861.18
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Meine Kollegin hilft mir oft.",
+   "ar": "زميلتي تساعدني كثيراً.",
+   "start": 861.53,
+   "end": 864.37
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Am Morgen lese ich meine E-Mails.",
+   "ar": "في الصباح أقرأ بريدي الإلكتروني.",
+   "start": 864.72,
+   "end": 867.52
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Manchmal telefoniere ich mit Kunden.",
+   "ar": "أحياناً أتحدث مع العملاء في الهاتف.",
+   "start": 867.87,
+   "end": 871.19
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Um zwölf Uhr machen wir Pause.",
+   "ar": "في الثانية عشرة نأخذ استراحة.",
+   "start": 871.54,
+   "end": 874.38
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Die Arbeit ist auch ein Sprachkurs.",
+   "ar": "العمل أيضاً دورة لغة.",
+   "start": 874.73,
+   "end": 877.65
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Am Abend bin ich müde, aber zufrieden.",
+   "ar": "في المساء أكون متعبة، لكنني راضية.",
+   "start": 878.0,
+   "end": 881.48
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Der Computer war kaputt.",
+   "ar": "الحاسوب كان معطلاً.",
+   "start": 881.83,
+   "end": 884.15
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Ruhig bleiben, dann kommt die Lösung.",
+   "ar": "ابقوا هادئين، حينها يأتي الحل.",
+   "start": 884.5,
+   "end": 887.58
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "In zwei Jahren spreche ich besser Deutsch.",
+   "ar": "بعد سنتين سأتحدث الألمانية أفضل.",
+   "start": 887.93,
+   "end": 891.17
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Ich möchte mit Menschen arbeiten.",
+   "ar": "أريد العمل مع الناس.",
+   "start": 891.52,
+   "end": 894.32
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Träume sind wichtig.",
+   "ar": "الأحلام مهمة.",
+   "start": 894.67,
+   "end": 896.83
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Das sind Ihre Hausaufgaben für heute.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 897.83,
+   "end": 900.83
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: beschreiben Sie Ihre Arbeit in fünf Sätzen.",
+   "ar": "الواجب الأول: صفوا عملكم في خمس جمل.",
+   "start": 901.18,
+   "end": 905.74
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: nennen Sie drei Aufgaben, die Sie am Tag machen.",
+   "ar": "الواجب الثاني: اذكروا ثلاث مهام تفعلونها في اليوم.",
+   "start": 906.09,
+   "end": 911.53
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: sagen Sie, wann Ihre Pause ist und was Sie trinken.",
+   "ar": "الواجب الثالث: قولوا متى استراحتكم وماذا تشربون.",
+   "start": 911.88,
+   "end": 918.44
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: üben Sie den Satz «Können Sie das bitte wiederholen?».",
+   "ar": "الواجب الرابع: تدرّبوا على جملة «Können Sie das bitte wiederholen?».",
+   "start": 918.79,
+   "end": 924.47
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge erzähle ich von meiner Familie.",
+   "ar": "في الحلقة القادمة أحكي عن عائلتي.",
+   "start": 924.82,
+   "end": 928.62
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Wir lernen, über die Familie zu sprechen: die Eltern, die Geschwister und die Kinder.",
+   "ar": "سنتعلّم الحديث عن العائلة: الوالدان، والأخوة، والأطفال.",
+   "start": 928.97,
+   "end": 936.05
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة على «دويتش أينفاخ».",
+   "start": 936.4,
+   "end": 939.72
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep13/lines/",
+  "ext": "mp3",
+  "count": 187,
+  "ver": "9a0cd0c2",
+  "prefix": "de-a1-ep13"
+ }
+}
