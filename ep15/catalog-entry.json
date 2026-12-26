@@ -1,0 +1,1504 @@
+{
+ "id": "de-a1-ep15",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 15,
+ "titleEn": "Einkaufen in der Stadt",
+ "titleAr": "التسوّق في المدينة",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 875.77,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep15/720.mp4",
+   "bytes": 21564844,
+   "producerVerified": false,
+   "sha256": "3b471f19ad71b8de35ba3717017605b57534f151a0f8161f592520e2647b5e85"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep15/480.mp4",
+   "bytes": 14349931,
+   "producerVerified": false,
+   "sha256": "c24f7d2392a88ec987244de583c0b14672b875fd1f3ecd7ceff6353a6b579b28"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep15/240.mp4",
+   "bytes": 11729240,
+   "producerVerified": false,
+   "sha256": "3904eaedd96fa553d03ac84cd59d4df53c71f22abf75f008ad67d9c1f313f35b"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep15/ep15.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen bei «Deutsch Einfach», Niveau A1, Folge fünfzehn.",
+   "ar": "أهلاً بكم في «دويتش أينفاخ»، المستوى المبتدئ الأول، الحلقة الخامسة عشرة.",
+   "start": 0.0,
+   "end": 5.8
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Heute gehe ich einkaufen. Ich brauche Kleidung, Essen und ein Geschenk.",
+   "ar": "اليوم أذهب للتسوّق. أحتاج ملابس وطعاماً وهدية.",
+   "start": 6.15,
+   "end": 12.63
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Wir benutzen einfache Wörter: die Größe, der Preis, die Kasse, die Tüte und das Sonderangebot.",
+   "ar": "سنستخدم كلمات بسيطة: المقاس، والسعر، والصندوق، والكيس، والعرض الخاص.",
+   "start": 12.98,
+   "end": 22.42
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Hört zu und sprecht laut nach.",
+   "ar": "استمعوا وكرّروا بصوت عالٍ.",
+   "start": 22.77,
+   "end": 25.65
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Bist du bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 26.0,
+   "end": 28.52
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Erster Teil: Kleidung.",
+   "ar": "الجزء الأول: الملابس.",
+   "start": 29.52,
+   "end": 32.12
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Ich brauche eine neue Jacke. Meine alte Jacke ist kaputt.",
+   "ar": "أحتاج سترة جديدة. سترتي القديمة تالفة.",
+   "start": 32.47,
+   "end": 37.23
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Ich gehe in ein kleines Geschäft in der Hauptstraße.",
+   "ar": "أذهب إلى متجر صغير في الشارع الرئيسي.",
+   "start": 37.58,
+   "end": 41.46
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Eine Verkäuferin kommt. Sie sagt: Guten Tag, kann ich helfen?",
+   "ar": "تأتي بائعة. تقول: نهارك سعيد، هل أستطيع المساعدة؟",
+   "start": 41.81,
+   "end": 46.85
+  },
+  {
+   "n": 10,
+   "speaker": "Anna",
+   "en": "Ich sage: Ja, ich suche eine Jacke. Für den Winter.",
+   "ar": "أقول: نعم، أبحث عن سترة. للشتاء.",
+   "start": 47.2,
+   "end": 52.16
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Sie fragt: Welche Größe haben Sie?",
+   "ar": "تسأل: ما مقاسك؟",
+   "start": 52.51,
+   "end": 55.83
+  },
+  {
+   "n": 12,
+   "speaker": "Anna",
+   "en": "Ich sage: Größe achtunddreißig, glaube ich.",
+   "ar": "أقول: المقاس ثمانية وثلاثون، أظن.",
+   "start": 56.18,
+   "end": 59.98
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Sie bringt zwei Jacken. Eine ist blau, eine ist schwarz.",
+   "ar": "تحضر سترتين. واحدة زرقاء، وواحدة سوداء.",
+   "start": 60.33,
+   "end": 65.93
+  },
+  {
+   "n": 14,
+   "speaker": "Anna",
+   "en": "Die blaue Jacke ist zu klein. Die schwarze Jacke passt gut.",
+   "ar": "السترة الزرقاء صغيرة جداً. السوداء مناسبة جيداً.",
+   "start": 66.28,
+   "end": 71.36
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Ich frage: Was kostet die schwarze Jacke?",
+   "ar": "أسأل: كم سعر السترة السوداء؟",
+   "start": 71.71,
+   "end": 75.51
+  },
+  {
+   "n": 16,
+   "speaker": "Anna",
+   "en": "Sie sagt: Neunzig Euro. Aber heute ist sie im Sonderangebot.",
+   "ar": "تقول: تسعون يورو. لكنها اليوم في عرض خاص.",
+   "start": 75.86,
+   "end": 81.46
+  },
+  {
+   "n": 17,
+   "speaker": "Anna",
+   "en": "Im Sonderangebot kostet sie nur sechzig Euro.",
+   "ar": "في العرض الخاص تكلّف ستين يورو فقط.",
+   "start": 81.81,
+   "end": 85.33
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Das ist gut. Ich nehme die Jacke.",
+   "ar": "هذا جيد. سآخذ السترة.",
+   "start": 85.68,
+   "end": 88.4
+  },
+  {
+   "n": 19,
+   "speaker": "Anna",
+   "en": "Ich bezahle an der Kasse. Die Verkäuferin gibt mir eine Tüte.",
+   "ar": "أدفع عند الصندوق. البائعة تعطيني كيساً.",
+   "start": 88.75,
+   "end": 94.07
+  },
+  {
+   "n": 20,
+   "speaker": "Anna",
+   "en": "Sie sagt: Danke und einen schönen Tag!",
+   "ar": "تقول: شكراً، ويوم سعيد!",
+   "start": 94.42,
+   "end": 97.86
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Jetzt wiederholen wir die Sätze.",
+   "ar": "الآن نكرّر الجمل.",
+   "start": 98.21,
+   "end": 100.53
+  },
+  {
+   "n": 22,
+   "speaker": "Anna",
+   "en": "Ich brauche eine neue Jacke.",
+   "ar": "أحتاج سترة جديدة.",
+   "start": 100.88,
+   "end": 103.0
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Kann ich helfen?",
+   "ar": "هل أستطيع المساعدة؟",
+   "start": 103.35,
+   "end": 104.75
+  },
+  {
+   "n": 24,
+   "speaker": "Anna",
+   "en": "Welche Größe haben Sie?",
+   "ar": "ما مقاسك؟",
+   "start": 105.1,
+   "end": 107.34
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Die Jacke passt gut.",
+   "ar": "السترة مناسبة جيداً.",
+   "start": 107.69,
+   "end": 109.53
+  },
+  {
+   "n": 26,
+   "speaker": "Anna",
+   "en": "Was kostet die Jacke?",
+   "ar": "كم سعر السترة؟",
+   "start": 109.88,
+   "end": 111.76
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Heute ist sie im Sonderangebot.",
+   "ar": "اليوم هي في عرض خاص.",
+   "start": 112.11,
+   "end": 114.51
+  },
+  {
+   "n": 28,
+   "speaker": "Anna",
+   "en": "Ich bezahle an der Kasse.",
+   "ar": "أدفع عند الصندوق.",
+   "start": 114.86,
+   "end": 117.02
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Zweiter Teil: im Supermarkt.",
+   "ar": "الجزء الثاني: في السوق الكبير.",
+   "start": 118.02,
+   "end": 120.86
+  },
+  {
+   "n": 30,
+   "speaker": "Anna",
+   "en": "Danach gehe ich in den Supermarkt. Ich brauche Essen für die Woche.",
+   "ar": "بعد ذلك أذهب إلى السوق الكبير. أحتاج طعاماً للأسبوع.",
+   "start": 121.21,
+   "end": 125.85
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Ich nehme einen Einkaufswagen und gehe langsam durch die Reihen.",
+   "ar": "آخذ عربة تسوّق وأمرّ ببطء بين الرفوف.",
+   "start": 126.2,
+   "end": 130.84
+  },
+  {
+   "n": 32,
+   "speaker": "Anna",
+   "en": "Zuerst Brot und Milch. Dann Käse, Eier und Butter.",
+   "ar": "أولاً الخبز والحليب. ثم الجبن والبيض والزبدة.",
+   "start": 131.19,
+   "end": 137.39
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Ich kaufe auch Reis, Tomaten, Zwiebeln und Kartoffeln.",
+   "ar": "أشتري أيضاً أرزاً وطماطم وبصلاً وبطاطس.",
+   "start": 137.74,
+   "end": 143.34
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Obst ist heute billig. Ich nehme Äpfel und Bananen.",
+   "ar": "الفواكه اليوم رخيصة. آخذ تفاحاً وموزاً.",
+   "start": 143.69,
+   "end": 148.01
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Ich schaue auf die Preise. Alles ist ein bisschen teurer geworden.",
+   "ar": "أنظر إلى الأسعار. كل شيء أصبح أغلى قليلاً.",
+   "start": 148.36,
+   "end": 153.48
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Die Milch kostet eins zwanzig. Das Brot kostet zwei Euro.",
+   "ar": "الحليب يكلّف يورو وعشرين. الخبز يكلّف يوروين.",
+   "start": 153.83,
+   "end": 159.23
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "An der Kasse ist eine lange Schlange. Ich warte zehn Minuten.",
+   "ar": "عند الصندوق طابور طويل. أنتظر عشر دقائق.",
+   "start": 159.58,
+   "end": 164.58
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Die Frau vor mir hat einen vollen Wagen. Sie kauft für eine Familie.",
+   "ar": "المرأة أمامي عربتها ممتلئة. تشتري لعائلة.",
+   "start": 164.93,
+   "end": 170.05
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Dann bin ich dran. Ich lege alles auf das Band.",
+   "ar": "ثم يأتي دوري. أضع كل شيء على الحزام.",
+   "start": 170.4,
+   "end": 174.6
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Die Kassiererin fragt: Haben Sie eine Karte?",
+   "ar": "تسأل أمينة الصندوق: هل عندك بطاقة؟",
+   "start": 174.95,
+   "end": 178.83
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "Ich sage: Nein, ich bezahle bar.",
+   "ar": "أقول: لا، أدفع نقداً.",
+   "start": 179.18,
+   "end": 182.54
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Alles zusammen kostet vierunddreißig Euro fünfzig.",
+   "ar": "المجموع أربعة وثلاثون يورو وخمسون سنتاً.",
+   "start": 182.89,
+   "end": 187.17
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "Ich packe die Sachen in meine Tasche. Die Tüte kostet extra.",
+   "ar": "أضع الأشياء في حقيبتي. الكيس يكلّف زيادة.",
+   "start": 187.52,
+   "end": 192.36
+  },
+  {
+   "n": 44,
+   "speaker": "Anna",
+   "en": "Sehr gut. Jetzt der dritte Teil.",
+   "ar": "جيد جداً. الآن الجزء الثالث.",
+   "start": 192.71,
+   "end": 195.67
+  },
+  {
+   "n": 45,
+   "speaker": "Anna",
+   "en": "Ich brauche Essen für die Woche.",
+   "ar": "أحتاج طعاماً للأسبوع.",
+   "start": 196.02,
+   "end": 198.38
+  },
+  {
+   "n": 46,
+   "speaker": "Anna",
+   "en": "Ich nehme einen Einkaufswagen.",
+   "ar": "آخذ عربة تسوّق.",
+   "start": 198.73,
+   "end": 201.37
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Obst ist heute billig.",
+   "ar": "الفواكه اليوم رخيصة.",
+   "start": 201.72,
+   "end": 203.92
+  },
+  {
+   "n": 48,
+   "speaker": "Anna",
+   "en": "Alles ist ein bisschen teurer geworden.",
+   "ar": "كل شيء أصبح أغلى قليلاً.",
+   "start": 204.27,
+   "end": 206.99
+  },
+  {
+   "n": 49,
+   "speaker": "Anna",
+   "en": "An der Kasse ist eine lange Schlange.",
+   "ar": "عند الصندوق طابور طويل.",
+   "start": 207.34,
+   "end": 210.3
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Ich bezahle bar.",
+   "ar": "أدفع نقداً.",
+   "start": 210.65,
+   "end": 212.41
+  },
+  {
+   "n": 51,
+   "speaker": "Anna",
+   "en": "Die Tüte kostet extra.",
+   "ar": "الكيس يكلّف زيادة.",
+   "start": 212.76,
+   "end": 214.88
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Dritter Teil: der Markt am Samstag.",
+   "ar": "الجزء الثالث: السوق يوم السبت.",
+   "start": 215.88,
+   "end": 219.72
+  },
+  {
+   "n": 53,
+   "speaker": "Anna",
+   "en": "Am Samstag gehe ich auf den Markt. Der Markt ist auf dem Platz.",
+   "ar": "يوم السبت أذهب إلى السوق. السوق في الساحة.",
+   "start": 220.07,
+   "end": 225.99
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Es gibt viele Stände: Gemüse, Obst, Käse, Brot und Blumen.",
+   "ar": "هناك أكشاك كثيرة: خضار، وفواكه، وجبن، وخبز، وزهور.",
+   "start": 226.34,
+   "end": 233.66
+  },
+  {
+   "n": 55,
+   "speaker": "Anna",
+   "en": "Die Bauern kommen aus der Region. Sie kennen ihre Produkte.",
+   "ar": "المزارعون يأتون من المنطقة. يعرفون منتجاتهم.",
+   "start": 234.01,
+   "end": 239.05
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Ich kaufe Tomaten bei einem alten Mann. Er sagt: Probieren Sie!",
+   "ar": "أشتري طماطم من رجل عجوز. يقول: تذوّقوا!",
+   "start": 239.4,
+   "end": 245.4
+  },
+  {
+   "n": 57,
+   "speaker": "Anna",
+   "en": "Die Tomaten sind süß und rot. Ich kaufe ein Kilo.",
+   "ar": "الطماطم حلوة وحمراء. أشتري كيلوغراماً.",
+   "start": 245.75,
+   "end": 251.15
+  },
+  {
+   "n": 58,
+   "speaker": "Anna",
+   "en": "Ein Kilo kostet zwei Euro. Das ist billiger als im Supermarkt.",
+   "ar": "الكيلوغرام يكلّف يوروين. هذا أرخص من السوق الكبير.",
+   "start": 251.5,
+   "end": 256.9
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Ich kaufe auch Blumen für meine Nachbarin. Sie ist krank.",
+   "ar": "أشتري أيضاً زهوراً لجارتي. إنها مريضة.",
+   "start": 257.25,
+   "end": 261.41
+  },
+  {
+   "n": 60,
+   "speaker": "Anna",
+   "en": "Ein Strauß kostet fünf Euro. Die Verkäuferin macht ihn schön.",
+   "ar": "الباقة تكلّف خمسة يورو. البائعة تجعلها جميلة.",
+   "start": 261.76,
+   "end": 266.96
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Auf dem Markt sprechen die Leute. Es ist laut, aber freundlich.",
+   "ar": "في السوق يتحدث الناس. الجو صاخب، لكنه ودود.",
+   "start": 267.31,
+   "end": 272.03
+  },
+  {
+   "n": 62,
+   "speaker": "Anna",
+   "en": "Man hört viele Sprachen: Deutsch, Türkisch, Arabisch, Polnisch.",
+   "ar": "تسمع لغات كثيرة: الألمانية، والتركية، والعربية، والبولندية.",
+   "start": 272.38,
+   "end": 278.66
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Ich mag den Markt mehr als den Supermarkt.",
+   "ar": "أحب السوق أكثر من السوق الكبير.",
+   "start": 279.01,
+   "end": 282.45
+  },
+  {
+   "n": 64,
+   "speaker": "Anna",
+   "en": "Und Sie? Wo kaufen Sie ein? Ihre Runde.",
+   "ar": "وأنتم؟ من أين تشترون؟ دوركم.",
+   "start": 282.8,
+   "end": 286.6
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Sagen Sie: Ich kaufe im Supermarkt ein.",
+   "ar": "قولوا: أشتري من السوق الكبير.",
+   "start": 292.28,
+   "end": 295.84
+  },
+  {
+   "n": 66,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich kaufe im Supermarkt ein. Ihre Runde.",
+   "ar": "مرة أخرى: أشتري من السوق الكبير. دوركم.",
+   "start": 296.19,
+   "end": 300.99
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Sehr gut. Jetzt der vierte Teil.",
+   "ar": "جيد جداً. الآن الجزء الرابع.",
+   "start": 306.67,
+   "end": 309.79
+  },
+  {
+   "n": 68,
+   "speaker": "Anna",
+   "en": "Am Samstag gehe ich auf den Markt.",
+   "ar": "يوم السبت أذهب إلى السوق.",
+   "start": 310.14,
+   "end": 313.3
+  },
+  {
+   "n": 69,
+   "speaker": "Anna",
+   "en": "Es gibt viele Stände.",
+   "ar": "هناك أكشاك كثيرة.",
+   "start": 313.65,
+   "end": 315.77
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Die Bauern kommen aus der Region.",
+   "ar": "المزارعون يأتون من المنطقة.",
+   "start": 316.12,
+   "end": 318.88
+  },
+  {
+   "n": 71,
+   "speaker": "Anna",
+   "en": "Ein Kilo kostet zwei Euro.",
+   "ar": "الكيلوغرام يكلّف يوروين.",
+   "start": 319.23,
+   "end": 322.43
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Ich kaufe Blumen für meine Nachbarin.",
+   "ar": "أشتري زهوراً لجارتي.",
+   "start": 322.78,
+   "end": 325.82
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Auf dem Markt hört man viele Sprachen.",
+   "ar": "في السوق تسمع لغات كثيرة.",
+   "start": 326.17,
+   "end": 329.29
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Ich kaufe im Supermarkt ein.",
+   "ar": "أشتري من السوق الكبير.",
+   "start": 329.64,
+   "end": 332.32
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Vierter Teil: Geschenke und Geld.",
+   "ar": "الجزء الرابع: الهدايا والمال.",
+   "start": 333.32,
+   "end": 336.92
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Ich brauche auch ein Geschenk. Meine Kollegin Sofia hat Geburtstag.",
+   "ar": "أحتاج أيضاً هدية. زميلتي صوفيا عيد ميلادها.",
+   "start": 337.27,
+   "end": 341.95
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Ich gehe in ein kleines Geschäft mit Büchern und Papier.",
+   "ar": "أذهب إلى متجر صغير فيه كتب وأوراق.",
+   "start": 342.3,
+   "end": 347.18
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Ich kaufe ein Notizbuch und einen schönen Stift.",
+   "ar": "أشتري دفتراً وقلماً جميلاً.",
+   "start": 347.53,
+   "end": 351.89
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Das Notizbuch kostet zwölf Euro. Der Stift kostet vier.",
+   "ar": "الدفتر يكلّف اثني عشر يورو. القلم أربعة.",
+   "start": 352.24,
+   "end": 357.64
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Sechzehn Euro für ein Geschenk. Das ist in Ordnung.",
+   "ar": "ستة عشر يورو لهدية. هذا مقبول.",
+   "start": 357.99,
+   "end": 361.59
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "Ich schreibe eine Karte dazu: Alles Gute, Sofia!",
+   "ar": "أكتب بطاقة معها: أطيب التمنيات يا صوفيا!",
+   "start": 361.94,
+   "end": 366.18
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "Beim Einkaufen muss man auf das Geld achten.",
+   "ar": "عند التسوّق يجب الانتباه إلى المال.",
+   "start": 366.53,
+   "end": 369.77
+  },
+  {
+   "n": 83,
+   "speaker": "Anna",
+   "en": "Ich mache jeden Monat einen Plan: Miete, Essen, Bus, Kurs.",
+   "ar": "أعمل كل شهر خطة: الإيجار، والطعام، والباص، والدورة.",
+   "start": 370.12,
+   "end": 376.4
+  },
+  {
+   "n": 84,
+   "speaker": "Anna",
+   "en": "Am Ende bleibt ein bisschen Geld für Kleidung und Geschenke.",
+   "ar": "في النهاية يبقى قليل من المال للملابس والهدايا.",
+   "start": 376.75,
+   "end": 380.87
+  },
+  {
+   "n": 85,
+   "speaker": "Anna",
+   "en": "Ich kaufe nicht alles. Ich vergleiche die Preise.",
+   "ar": "لا أشتري كل شيء. أقارن الأسعار.",
+   "start": 381.22,
+   "end": 385.22
+  },
+  {
+   "n": 86,
+   "speaker": "Anna",
+   "en": "Das ist wichtig. So habe ich am Monatsende noch Geld.",
+   "ar": "هذا مهم. هكذا يبقى معي مال في نهاية الشهر.",
+   "start": 385.57,
+   "end": 389.85
+  },
+  {
+   "n": 87,
+   "speaker": "Anna",
+   "en": "Jetzt fassen wir zusammen.",
+   "ar": "الآن نلخّص.",
+   "start": 390.2,
+   "end": 392.16
+  },
+  {
+   "n": 88,
+   "speaker": "Anna",
+   "en": "Ich brauche ein Geschenk für Sofia.",
+   "ar": "أحتاج هدية لصوفيا.",
+   "start": 392.51,
+   "end": 395.27
+  },
+  {
+   "n": 89,
+   "speaker": "Anna",
+   "en": "Das Notizbuch kostet zwölf Euro.",
+   "ar": "الدفتر يكلّف اثني عشر يورو.",
+   "start": 395.62,
+   "end": 399.14
+  },
+  {
+   "n": 90,
+   "speaker": "Anna",
+   "en": "Ich schreibe eine Karte dazu.",
+   "ar": "أكتب بطاقة معها.",
+   "start": 399.49,
+   "end": 401.69
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Beim Einkaufen muss man auf das Geld achten.",
+   "ar": "عند التسوّق يجب الانتباه إلى المال.",
+   "start": 402.04,
+   "end": 405.08
+  },
+  {
+   "n": 92,
+   "speaker": "Anna",
+   "en": "Ich vergleiche die Preise.",
+   "ar": "أقارن الأسعار.",
+   "start": 405.43,
+   "end": 407.51
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Noch etwas: ein kleines Problem an der Kasse.",
+   "ar": "وشيء آخر: مشكلة صغيرة عند الصندوق.",
+   "start": 408.51,
+   "end": 412.31
+  },
+  {
+   "n": 94,
+   "speaker": "Anna",
+   "en": "Letzte Woche war ich im Supermarkt. An der Kasse gab es ein Problem.",
+   "ar": "الأسبوع الماضي كنت في السوق. عند الصندوق كانت هناك مشكلة.",
+   "start": 412.66,
+   "end": 418.14
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Die Kassiererin hat gesagt: Das macht zweiundvierzig Euro.",
+   "ar": "قالت أمينة الصندوق: المجموع اثنان وأربعون يورو.",
+   "start": 418.49,
+   "end": 422.89
+  },
+  {
+   "n": 96,
+   "speaker": "Anna",
+   "en": "Ich hatte aber nur vierzig Euro in der Tasche.",
+   "ar": "لكن كان معي أربعون يورو فقط في الحقيبة.",
+   "start": 423.24,
+   "end": 426.84
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Ich habe gesagt: Entschuldigung, ich habe nicht genug Geld.",
+   "ar": "قلت: المعذرة، ليس معي مال كافٍ.",
+   "start": 427.19,
+   "end": 431.31
+  },
+  {
+   "n": 98,
+   "speaker": "Anna",
+   "en": "Sie hat gelächelt und gesagt: Kein Problem. Wir nehmen etwas weg.",
+   "ar": "ابتسمت وقالت: لا مشكلة. سنأخذ شيئاً.",
+   "start": 431.66,
+   "end": 436.74
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Wir haben die Schokolade weggelassen. Dann waren es vierzig Euro.",
+   "ar": "تركنا الشوكولاتة. حينها صار المجموع أربعين يورو.",
+   "start": 437.09,
+   "end": 442.05
+  },
+  {
+   "n": 100,
+   "speaker": "Anna",
+   "en": "Alle in der Schlange haben gewartet. Niemand war böse.",
+   "ar": "الجميع في الطابور انتظروا. لم يغضب أحد.",
+   "start": 442.4,
+   "end": 446.6
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Das war freundlich. So etwas vergisst man nicht.",
+   "ar": "كان هذا لطيفاً. المرء لا ينسى شيئاً كهذا.",
+   "start": 446.95,
+   "end": 450.47
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Entschuldigung, ich habe nicht genug Geld.",
+   "ar": "كرّروا: المعذرة، ليس معي مال كافٍ.",
+   "start": 450.82,
+   "end": 455.38
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Ich hatte nur vierzig Euro.",
+   "ar": "كان معي أربعون يورو فقط.",
+   "start": 455.73,
+   "end": 458.09
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Ich habe nicht genug Geld.",
+   "ar": "ليس معي مال كافٍ.",
+   "start": 458.44,
+   "end": 460.6
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Kein Problem. Wir nehmen etwas weg.",
+   "ar": "لا مشكلة. سنأخذ شيئاً.",
+   "start": 460.95,
+   "end": 464.03
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Niemand war böse.",
+   "ar": "لم يغضب أحد.",
+   "start": 464.38,
+   "end": 466.5
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "So etwas vergisst man nicht.",
+   "ar": "المرء لا ينسى شيئاً كهذا.",
+   "start": 466.85,
+   "end": 469.33
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Noch etwas: online einkaufen.",
+   "ar": "وشيء آخر: التسوّق عبر الإنترنت.",
+   "start": 470.33,
+   "end": 473.45
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "Manchmal kaufe ich auch online. Meistens Bücher und Schuhe.",
+   "ar": "أحياناً أشتري عبر الإنترنت أيضاً. غالباً كتباً وأحذية.",
+   "start": 473.8,
+   "end": 478.96
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "Das ist einfach: Ich schaue, ich klicke, ich bezahle mit Karte.",
+   "ar": "هذا سهل: أنظر، أضغط، وأدفع بالبطاقة.",
+   "start": 479.31,
+   "end": 484.51
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Drei Tage später kommt das Paket. Der Bote klingelt an der Tür.",
+   "ar": "بعد ثلاثة أيام يصل الطرد. الساعي يقرع الباب.",
+   "start": 484.86,
+   "end": 490.26
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Aber online ist nicht immer gut. Die Schuhe sind manchmal zu klein.",
+   "ar": "لكن الإنترنت ليس جيداً دائماً. الأحذية أحياناً صغيرة جداً.",
+   "start": 490.61,
+   "end": 495.97
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Dann schicke ich sie zurück. Das ist gratis.",
+   "ar": "حينها أعيدها. هذا مجاني.",
+   "start": 496.32,
+   "end": 499.64
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Im Geschäft kann ich die Sachen anfassen. Das ist besser.",
+   "ar": "في المتجر أستطيع لمس الأشياء. هذا أفضل.",
+   "start": 499.99,
+   "end": 503.83
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Für Kleidung gehe ich lieber in die Stadt.",
+   "ar": "للملابس أفضل الذهاب إلى المدينة.",
+   "start": 504.18,
+   "end": 507.26
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Für Bücher ist online perfekt. Die Auswahl ist größer.",
+   "ar": "للكتب الإنترنت مثالي. الاختيار أكبر.",
+   "start": 507.61,
+   "end": 512.05
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Sprechen Sie nach: Für Bücher ist online perfekt.",
+   "ar": "كرّروا: للكتب الإنترنت مثالي.",
+   "start": 512.4,
+   "end": 517.0
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Manchmal kaufe ich online.",
+   "ar": "أحياناً أشتري عبر الإنترنت.",
+   "start": 517.35,
+   "end": 519.95
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Ich bezahle mit Karte.",
+   "ar": "أدفع بالبطاقة.",
+   "start": 520.3,
+   "end": 522.5
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Drei Tage später kommt das Paket.",
+   "ar": "بعد ثلاثة أيام يصل الطرد.",
+   "start": 522.85,
+   "end": 525.81
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Die Schuhe sind zu klein.",
+   "ar": "الأحذية صغيرة جداً.",
+   "start": 526.16,
+   "end": 528.6
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Dann schicke ich sie zurück.",
+   "ar": "حينها أعيدها.",
+   "start": 528.95,
+   "end": 530.79
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Im Geschäft kann ich die Sachen anfassen.",
+   "ar": "في المتجر أستطيع لمس الأشياء.",
+   "start": 531.14,
+   "end": 534.1
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Nummer eins. Ich brauche eine neue Jacke.",
+   "ar": "رقم واحد. أحتاج سترة جديدة.",
+   "start": 534.45,
+   "end": 538.53
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich brauche eine neue Jacke. Ihre Runde.",
+   "ar": "مرة أخرى: أحتاج سترة جديدة. دوركم.",
+   "start": 538.88,
+   "end": 543.8
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Welche Größe haben Sie?",
+   "ar": "رقم اثنان. ما مقاسك؟",
+   "start": 549.48,
+   "end": 553.32
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Noch einmal: Welche Größe haben Sie? Ihre Runde.",
+   "ar": "مرة أخرى: ما مقاسك؟ دوركم.",
+   "start": 553.67,
+   "end": 558.83
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Nummer drei. Die Jacke passt gut.",
+   "ar": "رقم ثلاثة. السترة مناسبة جيداً.",
+   "start": 564.51,
+   "end": 568.11
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Jacke passt gut. Ihre Runde.",
+   "ar": "مرة أخرى: السترة مناسبة جيداً. دوركم.",
+   "start": 568.46,
+   "end": 573.1
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Nummer vier. Was kostet das?",
+   "ar": "رقم أربعة. كم سعر هذا؟",
+   "start": 578.78,
+   "end": 581.62
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Noch einmal: Was kostet das? Ihre Runde.",
+   "ar": "مرة أخرى: كم سعر هذا؟ دوركم.",
+   "start": 581.97,
+   "end": 586.93
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Heute ist es im Sonderangebot.",
+   "ar": "رقم خمسة. اليوم هو في عرض خاص.",
+   "start": 592.61,
+   "end": 596.65
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Noch einmal: Heute ist es im Sonderangebot. Ihre Runde.",
+   "ar": "مرة أخرى: اليوم هو في عرض خاص. دوركم.",
+   "start": 597.0,
+   "end": 602.12
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Ich bezahle an der Kasse.",
+   "ar": "رقم ستة. أدفع عند الصندوق.",
+   "start": 607.8,
+   "end": 611.6
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bezahle an der Kasse. Ihre Runde.",
+   "ar": "مرة أخرى: أدفع عند الصندوق. دوركم.",
+   "start": 611.95,
+   "end": 617.11
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Ich bezahle bar.",
+   "ar": "رقم سبعة. أدفع نقداً.",
+   "start": 622.79,
+   "end": 625.99
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich bezahle bar. Ihre Runde.",
+   "ar": "مرة أخرى: أدفع نقداً. دوركم.",
+   "start": 626.34,
+   "end": 630.98
+  },
+  {
+   "n": 138,
+   "speaker": "Anna",
+   "en": "Nummer acht. Am Samstag gehe ich auf den Markt.",
+   "ar": "رقم ثمانية. يوم السبت أذهب إلى السوق.",
+   "start": 636.66,
+   "end": 641.02
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Noch einmal: Am Samstag gehe ich auf den Markt. Ihre Runde.",
+   "ar": "مرة أخرى: يوم السبت أذهب إلى السوق. دوركم.",
+   "start": 641.37,
+   "end": 647.09
+  },
+  {
+   "n": 140,
+   "speaker": "Anna",
+   "en": "Nummer neun. Ich vergleiche die Preise.",
+   "ar": "رقم تسعة. أقارن الأسعار.",
+   "start": 652.77,
+   "end": 656.13
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich vergleiche die Preise. Ihre Runde.",
+   "ar": "مرة أخرى: أقارن الأسعار. دوركم.",
+   "start": 656.48,
+   "end": 661.68
+  },
+  {
+   "n": 142,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Ich habe nicht genug Geld.",
+   "ar": "رقم عشرة. ليس معي مال كافٍ.",
+   "start": 667.36,
+   "end": 670.88
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich habe nicht genug Geld. Ihre Runde.",
+   "ar": "مرة أخرى: ليس معي مال كافٍ. دوركم.",
+   "start": 671.23,
+   "end": 676.07
+  },
+  {
+   "n": 144,
+   "speaker": "Anna",
+   "en": "Jetzt kommt die Praxis. Zuerst zehn Wörter, dann vier Fragen, dann acht Sätze zum Nachsprechen.",
+   "ar": "الآن يأتي التدريب. أولاً عشر كلمات، ثم أربعة أسئلة، ثم ثماني جمل للتكرار.",
+   "start": 677.07,
+   "end": 685.03
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "die Größe. Welche Größe haben Sie? Wiederholen Sie: die Größe.",
+   "ar": "المقاس. ما مقاسك؟ كرّروا: «die Größe».",
+   "start": 685.38,
+   "end": 692.1
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "der Preis. Der Preis ist gut. Wiederholen Sie: der Preis.",
+   "ar": "السعر. السعر جيد. كرّروا: «der Preis».",
+   "start": 692.45,
+   "end": 699.37
+  },
+  {
+   "n": 147,
+   "speaker": "Anna",
+   "en": "die Kasse. Ich bezahle an der Kasse. Wiederholen Sie: die Kasse.",
+   "ar": "الصندوق. أدفع عند الصندوق. كرّروا: «die Kasse».",
+   "start": 699.72,
+   "end": 706.52
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "die Tüte. Die Tüte kostet extra. Wiederholen Sie: die Tüte.",
+   "ar": "الكيس. الكيس يكلّف زيادة. كرّروا: «die Tüte».",
+   "start": 706.87,
+   "end": 714.03
+  },
+  {
+   "n": 149,
+   "speaker": "Anna",
+   "en": "das Sonderangebot. Heute ist es im Sonderangebot. Wiederholen Sie: das Sonderangebot.",
+   "ar": "العرض الخاص. اليوم هو في عرض خاص. كرّروا: «das Sonderangebot».",
+   "start": 714.38,
+   "end": 723.06
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "der Markt. Der Markt ist am Samstag. Wiederholen Sie: der Markt.",
+   "ar": "السوق. السوق يوم السبت. كرّروا: «der Markt».",
+   "start": 723.41,
+   "end": 730.81
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "der Stand. Es gibt viele Stände. Wiederholen Sie: der Stand.",
+   "ar": "الكشك. هناك أكشاك كثيرة. كرّروا: «der Stand».",
+   "start": 731.16,
+   "end": 737.16
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "billig. Obst ist heute billig. Wiederholen Sie: billig.",
+   "ar": "رخيص. الفواكه اليوم رخيصة. كرّروا: «billig».",
+   "start": 737.51,
+   "end": 743.75
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "teuer. Alles ist teurer geworden. Wiederholen Sie: teuer.",
+   "ar": "غالي. كل شيء أصبح أغلى. كرّروا: «teuer».",
+   "start": 744.1,
+   "end": 750.62
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "bar bezahlen. Ich bezahle bar. Wiederholen Sie: bar bezahlen.",
+   "ar": "يدفع نقداً. أدفع نقداً. كرّروا: «bar bezahlen».",
+   "start": 750.97,
+   "end": 757.13
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Gut. Jetzt vier Fragen. Ich stelle die Frage, Sie antworten laut, dann hören Sie die Antwort.",
+   "ar": "جيد. الآن أربعة أسئلة. أطرح السؤال، تجيبون بصوت عالٍ، ثم تسمعون الجواب.",
+   "start": 758.13,
+   "end": 766.45
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Frage eins. Was kauft Anna im Geschäft?",
+   "ar": "السؤال الأول. ماذا تشتري آنا في المتجر؟",
+   "start": 766.8,
+   "end": 771.2
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Eine schwarze Jacke.",
+   "ar": "سترة سوداء.",
+   "start": 771.55,
+   "end": 773.43
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Frage zwei. Wie viel kostet die Jacke im Sonderangebot?",
+   "ar": "السؤال الثاني. كم تكلّف السترة في العرض الخاص؟",
+   "start": 773.78,
+   "end": 778.9
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Sechzig Euro.",
+   "ar": "ستين يورو.",
+   "start": 779.25,
+   "end": 781.25
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Frage drei. Wann ist der Markt?",
+   "ar": "السؤال الثالث. متى السوق؟",
+   "start": 781.6,
+   "end": 784.96
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Am Samstag.",
+   "ar": "يوم السبت.",
+   "start": 785.31,
+   "end": 786.95
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Frage vier. Warum hat Anna nur vierzig Euro bezahlt?",
+   "ar": "السؤال الرابع. لماذا دفعت آنا أربعين يورو فقط؟",
+   "start": 787.3,
+   "end": 792.74
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "Weil sie die Schokolade weggelassen haben.",
+   "ar": "لأنهم تركوا الشوكولاتة.",
+   "start": 793.09,
+   "end": 796.17
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Hören wir die vier Antworten noch einmal, ohne Pause.",
+   "ar": "لنسمع الأجوبة الأربعة مرة أخرى، دون توقف.",
+   "start": 796.52,
+   "end": 800.84
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprechen Sie nach, ohne zu lesen.",
+   "ar": "ثماني جمل للنهاية. كرّروا بعدي، دون قراءة.",
+   "start": 801.84,
+   "end": 807.04
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Ich suche eine Jacke für den Winter.",
+   "ar": "أبحث عن سترة للشتاء.",
+   "start": 807.39,
+   "end": 810.03
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Welche Größe haben Sie?",
+   "ar": "ما مقاسك؟",
+   "start": 810.38,
+   "end": 812.46
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Die Jacke passt gut.",
+   "ar": "السترة مناسبة جيداً.",
+   "start": 812.81,
+   "end": 814.81
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Was kostet das zusammen?",
+   "ar": "كم المجموع؟",
+   "start": 815.16,
+   "end": 817.56
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Ich bezahle an der Kasse.",
+   "ar": "أدفع عند الصندوق.",
+   "start": 817.91,
+   "end": 820.19
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Am Samstag gehe ich auf den Markt.",
+   "ar": "يوم السبت أذهب إلى السوق.",
+   "start": 820.54,
+   "end": 823.54
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Ich vergleiche die Preise.",
+   "ar": "أقارن الأسعار.",
+   "start": 823.89,
+   "end": 826.01
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Entschuldigung, ich habe nicht genug Geld.",
+   "ar": "المعذرة، ليس معي مال كافٍ.",
+   "start": 826.36,
+   "end": 829.52
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Das sind Ihre Hausaufgaben für heute.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 830.52,
+   "end": 833.52
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: schreiben Sie eine Einkaufsliste mit acht Produkten.",
+   "ar": "الواجب الأول: اكتبوا قائمة تسوّق بثمانية منتجات.",
+   "start": 833.87,
+   "end": 838.99
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: fragen Sie im Geschäft nach der Größe und dem Preis.",
+   "ar": "الواجب الثاني: اسألوا في المتجر عن المقاس والسعر.",
+   "start": 839.34,
+   "end": 844.86
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: sagen Sie drei Sätze über den Markt in Ihrer Stadt.",
+   "ar": "الواجب الثالث: قولوا ثلاث جمل عن السوق في مدينتكم.",
+   "start": 845.21,
+   "end": 850.89
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: üben Sie «Wie viel kostet das?» und «Das ist zu teuer».",
+   "ar": "الواجب الرابع: تدرّبوا على «Wie viel kostet das?» و«Das ist zu teuer».",
+   "start": 851.24,
+   "end": 858.48
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge bin ich krank und gehe zum Arzt.",
+   "ar": "في الحلقة القادمة أكون مريضة وأذهب إلى الطبيب.",
+   "start": 858.83,
+   "end": 863.07
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Wir lernen, über den Körper zu sprechen: der Kopf, der Bauch, das Fieber und die Medizin.",
+   "ar": "سنتعلّم الحديث عن الجسم: الرأس، والبطن، والحرارة، والدواء.",
+   "start": 863.42,
+   "end": 871.82
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة على «دويتش أينفاخ».",
+   "start": 872.17,
+   "end": 875.77
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 181,
+  "ver": "af5830d0",
+  "prefix": "de-a1-ep15"
+ }
+}

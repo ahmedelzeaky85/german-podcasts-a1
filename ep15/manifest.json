@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep15",
+ "order": 15,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Einkaufen in der Stadt",
+ "titleAr": "التسوّق في المدينة",
+ "durationSeconds": 875.77,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21564844,
+   "sha256": "3b471f19ad71b8de35ba3717017605b57534f151a0f8161f592520e2647b5e85"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14349931,
+   "sha256": "c24f7d2392a88ec987244de583c0b14672b875fd1f3ecd7ceff6353a6b579b28"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11729240,
+   "sha256": "3904eaedd96fa553d03ac84cd59d4df53c71f22abf75f008ad67d9c1f313f35b"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 181,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep15/lines/",
+  "ext": "mp3",
+  "count": 181,
+  "ver": "af5830d0",
+  "prefix": "de-a1-ep15"
+ },
+ "arVtt": "ep15.ar.vtt",
+ "arVttBytes": 17135,
+ "arVttSha256": "081ffc351aafc805528377c76e63739004440a83ef014c0f2d60497db1a0dea0",
+ "arabicLatinLines": []
+}
