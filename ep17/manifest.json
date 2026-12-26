@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep17",
+ "order": 17,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Eine Reise mit dem Zug",
+ "titleAr": "رحلة بالقطار",
+ "durationSeconds": 900.67,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22503249,
+   "sha256": "de2d412d220db7d22ca01a21ecf81c24fdc3e9214134ee3f9acb35c679a87ace"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 14929458,
+   "sha256": "35ff2b13d321c861a7242f1ecab4e25af9ecdb9efb3c3f6357d891cb6f70d6f2"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12204532,
+   "sha256": "7447cc5c58811bdbebd582bb91ab1f5db826909a3e912f4f95e0d5eab36eec05"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 186,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep17/lines/",
+  "ext": "mp3",
+  "count": 186,
+  "ver": "bb2f79c9",
+  "prefix": "de-a1-ep17"
+ },
+ "arVtt": "ep17.ar.vtt",
+ "arVttBytes": 18108,
+ "arVttSha256": "b338e5b2e33ea02e02093dd3ea0586ab24d49eb8a97b731e169423a368856efc",
+ "arabicLatinLines": []
+}
