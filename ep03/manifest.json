@@ -1,0 +1,41 @@
+{
+ "id": "de-a1-ep03",
+ "order": 3,
+ "level": "A1",
+ "language": "de",
+ "titleEn": "Im Café",
+ "titleAr": "في المقهى",
+ "durationSeconds": 1002.58,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 22027319,
+   "sha256": "8eae5cffe1a1958fdf9b710766367dc9f0256d098d5297668c062e29fb8846a8"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 15365822,
+   "sha256": "530650aec08571808741af15f806084a06e6ba5abf41bab2a2bcc79c8464e3f0"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12487696,
+   "sha256": "1b33875406e945251e192fcb843eb1ba4c683943e75c07b5bd5f1ee27daab7a6"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 217,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 217,
+  "ver": "f87e93c6",
+  "prefix": "de-a1-ep03"
+ },
+ "arVtt": "ep03.ar.vtt",
+ "arVttBytes": 20209,
+ "arVttSha256": "9bc704f00bde58a96037a52d958f565dd151efaa22492554efda8e6b8832de74",
+ "arabicLatinLines": []
+}

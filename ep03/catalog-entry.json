@@ -1,0 +1,1792 @@
+{
+ "id": "de-a1-ep03",
+ "kind": "podcast",
+ "level": "A1",
+ "order": 3,
+ "titleEn": "Im Café",
+ "titleAr": "في المقهى",
+ "productionStatus": "ready",
+ "voiceRevision": "de-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1002.58,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep03/720.mp4",
+   "bytes": 22027319,
+   "producerVerified": false,
+   "sha256": "8eae5cffe1a1958fdf9b710766367dc9f0256d098d5297668c062e29fb8846a8"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep03/480.mp4",
+   "bytes": 15365822,
+   "producerVerified": false,
+   "sha256": "530650aec08571808741af15f806084a06e6ba5abf41bab2a2bcc79c8464e3f0"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep03/240.mp4",
+   "bytes": 12487696,
+   "producerVerified": false,
+   "sha256": "1b33875406e945251e192fcb843eb1ba4c683943e75c07b5bd5f1ee27daab7a6"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep03/ep03.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Anna",
+   "en": "Hallo und willkommen bei «Deutsch Einfach», dem Podcast, der dir Deutsch Schritt für Schritt beibringt.",
+   "ar": "أهلاً بكم في «دويتش أينفاخ»، البودكاست الذي يعلّمكم الألمانية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.04
+  },
+  {
+   "n": 2,
+   "speaker": "Anna",
+   "en": "Das ist Niveau A1, Folge drei.",
+   "ar": "هذا المستوى المبتدئ الأول، الحلقة الثالثة.",
+   "start": 7.39,
+   "end": 11.23
+  },
+  {
+   "n": 3,
+   "speaker": "Anna",
+   "en": "Heute gehen Anna und Jonas ins Café. Sie bestellen etwas zu trinken und zu essen, sie fragen nach der Uhrzeit und sie bezahlen.",
+   "ar": "اليوم يذهب آنا ويوناس إلى المقهى. يطلبان شراباً وطعاماً، ويسألان عن الوقت، ويدفعان الحساب.",
+   "start": 11.58,
+   "end": 21.54
+  },
+  {
+   "n": 4,
+   "speaker": "Anna",
+   "en": "Höre das Gespräch, dann höre noch einmal und sprich laut nach.",
+   "ar": "استمعوا إلى المحادثة، ثم استمعوا مرة أخرى وكرّروا بصوت عالٍ.",
+   "start": 21.89,
+   "end": 27.45
+  },
+  {
+   "n": 5,
+   "speaker": "Anna",
+   "en": "Wir benutzen einfache Wörter: das Getränk, das Essen, die Uhrzeit und die Rechnung.",
+   "ar": "سنستخدم كلمات بسيطة: الشراب، والطعام، والوقت، والحساب.",
+   "start": 27.8,
+   "end": 35.96
+  },
+  {
+   "n": 6,
+   "speaker": "Anna",
+   "en": "Viele dieser Wörter kennst du schon aus deinen täglichen Videos.",
+   "ar": "أنتم تعرفون كثيراً من هذه الكلمات من خلال فيديوهاتكم اليومية.",
+   "start": 36.31,
+   "end": 40.19
+  },
+  {
+   "n": 7,
+   "speaker": "Anna",
+   "en": "Die Geschichte hat drei Teile. Nach jedem Teil wiederhole ich die wichtigen Sätze.",
+   "ar": "تتكوّن القصة من ثلاثة أجزاء. بعد كل جزء أكرّر الجمل المهمة.",
+   "start": 40.54,
+   "end": 46.58
+  },
+  {
+   "n": 8,
+   "speaker": "Anna",
+   "en": "Am Ende wiederholen wir zusammen zehn wichtige Sätze.",
+   "ar": "وفي النهاية نراجع معاً عشر جمل أساسية.",
+   "start": 46.93,
+   "end": 51.05
+  },
+  {
+   "n": 9,
+   "speaker": "Anna",
+   "en": "Bist du bereit? Fangen wir an.",
+   "ar": "هل أنتم مستعدون؟ لنبدأ.",
+   "start": 51.4,
+   "end": 53.96
+  },
+  {
+   "n": 10,
+   "speaker": "Jonas",
+   "en": "Das Café ist neu, oder?",
+   "ar": "المقهى جديد، أليس كذلك؟",
+   "start": 54.96,
+   "end": 57.08
+  },
+  {
+   "n": 11,
+   "speaker": "Anna",
+   "en": "Ja, es ist erst seit einem Monat offen.",
+   "ar": "نعم، إنه مفتوح منذ شهر فقط.",
+   "start": 57.43,
+   "end": 60.43
+  },
+  {
+   "n": 12,
+   "speaker": "Jonas",
+   "en": "Es ist schön hier. Die Tische sind klein, aber gemütlich.",
+   "ar": "المكان جميل هنا. الطاولات صغيرة، لكنها مريحة.",
+   "start": 60.78,
+   "end": 65.34
+  },
+  {
+   "n": 13,
+   "speaker": "Anna",
+   "en": "Und die Stühle sind rot. Ich mag Rot.",
+   "ar": "والكراسي حمراء. أنا أحب الأحمر.",
+   "start": 65.69,
+   "end": 69.17
+  },
+  {
+   "n": 14,
+   "speaker": "Kellner",
+   "en": "Guten Tag! Was möchten Sie trinken?",
+   "ar": "نهاركم سعيد! ماذا تريدون أن تشربوا؟",
+   "start": 69.52,
+   "end": 72.68
+  },
+  {
+   "n": 15,
+   "speaker": "Anna",
+   "en": "Einen Tee mit Minze, bitte.",
+   "ar": "شاياً بالنعناع، من فضلك.",
+   "start": 73.03,
+   "end": 75.27
+  },
+  {
+   "n": 16,
+   "speaker": "Jonas",
+   "en": "Und ich möchte einen Kaffee mit Milch. Und ein Glas Wasser, bitte.",
+   "ar": "وأنا أريد قهوة بالحليب. وكوب ماء، من فضلك.",
+   "start": 75.62,
+   "end": 80.7
+  },
+  {
+   "n": 17,
+   "speaker": "Kellner",
+   "en": "Sehr gern. Möchten Sie auch etwas essen?",
+   "ar": "بكل سرور. هل تريدون أيضاً شيئاً للأكل؟",
+   "start": 81.05,
+   "end": 83.93
+  },
+  {
+   "n": 18,
+   "speaker": "Anna",
+   "en": "Später vielleicht. Zuerst den Tee.",
+   "ar": "ربما لاحقاً. أولاً الشاي.",
+   "start": 84.28,
+   "end": 87.2
+  },
+  {
+   "n": 19,
+   "speaker": "Kellner",
+   "en": "Natürlich. Ich bringe die Getränke sofort.",
+   "ar": "بالطبع. سأحضر المشروبات حالاً.",
+   "start": 87.55,
+   "end": 90.99
+  },
+  {
+   "n": 20,
+   "speaker": "Jonas",
+   "en": "Der Kaffee hier ist sehr gut.",
+   "ar": "القهوة هنا جيدة جداً.",
+   "start": 91.34,
+   "end": 94.42
+  },
+  {
+   "n": 21,
+   "speaker": "Anna",
+   "en": "Trinkst du oft Kaffee?",
+   "ar": "هل تشرب القهوة كثيراً؟",
+   "start": 94.77,
+   "end": 96.77
+  },
+  {
+   "n": 22,
+   "speaker": "Jonas",
+   "en": "Jeden Morgen. Ohne Kaffee funktioniere ich nicht.",
+   "ar": "كل صباح. بدون قهوة لا أستطيع العمل.",
+   "start": 97.12,
+   "end": 101.16
+  },
+  {
+   "n": 23,
+   "speaker": "Anna",
+   "en": "Ich trinke lieber Tee. Mit Minze, wie in Ägypten.",
+   "ar": "أنا أفضل الشاي. بالنعناع، كما في مصر.",
+   "start": 101.51,
+   "end": 106.15
+  },
+  {
+   "n": 24,
+   "speaker": "Jonas",
+   "en": "Du kommst aus Ägypten?",
+   "ar": "أنت من مصر؟",
+   "start": 106.5,
+   "end": 108.5
+  },
+  {
+   "n": 25,
+   "speaker": "Anna",
+   "en": "Ja, aus Kairo. Ich bin seit zwei Monaten hier.",
+   "ar": "نعم، من القاهرة. أنا هنا منذ شهرين.",
+   "start": 108.85,
+   "end": 112.41
+  },
+  {
+   "n": 26,
+   "speaker": "Jonas",
+   "en": "Und wie gefällt dir Berlin?",
+   "ar": "وكيف تعجبك برلين؟",
+   "start": 112.76,
+   "end": 114.8
+  },
+  {
+   "n": 27,
+   "speaker": "Anna",
+   "en": "Sehr gut. Nur das Wetter ist manchmal schwierig.",
+   "ar": "جيدة جداً. فقط الطقس صعب أحياناً.",
+   "start": 115.15,
+   "end": 118.83
+  },
+  {
+   "n": 28,
+   "speaker": "Jonas",
+   "en": "Ja, das stimmt. Im Winter ist es kalt und grau.",
+   "ar": "نعم، هذا صحيح. في الشتاء يكون بارداً ورمادياً.",
+   "start": 119.18,
+   "end": 123.66
+  },
+  {
+   "n": 29,
+   "speaker": "Anna",
+   "en": "Aber jetzt ist es schön.",
+   "ar": "لكن الآن الجو جميل.",
+   "start": 124.01,
+   "end": 126.09
+  },
+  {
+   "n": 30,
+   "speaker": "Kellner",
+   "en": "Hier bitte: ein Tee mit Minze und ein Kaffee mit Milch.",
+   "ar": "تفضّلوا: شاي بالنعناع وقهوة بالحليب.",
+   "start": 126.44,
+   "end": 131.08
+  },
+  {
+   "n": 31,
+   "speaker": "Anna",
+   "en": "Danke schön!",
+   "ar": "شكراً جزيلاً!",
+   "start": 131.43,
+   "end": 132.95
+  },
+  {
+   "n": 32,
+   "speaker": "Jonas",
+   "en": "Danke. Prost!",
+   "ar": "شكراً. في صحتك!",
+   "start": 133.3,
+   "end": 135.5
+  },
+  {
+   "n": 33,
+   "speaker": "Anna",
+   "en": "Prost! Der Tee ist wirklich gut.",
+   "ar": "في صحتك! الشاي جيد فعلاً.",
+   "start": 135.85,
+   "end": 139.09
+  },
+  {
+   "n": 34,
+   "speaker": "Anna",
+   "en": "Das war der erste Teil. Hören wir die wichtigen Sätze noch einmal. Sprechen Sie nach.",
+   "ar": "كان هذا الجزء الأول. لنستمع مرة أخرى إلى الجمل المهمة. كرّروا بعدي.",
+   "start": 140.09,
+   "end": 145.97
+  },
+  {
+   "n": 35,
+   "speaker": "Anna",
+   "en": "Was möchten Sie trinken?",
+   "ar": "ماذا تريدون أن تشربوا؟",
+   "start": 146.32,
+   "end": 148.28
+  },
+  {
+   "n": 36,
+   "speaker": "Anna",
+   "en": "Einen Tee mit Minze, bitte.",
+   "ar": "شاياً بالنعناع، من فضلك.",
+   "start": 148.63,
+   "end": 151.11
+  },
+  {
+   "n": 37,
+   "speaker": "Anna",
+   "en": "Ich möchte einen Kaffee mit Milch.",
+   "ar": "أريد قهوة بالحليب.",
+   "start": 151.46,
+   "end": 154.1
+  },
+  {
+   "n": 38,
+   "speaker": "Anna",
+   "en": "Ein Glas Wasser, bitte.",
+   "ar": "كوب ماء، من فضلك.",
+   "start": 154.45,
+   "end": 156.41
+  },
+  {
+   "n": 39,
+   "speaker": "Anna",
+   "en": "Ich trinke lieber Tee.",
+   "ar": "أنا أفضل الشاي.",
+   "start": 156.76,
+   "end": 158.68
+  },
+  {
+   "n": 40,
+   "speaker": "Anna",
+   "en": "Wie gefällt dir Berlin?",
+   "ar": "كيف تعجبك برلين؟",
+   "start": 159.03,
+   "end": 160.87
+  },
+  {
+   "n": 41,
+   "speaker": "Anna",
+   "en": "«ich möchte» ist höflich: Ich möchte einen Tee. Ich möchte ein Wasser.",
+   "ar": "«ich möchte» صيغة مؤدّبة: «Ich möchte einen Tee»، «Ich möchte ein Wasser».",
+   "start": 161.22,
+   "end": 168.26
+  },
+  {
+   "n": 42,
+   "speaker": "Anna",
+   "en": "Der Akkusativ nach «möchten»: einen Kaffee, eine Cola, ein Wasser.",
+   "ar": "حالة النصب بعد «möchten»: «einen Kaffee»، «eine Cola»، «ein Wasser».",
+   "start": 168.61,
+   "end": 175.57
+  },
+  {
+   "n": 43,
+   "speaker": "Anna",
+   "en": "«gern» und «lieber»: Ich trinke gern Tee. Ich trinke lieber Tee.",
+   "ar": "«gern» و«lieber»: أنا أحب الشاي. أنا أفضل الشاي.",
+   "start": 175.92,
+   "end": 182.72
+  },
+  {
+   "n": 44,
+   "speaker": "Kellner",
+   "en": "Möchten Sie jetzt etwas essen?",
+   "ar": "هل تريدون الآن شيئاً للأكل؟",
+   "start": 183.72,
+   "end": 186.0
+  },
+  {
+   "n": 45,
+   "speaker": "Jonas",
+   "en": "Ja, gern. Was haben Sie heute?",
+   "ar": "نعم، بكل سرور. ماذا لديكم اليوم؟",
+   "start": 186.35,
+   "end": 188.71
+  },
+  {
+   "n": 46,
+   "speaker": "Kellner",
+   "en": "Wir haben Omelett mit Käse, Sandwich mit Hähnchen und einen Salat.",
+   "ar": "لدينا عجّة بالجبن، وساندويتش بالدجاج، وسلطة.",
+   "start": 189.06,
+   "end": 195.5
+  },
+  {
+   "n": 47,
+   "speaker": "Anna",
+   "en": "Ich nehme das Omelett mit Käse.",
+   "ar": "سآخذ العجّة بالجبن.",
+   "start": 195.85,
+   "end": 198.45
+  },
+  {
+   "n": 48,
+   "speaker": "Jonas",
+   "en": "Und ich nehme das Sandwich mit Hähnchen.",
+   "ar": "وأنا سآخذ الساندويتش بالدجاج.",
+   "start": 198.8,
+   "end": 201.64
+  },
+  {
+   "n": 49,
+   "speaker": "Kellner",
+   "en": "Sehr gern. Möchten Sie noch etwas?",
+   "ar": "بكل سرور. هل تريدون شيئاً آخر؟",
+   "start": 201.99,
+   "end": 204.79
+  },
+  {
+   "n": 50,
+   "speaker": "Anna",
+   "en": "Nein danke, das ist alles.",
+   "ar": "لا شكراً، هذا كل شيء.",
+   "start": 205.14,
+   "end": 207.3
+  },
+  {
+   "n": 51,
+   "speaker": "Jonas",
+   "en": "Wie viel Uhr ist es?",
+   "ar": "كم الساعة؟",
+   "start": 207.65,
+   "end": 209.29
+  },
+  {
+   "n": 52,
+   "speaker": "Anna",
+   "en": "Es ist Viertel nach drei.",
+   "ar": "الساعة الثالثة والربع.",
+   "start": 209.64,
+   "end": 211.84
+  },
+  {
+   "n": 53,
+   "speaker": "Jonas",
+   "en": "Um vier Uhr habe ich einen Termin.",
+   "ar": "في الرابعة عندي موعد.",
+   "start": 212.19,
+   "end": 214.95
+  },
+  {
+   "n": 54,
+   "speaker": "Anna",
+   "en": "Sie haben noch Zeit. Wir haben eine Dreiviertelstunde.",
+   "ar": "لا يزال لديك وقت. لدينا خمس وأربعون دقيقة.",
+   "start": 215.3,
+   "end": 219.62
+  },
+  {
+   "n": 55,
+   "speaker": "Jonas",
+   "en": "Gut. Und danach gehe ich zur Arbeit.",
+   "ar": "جيد. وبعد ذلك أذهب إلى العمل.",
+   "start": 219.97,
+   "end": 223.29
+  },
+  {
+   "n": 56,
+   "speaker": "Anna",
+   "en": "Wann fängst du an?",
+   "ar": "متى تبدأ؟",
+   "start": 223.64,
+   "end": 225.44
+  },
+  {
+   "n": 57,
+   "speaker": "Jonas",
+   "en": "Um halb fünf. Die Schule schließt um sechs Uhr.",
+   "ar": "في الرابعة والنصف. المدرسة تُغلق في السادسة.",
+   "start": 225.79,
+   "end": 230.15
+  },
+  {
+   "n": 58,
+   "speaker": "Kellner",
+   "en": "Hier bitte: ein Omelett und ein Sandwich.",
+   "ar": "تفضّلوا: عجّة وساندويتش.",
+   "start": 230.5,
+   "end": 233.98
+  },
+  {
+   "n": 59,
+   "speaker": "Anna",
+   "en": "Das sieht sehr gut aus. Danke!",
+   "ar": "هذا يبدو جيداً جداً. شكراً!",
+   "start": 234.33,
+   "end": 237.41
+  },
+  {
+   "n": 60,
+   "speaker": "Jonas",
+   "en": "Guten Appetit!",
+   "ar": "شهية طيبة!",
+   "start": 237.76,
+   "end": 239.6
+  },
+  {
+   "n": 61,
+   "speaker": "Anna",
+   "en": "Danke, ebenfalls.",
+   "ar": "شكراً، ولك أيضاً.",
+   "start": 239.95,
+   "end": 241.91
+  },
+  {
+   "n": 62,
+   "speaker": "Jonas",
+   "en": "Das Sandwich ist wirklich lecker.",
+   "ar": "الساندويتش لذيذ فعلاً.",
+   "start": 242.26,
+   "end": 244.98
+  },
+  {
+   "n": 63,
+   "speaker": "Anna",
+   "en": "Mein Omelett auch. Möchtest du probieren?",
+   "ar": "عجّتي أيضاً. هل تريد أن تتذوّق؟",
+   "start": 245.33,
+   "end": 248.25
+  },
+  {
+   "n": 64,
+   "speaker": "Jonas",
+   "en": "Gern. Mmh, sehr gut!",
+   "ar": "بكل سرور. مم، جيد جداً!",
+   "start": 248.6,
+   "end": 251.88
+  },
+  {
+   "n": 65,
+   "speaker": "Anna",
+   "en": "Die Rechnung, bitte!",
+   "ar": "الحساب، من فضلك!",
+   "start": 252.23,
+   "end": 253.83
+  },
+  {
+   "n": 66,
+   "speaker": "Kellner",
+   "en": "Zusammen oder getrennt?",
+   "ar": "معاً أم منفصلين؟",
+   "start": 254.18,
+   "end": 256.14
+  },
+  {
+   "n": 67,
+   "speaker": "Anna",
+   "en": "Getrennt, bitte.",
+   "ar": "منفصلين، من فضلك.",
+   "start": 256.49,
+   "end": 258.17
+  },
+  {
+   "n": 68,
+   "speaker": "Kellner",
+   "en": "Das Omelett und der Tee: zwölf Euro. Das Sandwich und der Kaffee: elf Euro.",
+   "ar": "العجّة والشاي: اثنا عشر يورو. والساندويتش والقهوة: أحد عشر يورو.",
+   "start": 258.52,
+   "end": 265.76
+  },
+  {
+   "n": 69,
+   "speaker": "Jonas",
+   "en": "Ich zahle mit Karte.",
+   "ar": "سأدفع بالبطاقة.",
+   "start": 266.11,
+   "end": 268.11
+  },
+  {
+   "n": 70,
+   "speaker": "Anna",
+   "en": "Ich habe Bargeld. Bitte schön.",
+   "ar": "معي نقداً. تفضّل.",
+   "start": 268.46,
+   "end": 271.18
+  },
+  {
+   "n": 71,
+   "speaker": "Kellner",
+   "en": "Danke. Stimmt so.",
+   "ar": "شكراً. احتفظ بالباقي.",
+   "start": 271.53,
+   "end": 273.45
+  },
+  {
+   "n": 72,
+   "speaker": "Anna",
+   "en": "Danke! Auf Wiedersehen.",
+   "ar": "شكراً! إلى اللقاء.",
+   "start": 273.8,
+   "end": 276.2
+  },
+  {
+   "n": 73,
+   "speaker": "Anna",
+   "en": "Das war der zweite Teil. Hören wir die Schlüsselsätze noch einmal.",
+   "ar": "كان هذا الجزء الثاني. لنستمع مرة أخرى إلى الجمل الأساسية.",
+   "start": 277.2,
+   "end": 281.84
+  },
+  {
+   "n": 74,
+   "speaker": "Anna",
+   "en": "Was haben Sie heute?",
+   "ar": "ماذا لديكم اليوم؟",
+   "start": 282.19,
+   "end": 283.83
+  },
+  {
+   "n": 75,
+   "speaker": "Anna",
+   "en": "Ich nehme das Omelett mit Käse.",
+   "ar": "سآخذ العجّة بالجبن.",
+   "start": 284.18,
+   "end": 286.62
+  },
+  {
+   "n": 76,
+   "speaker": "Anna",
+   "en": "Wie viel Uhr ist es?",
+   "ar": "كم الساعة؟",
+   "start": 286.97,
+   "end": 289.01
+  },
+  {
+   "n": 77,
+   "speaker": "Anna",
+   "en": "Es ist Viertel nach drei.",
+   "ar": "الساعة الثالثة والربع.",
+   "start": 289.36,
+   "end": 291.52
+  },
+  {
+   "n": 78,
+   "speaker": "Anna",
+   "en": "Die Rechnung, bitte!",
+   "ar": "الحساب، من فضلك!",
+   "start": 291.87,
+   "end": 293.51
+  },
+  {
+   "n": 79,
+   "speaker": "Anna",
+   "en": "Ich zahle mit Karte.",
+   "ar": "سأدفع بالبطاقة.",
+   "start": 293.86,
+   "end": 295.86
+  },
+  {
+   "n": 80,
+   "speaker": "Anna",
+   "en": "Die Uhrzeit: Es ist drei Uhr. Es ist halb vier. Es ist Viertel vor vier.",
+   "ar": "الوقت: الساعة الثالثة. الساعة الثالثة والنصف. الساعة الرابعة إلا ربعاً.",
+   "start": 296.21,
+   "end": 303.93
+  },
+  {
+   "n": 81,
+   "speaker": "Anna",
+   "en": "«um» mit der Uhrzeit: um vier Uhr, um halb fünf, um sechs Uhr.",
+   "ar": "«um» مع الوقت: «um vier Uhr»، «um halb fünf»، «um sechs Uhr».",
+   "start": 304.28,
+   "end": 310.76
+  },
+  {
+   "n": 82,
+   "speaker": "Anna",
+   "en": "«zusammen» oder «getrennt»: Zusammen bitte. Getrennt, bitte.",
+   "ar": "«zusammen» أو «getrennt»: معاً، من فضلك. منفصلين، من فضلك.",
+   "start": 311.11,
+   "end": 316.35
+  },
+  {
+   "n": 83,
+   "speaker": "Jonas",
+   "en": "Also, die Uhrzeit. Hör gut zu.",
+   "ar": "إذن، الوقت. استمع جيداً.",
+   "start": 317.35,
+   "end": 320.39
+  },
+  {
+   "n": 84,
+   "speaker": "Jonas",
+   "en": "Es ist ein Uhr.",
+   "ar": "الساعة الواحدة.",
+   "start": 320.74,
+   "end": 322.78
+  },
+  {
+   "n": 85,
+   "speaker": "Jonas",
+   "en": "Es ist zwei Uhr.",
+   "ar": "الساعة الثانية.",
+   "start": 323.13,
+   "end": 324.89
+  },
+  {
+   "n": 86,
+   "speaker": "Jonas",
+   "en": "Es ist halb drei. Das heißt zwei Uhr dreißig.",
+   "ar": "الساعة الثانية والنصف. أي الثانية وثلاثون دقيقة.",
+   "start": 325.24,
+   "end": 329.56
+  },
+  {
+   "n": 87,
+   "speaker": "Jonas",
+   "en": "Es ist Viertel nach drei. Das heißt drei Uhr fünfzehn.",
+   "ar": "الساعة الثالثة والربع. أي الثالثة وخمس عشرة دقيقة.",
+   "start": 329.91,
+   "end": 334.47
+  },
+  {
+   "n": 88,
+   "speaker": "Jonas",
+   "en": "Es ist Viertel vor vier. Das heißt drei Uhr fünfundvierzig.",
+   "ar": "الساعة الرابعة إلا ربعاً. أي الثالثة وخمس وأربعون دقيقة.",
+   "start": 334.82,
+   "end": 340.3
+  },
+  {
+   "n": 89,
+   "speaker": "Jonas",
+   "en": "Es ist zwölf Uhr. Das ist Mittag.",
+   "ar": "الساعة الثانية عشرة. هذا منتصف النهار.",
+   "start": 340.65,
+   "end": 344.17
+  },
+  {
+   "n": 90,
+   "speaker": "Jonas",
+   "en": "Es ist Mitternacht. Das ist null Uhr.",
+   "ar": "منتصف الليل. أي الساعة صفر.",
+   "start": 344.52,
+   "end": 348.08
+  },
+  {
+   "n": 91,
+   "speaker": "Anna",
+   "en": "Das ist schwierig. «Halb drei» heißt zwei Uhr dreißig!",
+   "ar": "هذا صعب. «halb drei» تعني الثانية والنصف!",
+   "start": 348.43,
+   "end": 353.91
+  },
+  {
+   "n": 92,
+   "speaker": "Jonas",
+   "en": "Ja, im Deutschen ist «halb» immer die halbe Stunde davor.",
+   "ar": "نعم، في الألمانية «halb» تعني النصف قبل الساعة المذكورة.",
+   "start": 354.26,
+   "end": 358.38
+  },
+  {
+   "n": 93,
+   "speaker": "Anna",
+   "en": "Also: halb acht ist sieben Uhr dreißig.",
+   "ar": "إذن: «halb acht» هي السابعة والنصف.",
+   "start": 358.73,
+   "end": 362.61
+  },
+  {
+   "n": 94,
+   "speaker": "Jonas",
+   "en": "Genau! Und um wie viel Uhr fährt dein Zug?",
+   "ar": "بالضبط! وفي أي ساعة يذهب قطارك؟",
+   "start": 362.96,
+   "end": 366.68
+  },
+  {
+   "n": 95,
+   "speaker": "Anna",
+   "en": "Um Viertel vor neun.",
+   "ar": "في التاسعة إلا ربعاً.",
+   "start": 367.03,
+   "end": 369.27
+  },
+  {
+   "n": 96,
+   "speaker": "Jonas",
+   "en": "Und wann kommst du zurück?",
+   "ar": "ومتى تعودين؟",
+   "start": 369.62,
+   "end": 371.82
+  },
+  {
+   "n": 97,
+   "speaker": "Anna",
+   "en": "Um halb sieben am Abend.",
+   "ar": "في السادسة والنصف مساءً.",
+   "start": 372.17,
+   "end": 374.77
+  },
+  {
+   "n": 98,
+   "speaker": "Jonas",
+   "en": "Gut. Dann sehen wir uns morgen.",
+   "ar": "جيد. إذن نلتقي غداً.",
+   "start": 375.12,
+   "end": 377.36
+  },
+  {
+   "n": 99,
+   "speaker": "Anna",
+   "en": "Um zehn Uhr, wie immer?",
+   "ar": "في العاشرة، كالمعتاد؟",
+   "start": 377.71,
+   "end": 379.79
+  },
+  {
+   "n": 100,
+   "speaker": "Jonas",
+   "en": "Um zehn Uhr. Bis morgen!",
+   "ar": "في العاشرة. إلى الغد!",
+   "start": 380.14,
+   "end": 382.86
+  },
+  {
+   "n": 101,
+   "speaker": "Anna",
+   "en": "Bis morgen!",
+   "ar": "إلى الغد!",
+   "start": 383.21,
+   "end": 384.65
+  },
+  {
+   "n": 102,
+   "speaker": "Anna",
+   "en": "Das war der dritte Teil. Hören wir die Uhrzeiten noch einmal, langsam.",
+   "ar": "كان هذا الجزء الثالث. لنستمع مرة أخرى إلى الأوقات، ببطء.",
+   "start": 385.65,
+   "end": 391.17
+  },
+  {
+   "n": 103,
+   "speaker": "Anna",
+   "en": "Es ist sieben Uhr.",
+   "ar": "الساعة السابعة.",
+   "start": 391.52,
+   "end": 393.28
+  },
+  {
+   "n": 104,
+   "speaker": "Anna",
+   "en": "Es ist halb acht.",
+   "ar": "الساعة السابعة والنصف.",
+   "start": 393.63,
+   "end": 395.55
+  },
+  {
+   "n": 105,
+   "speaker": "Anna",
+   "en": "Es ist Viertel nach acht.",
+   "ar": "الساعة الثامنة والربع.",
+   "start": 395.9,
+   "end": 398.06
+  },
+  {
+   "n": 106,
+   "speaker": "Anna",
+   "en": "Es ist Viertel vor neun.",
+   "ar": "الساعة التاسعة إلا ربعاً.",
+   "start": 398.41,
+   "end": 400.57
+  },
+  {
+   "n": 107,
+   "speaker": "Anna",
+   "en": "Es ist zehn Uhr dreißig.",
+   "ar": "الساعة العاشرة وثلاثون دقيقة.",
+   "start": 400.92,
+   "end": 403.28
+  },
+  {
+   "n": 108,
+   "speaker": "Anna",
+   "en": "Es ist Mittag.",
+   "ar": "منتصف النهار.",
+   "start": 403.63,
+   "end": 405.07
+  },
+  {
+   "n": 109,
+   "speaker": "Anna",
+   "en": "«halb» heißt dreißig Minuten vor der genannten Stunde: halb acht ist sieben Uhr dreißig.",
+   "ar": "«halb» تعني ثلاثين دقيقة قبل الساعة المذكورة: «halb acht» هي السابعة والنصف.",
+   "start": 405.42,
+   "end": 412.9
+  },
+  {
+   "n": 110,
+   "speaker": "Anna",
+   "en": "«Viertel nach» und «Viertel vor»: Viertel nach drei, Viertel vor vier.",
+   "ar": "«Viertel nach» و«Viertel vor»: «Viertel nach drei»، «Viertel vor vier».",
+   "start": 413.25,
+   "end": 420.45
+  },
+  {
+   "n": 111,
+   "speaker": "Anna",
+   "en": "Die Frage: Wie viel Uhr ist es? Oder: Wie spät ist es?",
+   "ar": "السؤال: كم الساعة؟ أو: كم الوقت؟",
+   "start": 420.8,
+   "end": 426.32
+  },
+  {
+   "n": 112,
+   "speaker": "Anna",
+   "en": "Jetzt die Übung. Zuerst zehn Wörter, dann vier Fragen, dann acht Sätze zum Nachsprechen.",
+   "ar": "الآن التدريب. أولاً عشر كلمات، ثم أربعة أسئلة، ثم ثماني جمل نكرّرها.",
+   "start": 427.32,
+   "end": 434.68
+  },
+  {
+   "n": 113,
+   "speaker": "Anna",
+   "en": "Eins: das Café. Das Café ist neu. Sprechen Sie nach: das Café.",
+   "ar": "واحد: المقهى. المقهى جديد. كرّروا: المقهى.",
+   "start": 435.03,
+   "end": 442.23
+  },
+  {
+   "n": 114,
+   "speaker": "Anna",
+   "en": "Zwei: der Tee. Ich trinke Tee mit Minze. Sprechen Sie nach: der Tee.",
+   "ar": "اثنان: الشاي. أشرب الشاي بالنعناع. كرّروا: الشاي.",
+   "start": 442.58,
+   "end": 450.7
+  },
+  {
+   "n": 115,
+   "speaker": "Anna",
+   "en": "Drei: der Kaffee. Der Kaffee ist heiß. Sprechen Sie nach: der Kaffee.",
+   "ar": "ثلاثة: القهوة. القهوة ساخنة. كرّروا: القهوة.",
+   "start": 451.05,
+   "end": 459.45
+  },
+  {
+   "n": 116,
+   "speaker": "Anna",
+   "en": "Vier: das Wasser. Ein Glas Wasser, bitte. Sprechen Sie nach: das Wasser.",
+   "ar": "أربعة: الماء. كوب ماء، من فضلك. كرّروا: الماء.",
+   "start": 459.8,
+   "end": 467.4
+  },
+  {
+   "n": 117,
+   "speaker": "Anna",
+   "en": "Fünf: das Omelett. Das Omelett ist mit Käse. Sprechen Sie nach: das Omelett.",
+   "ar": "خمسة: العجّة. العجّة بالجبن. كرّروا: العجّة.",
+   "start": 467.75,
+   "end": 476.11
+  },
+  {
+   "n": 118,
+   "speaker": "Anna",
+   "en": "Sechs: die Rechnung. Die Rechnung, bitte. Sprechen Sie nach: die Rechnung.",
+   "ar": "ستة: الحساب. الحساب، من فضلك. كرّروا: الحساب.",
+   "start": 476.46,
+   "end": 482.98
+  },
+  {
+   "n": 119,
+   "speaker": "Anna",
+   "en": "Sieben: die Uhr. Die Uhr ist neu. Sprechen Sie nach: die Uhr.",
+   "ar": "سبعة: الساعة. الساعة جديدة. كرّروا: الساعة.",
+   "start": 483.33,
+   "end": 491.65
+  },
+  {
+   "n": 120,
+   "speaker": "Anna",
+   "en": "Acht: der Termin. Ich habe einen Termin um vier. Sprechen Sie nach: der Termin.",
+   "ar": "ثمانية: الموعد. عندي موعد في الرابعة. كرّروا: الموعد.",
+   "start": 492.0,
+   "end": 500.76
+  },
+  {
+   "n": 121,
+   "speaker": "Anna",
+   "en": "Neun: die Karte. Ich zahle mit Karte. Sprechen Sie nach: die Karte.",
+   "ar": "تسعة: البطاقة. أدفع بالبطاقة. كرّروا: البطاقة.",
+   "start": 501.11,
+   "end": 508.03
+  },
+  {
+   "n": 122,
+   "speaker": "Anna",
+   "en": "Zehn: das Geld. Ich habe kein Bargeld. Sprechen Sie nach: das Geld.",
+   "ar": "عشرة: المال. ليس معي نقود. كرّروا: المال.",
+   "start": 508.38,
+   "end": 515.94
+  },
+  {
+   "n": 123,
+   "speaker": "Anna",
+   "en": "Gut. Jetzt vier Fragen. Ich höre die Frage, ich antworte laut, dann höre ich die Antwort. Sie haben vier Sekunden.",
+   "ar": "حسناً. الآن أربعة أسئلة. أسمع السؤال، وأجيب بصوت عالٍ، ثم أسمع الجواب. لديكم أربع ثوانٍ.",
+   "start": 516.94,
+   "end": 527.14
+  },
+  {
+   "n": 124,
+   "speaker": "Anna",
+   "en": "Was trinkt Anna? Ihre Runde.",
+   "ar": "ماذا تشرب آنا؟ دوركم.",
+   "start": 527.49,
+   "end": 530.05
+  },
+  {
+   "n": 125,
+   "speaker": "Anna",
+   "en": "Einen Tee mit Minze.",
+   "ar": "شاياً بالنعناع.",
+   "start": 535.73,
+   "end": 537.73
+  },
+  {
+   "n": 126,
+   "speaker": "Anna",
+   "en": "Was isst Jonas? Ihre Runde.",
+   "ar": "ماذا يأكل يوناس؟ دوركم.",
+   "start": 538.08,
+   "end": 541.16
+  },
+  {
+   "n": 127,
+   "speaker": "Anna",
+   "en": "Ein Sandwich mit Hähnchen.",
+   "ar": "ساندويتش بالدجاج.",
+   "start": 546.84,
+   "end": 549.08
+  },
+  {
+   "n": 128,
+   "speaker": "Anna",
+   "en": "Wie viel Uhr ist es im Café? Ihre Runde.",
+   "ar": "كم الساعة في المقهى؟ دوركم.",
+   "start": 549.43,
+   "end": 553.03
+  },
+  {
+   "n": 129,
+   "speaker": "Anna",
+   "en": "Es ist Viertel nach drei.",
+   "ar": "الساعة الثالثة والربع.",
+   "start": 558.71,
+   "end": 560.75
+  },
+  {
+   "n": 130,
+   "speaker": "Anna",
+   "en": "Wann hat Jonas einen Termin? Ihre Runde.",
+   "ar": "متى موعد يوناس؟ دوركم.",
+   "start": 561.1,
+   "end": 564.74
+  },
+  {
+   "n": 131,
+   "speaker": "Anna",
+   "en": "Um vier Uhr.",
+   "ar": "في الرابعة.",
+   "start": 570.42,
+   "end": 571.94
+  },
+  {
+   "n": 132,
+   "speaker": "Anna",
+   "en": "Hören wir die vier Antworten noch einmal, ohne Pause.",
+   "ar": "لنستمع مرة أخرى إلى الأجوبة الأربعة، دون توقّف.",
+   "start": 572.94,
+   "end": 576.78
+  },
+  {
+   "n": 133,
+   "speaker": "Anna",
+   "en": "Einen Tee mit Minze.",
+   "ar": "شاياً بالنعناع.",
+   "start": 577.13,
+   "end": 579.49
+  },
+  {
+   "n": 134,
+   "speaker": "Anna",
+   "en": "Ein Sandwich mit Hähnchen.",
+   "ar": "ساندويتش بالدجاج.",
+   "start": 579.84,
+   "end": 582.12
+  },
+  {
+   "n": 135,
+   "speaker": "Anna",
+   "en": "Es ist Viertel nach drei.",
+   "ar": "الساعة الثالثة والربع.",
+   "start": 582.47,
+   "end": 584.51
+  },
+  {
+   "n": 136,
+   "speaker": "Anna",
+   "en": "Um vier Uhr.",
+   "ar": "في الرابعة.",
+   "start": 584.86,
+   "end": 586.46
+  },
+  {
+   "n": 137,
+   "speaker": "Anna",
+   "en": "Jetzt ein kleines Gespräch im Café. Hören Sie, dann sprechen Sie jeden Satz nach.",
+   "ar": "الآن حوار صغير في المقهى. استمعوا، ثم كرّروا كل جملة.",
+   "start": 587.46,
+   "end": 594.22
+  },
+  {
+   "n": 138,
+   "speaker": "Kellner",
+   "en": "Guten Tag! Was möchten Sie?",
+   "ar": "نهاركم سعيد! ماذا تريدون؟",
+   "start": 594.57,
+   "end": 597.05
+  },
+  {
+   "n": 139,
+   "speaker": "Anna",
+   "en": "Einen Kaffee, bitte.",
+   "ar": "قهوة، من فضلك.",
+   "start": 597.4,
+   "end": 599.32
+  },
+  {
+   "n": 140,
+   "speaker": "Kellner",
+   "en": "Mit Milch oder ohne?",
+   "ar": "بالحليب أم بدون؟",
+   "start": 599.67,
+   "end": 601.91
+  },
+  {
+   "n": 141,
+   "speaker": "Anna",
+   "en": "Mit Milch, bitte. Und ein Croissant.",
+   "ar": "بالحليب، من فضلك. وكرواسون.",
+   "start": 602.26,
+   "end": 605.34
+  },
+  {
+   "n": 142,
+   "speaker": "Kellner",
+   "en": "Möchten Sie sonst noch etwas?",
+   "ar": "هل تريدون شيئاً آخر؟",
+   "start": 605.69,
+   "end": 608.09
+  },
+  {
+   "n": 143,
+   "speaker": "Anna",
+   "en": "Nein danke. Was macht das?",
+   "ar": "لا شكراً. كم المجموع؟",
+   "start": 608.44,
+   "end": 611.04
+  },
+  {
+   "n": 144,
+   "speaker": "Kellner",
+   "en": "Vier Euro fünfzig.",
+   "ar": "أربعة يورو وخمسون سنتاً.",
+   "start": 611.39,
+   "end": 613.43
+  },
+  {
+   "n": 145,
+   "speaker": "Anna",
+   "en": "Bitte schön. Danke!",
+   "ar": "تفضّل. شكراً!",
+   "start": 613.78,
+   "end": 616.14
+  },
+  {
+   "n": 146,
+   "speaker": "Anna",
+   "en": "Noch einmal, etwas schneller.",
+   "ar": "مرة أخرى، أسرع قليلاً.",
+   "start": 617.14,
+   "end": 619.26
+  },
+  {
+   "n": 147,
+   "speaker": "Kellner",
+   "en": "Guten Tag! Was möchten Sie?",
+   "ar": "نهاركم سعيد! ماذا تريدون؟",
+   "start": 619.61,
+   "end": 622.05
+  },
+  {
+   "n": 148,
+   "speaker": "Anna",
+   "en": "Einen Kaffee, bitte.",
+   "ar": "قهوة، من فضلك.",
+   "start": 622.4,
+   "end": 624.12
+  },
+  {
+   "n": 149,
+   "speaker": "Kellner",
+   "en": "Mit Milch oder ohne?",
+   "ar": "بالحليب أم بدون؟",
+   "start": 624.47,
+   "end": 626.91
+  },
+  {
+   "n": 150,
+   "speaker": "Anna",
+   "en": "Mit Milch, bitte. Und ein Croissant.",
+   "ar": "بالحليب، من فضلك. وكرواسون.",
+   "start": 627.26,
+   "end": 630.38
+  },
+  {
+   "n": 151,
+   "speaker": "Anna",
+   "en": "Schnelle Wiederholung. Vier Fragen zur Geschichte, und die Antwort nach jeder Frage.",
+   "ar": "مراجعة سريعة. أربعة أسئلة عن القصة، والجواب بعد كل سؤال.",
+   "start": 631.38,
+   "end": 637.98
+  },
+  {
+   "n": 152,
+   "speaker": "Anna",
+   "en": "Wo sind Anna und Jonas? Ihre Runde.",
+   "ar": "أين آنا ويوناس؟ دوركم.",
+   "start": 638.33,
+   "end": 641.53
+  },
+  {
+   "n": 153,
+   "speaker": "Anna",
+   "en": "In einem neuen Café.",
+   "ar": "في مقهى جديد.",
+   "start": 647.21,
+   "end": 649.41
+  },
+  {
+   "n": 154,
+   "speaker": "Anna",
+   "en": "Was isst Anna? Ihre Runde.",
+   "ar": "ماذا تأكل آنا؟ دوركم.",
+   "start": 649.76,
+   "end": 652.92
+  },
+  {
+   "n": 155,
+   "speaker": "Anna",
+   "en": "Ein Omelett mit Käse.",
+   "ar": "عجّة بالجبن.",
+   "start": 658.6,
+   "end": 660.76
+  },
+  {
+   "n": 156,
+   "speaker": "Anna",
+   "en": "Wie zahlen sie? Ihre Runde.",
+   "ar": "كيف يدفعان؟ دوركم.",
+   "start": 661.11,
+   "end": 663.91
+  },
+  {
+   "n": 157,
+   "speaker": "Anna",
+   "en": "Getrennt: Jonas mit Karte, Anna bar.",
+   "ar": "منفصلين: يوناس بالبطاقة وآنا نقداً.",
+   "start": 669.59,
+   "end": 673.79
+  },
+  {
+   "n": 158,
+   "speaker": "Anna",
+   "en": "Wann beginnt Jonas am Nachmittag? Ihre Runde.",
+   "ar": "متى يبدأ يوناس بعد الظهر؟ دوركم.",
+   "start": 674.14,
+   "end": 677.74
+  },
+  {
+   "n": 159,
+   "speaker": "Anna",
+   "en": "Um halb fünf.",
+   "ar": "في الرابعة والنصف.",
+   "start": 683.42,
+   "end": 685.22
+  },
+  {
+   "n": 160,
+   "speaker": "Anna",
+   "en": "Ein letzter Punkt: «halb» in der Uhrzeit. Hören Sie den Unterschied.",
+   "ar": "نقطة أخيرة: «halb» في الوقت. استمعوا إلى الفرق.",
+   "start": 686.22,
+   "end": 691.9
+  },
+  {
+   "n": 161,
+   "speaker": "Anna",
+   "en": "Es ist halb drei. Das ist zwei Uhr dreißig.",
+   "ar": "الساعة الثانية والنصف. أي الثانية وثلاثون دقيقة.",
+   "start": 692.25,
+   "end": 697.05
+  },
+  {
+   "n": 162,
+   "speaker": "Anna",
+   "en": "Es ist halb vier. Das ist drei Uhr dreißig.",
+   "ar": "الساعة الثالثة والنصف. أي الثالثة وثلاثون دقيقة.",
+   "start": 697.4,
+   "end": 701.76
+  },
+  {
+   "n": 163,
+   "speaker": "Anna",
+   "en": "«Halb» ist immer die halbe Stunde vor der genannten Uhr: halb drei heißt zwei Uhr dreißig.",
+   "ar": "«halb» تعني دائماً النصف قبل الساعة المذكورة: «halb drei» أي الثانية والنصف.",
+   "start": 702.11,
+   "end": 710.15
+  },
+  {
+   "n": 164,
+   "speaker": "Anna",
+   "en": "Acht Sätze zum Schluss. Sprechen Sie nach, ohne zu lesen.",
+   "ar": "ثماني جمل للنهاية. كرّروا بعدي، دون قراءة.",
+   "start": 711.15,
+   "end": 716.35
+  },
+  {
+   "n": 165,
+   "speaker": "Anna",
+   "en": "Einen Tee mit Minze, bitte.",
+   "ar": "شاياً بالنعناع، من فضلك.",
+   "start": 716.7,
+   "end": 719.18
+  },
+  {
+   "n": 166,
+   "speaker": "Anna",
+   "en": "Ich möchte einen Kaffee mit Milch.",
+   "ar": "أريد قهوة بالحليب.",
+   "start": 719.53,
+   "end": 722.13
+  },
+  {
+   "n": 167,
+   "speaker": "Anna",
+   "en": "Wie viel Uhr ist es?",
+   "ar": "كم الساعة؟",
+   "start": 722.48,
+   "end": 724.36
+  },
+  {
+   "n": 168,
+   "speaker": "Anna",
+   "en": "Es ist Viertel nach drei.",
+   "ar": "الساعة الثالثة والربع.",
+   "start": 724.71,
+   "end": 726.59
+  },
+  {
+   "n": 169,
+   "speaker": "Anna",
+   "en": "Ich habe einen Termin um vier Uhr.",
+   "ar": "عندي موعد في الرابعة.",
+   "start": 726.94,
+   "end": 729.9
+  },
+  {
+   "n": 170,
+   "speaker": "Anna",
+   "en": "Die Rechnung, bitte.",
+   "ar": "الحساب، من فضلك.",
+   "start": 730.25,
+   "end": 731.85
+  },
+  {
+   "n": 171,
+   "speaker": "Anna",
+   "en": "Ich zahle mit Karte.",
+   "ar": "أدفع بالبطاقة.",
+   "start": 732.2,
+   "end": 734.04
+  },
+  {
+   "n": 172,
+   "speaker": "Anna",
+   "en": "Vielen Dank, auf Wiedersehen!",
+   "ar": "شكراً جزيلاً، إلى اللقاء!",
+   "start": 734.39,
+   "end": 736.75
+  },
+  {
+   "n": 173,
+   "speaker": "Anna",
+   "en": "Letzte Übung: sechs Sätze, um etwas zu bestellen.",
+   "ar": "آخر تدريب: ست جمل للطلب.",
+   "start": 737.75,
+   "end": 741.83
+  },
+  {
+   "n": 174,
+   "speaker": "Anna",
+   "en": "Ich möchte ein Sandwich mit Käse.",
+   "ar": "أريد ساندويتش جبن، من فضلك.",
+   "start": 742.18,
+   "end": 745.02
+  },
+  {
+   "n": 175,
+   "speaker": "Anna",
+   "en": "Haben Sie Orangensaft?",
+   "ar": "هل لديكم عصير برتقال؟",
+   "start": 745.37,
+   "end": 747.49
+  },
+  {
+   "n": 176,
+   "speaker": "Anna",
+   "en": "Zwei Croissants, bitte.",
+   "ar": "كرواسانان، من فضلك.",
+   "start": 747.84,
+   "end": 749.96
+  },
+  {
+   "n": 177,
+   "speaker": "Anna",
+   "en": "Das ist alles, danke.",
+   "ar": "هذا كل شيء، شكراً.",
+   "start": 750.31,
+   "end": 752.27
+  },
+  {
+   "n": 178,
+   "speaker": "Anna",
+   "en": "Was macht das zusammen?",
+   "ar": "كم المجموع؟",
+   "start": 752.62,
+   "end": 754.58
+  },
+  {
+   "n": 179,
+   "speaker": "Anna",
+   "en": "Bis bald, schönen Tag noch!",
+   "ar": "إلى قريب، نهاركم سعيد!",
+   "start": 754.93,
+   "end": 757.45
+  },
+  {
+   "n": 180,
+   "speaker": "Anna",
+   "en": "Jetzt ist Zeit für die Wiederholung. Zehn wichtige Sätze aus der Geschichte von heute.",
+   "ar": "الآن وقت المراجعة. عشر جمل أساسية من قصة اليوم.",
+   "start": 758.45,
+   "end": 764.17
+  },
+  {
+   "n": 181,
+   "speaker": "Anna",
+   "en": "Ich sage jeden Satz zweimal. Beim zweiten Mal sprechen Sie mit.",
+   "ar": "أقول كل جملة مرتين. في المرة الثانية قولوها معي.",
+   "start": 764.52,
+   "end": 769.8
+  },
+  {
+   "n": 182,
+   "speaker": "Anna",
+   "en": "Nummer eins. Einen Tee mit Minze, bitte.",
+   "ar": "رقم واحد. شاياً بالنعناع، من فضلك.",
+   "start": 770.15,
+   "end": 773.91
+  },
+  {
+   "n": 183,
+   "speaker": "Anna",
+   "en": "Noch einmal: Einen Tee mit Minze, bitte. Ihre Runde.",
+   "ar": "مرة أخرى: شاياً بالنعناع، من فضلك. دوركم.",
+   "start": 774.26,
+   "end": 779.42
+  },
+  {
+   "n": 184,
+   "speaker": "Anna",
+   "en": "Nummer zwei. Ich möchte einen Kaffee mit Milch.",
+   "ar": "رقم اثنان. أريد قهوة بالحليب.",
+   "start": 785.1,
+   "end": 789.38
+  },
+  {
+   "n": 185,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich möchte einen Kaffee mit Milch. Ihre Runde.",
+   "ar": "مرة أخرى: أريد قهوة بالحليب. دوركم.",
+   "start": 789.73,
+   "end": 795.89
+  },
+  {
+   "n": 186,
+   "speaker": "Anna",
+   "en": "Nummer drei. Was möchten Sie trinken?",
+   "ar": "رقم ثلاثة. ماذا تريدون أن تشربوا؟",
+   "start": 801.57,
+   "end": 804.85
+  },
+  {
+   "n": 187,
+   "speaker": "Anna",
+   "en": "Noch einmal: Was möchten Sie trinken? Ihre Runde.",
+   "ar": "مرة أخرى: ماذا تريدون أن تشربوا؟ دوركم.",
+   "start": 805.2,
+   "end": 809.56
+  },
+  {
+   "n": 188,
+   "speaker": "Anna",
+   "en": "Nummer vier. Ich nehme das Omelett mit Käse.",
+   "ar": "رقم أربعة. سآخذ العجّة بالجبن.",
+   "start": 815.24,
+   "end": 819.44
+  },
+  {
+   "n": 189,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich nehme das Omelett mit Käse. Ihre Runde.",
+   "ar": "مرة أخرى: سآخذ العجّة بالجبن. دوركم.",
+   "start": 819.79,
+   "end": 824.99
+  },
+  {
+   "n": 190,
+   "speaker": "Anna",
+   "en": "Nummer fünf. Wie viel Uhr ist es?",
+   "ar": "رقم خمسة. كم الساعة؟",
+   "start": 830.67,
+   "end": 834.15
+  },
+  {
+   "n": 191,
+   "speaker": "Anna",
+   "en": "Noch einmal: Wie viel Uhr ist es? Ihre Runde.",
+   "ar": "مرة أخرى: كم الساعة؟ دوركم.",
+   "start": 834.5,
+   "end": 838.7
+  },
+  {
+   "n": 192,
+   "speaker": "Anna",
+   "en": "Nummer sechs. Es ist Viertel nach drei.",
+   "ar": "رقم ستة. الساعة الثالثة والربع.",
+   "start": 844.38,
+   "end": 848.06
+  },
+  {
+   "n": 193,
+   "speaker": "Anna",
+   "en": "Noch einmal: Es ist Viertel nach drei. Ihre Runde.",
+   "ar": "مرة أخرى: الساعة الثالثة والربع. دوركم.",
+   "start": 848.41,
+   "end": 853.45
+  },
+  {
+   "n": 194,
+   "speaker": "Anna",
+   "en": "Nummer sieben. Um vier Uhr habe ich einen Termin.",
+   "ar": "رقم سبعة. في الرابعة عندي موعد.",
+   "start": 859.13,
+   "end": 863.41
+  },
+  {
+   "n": 195,
+   "speaker": "Anna",
+   "en": "Noch einmal: Um vier Uhr habe ich einen Termin. Ihre Runde.",
+   "ar": "مرة أخرى: في الرابعة عندي موعد. دوركم.",
+   "start": 863.76,
+   "end": 871.0
+  },
+  {
+   "n": 196,
+   "speaker": "Anna",
+   "en": "Nummer acht. Die Rechnung, bitte.",
+   "ar": "رقم ثمانية. الحساب، من فضلك.",
+   "start": 876.68,
+   "end": 879.52
+  },
+  {
+   "n": 197,
+   "speaker": "Anna",
+   "en": "Noch einmal: Die Rechnung, bitte. Ihre Runde.",
+   "ar": "مرة أخرى: الحساب، من فضلك. دوركم.",
+   "start": 879.87,
+   "end": 884.03
+  },
+  {
+   "n": 198,
+   "speaker": "Anna",
+   "en": "Nummer neun. Zusammen oder getrennt?",
+   "ar": "رقم تسعة. معاً أم منفصلين؟",
+   "start": 889.71,
+   "end": 892.87
+  },
+  {
+   "n": 199,
+   "speaker": "Anna",
+   "en": "Noch einmal: Zusammen oder getrennt? Ihre Runde.",
+   "ar": "مرة أخرى: معاً أم منفصلين؟ دوركم.",
+   "start": 893.22,
+   "end": 897.26
+  },
+  {
+   "n": 200,
+   "speaker": "Anna",
+   "en": "Nummer zehn. Ich zahle mit Karte.",
+   "ar": "رقم عشرة. أدفع بالبطاقة.",
+   "start": 902.94,
+   "end": 906.06
+  },
+  {
+   "n": 201,
+   "speaker": "Anna",
+   "en": "Noch einmal: Ich zahle mit Karte. Ihre Runde.",
+   "ar": "مرة أخرى: أدفع بالبطاقة. دوركم.",
+   "start": 906.41,
+   "end": 911.17
+  },
+  {
+   "n": 202,
+   "speaker": "Anna",
+   "en": "Das sind Ihre Hausaufgaben für heute.",
+   "ar": "وهذه واجباتكم اليوم.",
+   "start": 912.17,
+   "end": 915.05
+  },
+  {
+   "n": 203,
+   "speaker": "Anna",
+   "en": "Aufgabe eins: bestellen Sie im Café einen Kaffee und ein Wasser.",
+   "ar": "الواجب الأول: اطلبوا في المقهى قهوة وماءً.",
+   "start": 915.4,
+   "end": 921.68
+  },
+  {
+   "n": 204,
+   "speaker": "Anna",
+   "en": "Aufgabe zwei: sagen Sie die Uhrzeit: halb vier, Viertel nach fünf, Viertel vor acht.",
+   "ar": "الواجب الثاني: قولوا الوقت: الرابعة والنصف، الخامسة والربع، الثامنة إلا ربعاً.",
+   "start": 922.03,
+   "end": 932.31
+  },
+  {
+   "n": 205,
+   "speaker": "Anna",
+   "en": "Aufgabe drei: schreiben Sie drei Sätze über Ihr Frühstück.",
+   "ar": "الواجب الثالث: اكتبوا ثلاث جمل عن فطوركم.",
+   "start": 932.66,
+   "end": 938.14
+  },
+  {
+   "n": 206,
+   "speaker": "Anna",
+   "en": "Aufgabe vier: fragen Sie nach der Rechnung.",
+   "ar": "الواجب الرابع: اسألوا عن الحساب.",
+   "start": 938.49,
+   "end": 942.37
+  },
+  {
+   "n": 207,
+   "speaker": "Anna",
+   "en": "Sprechen Sie Ihre Sätze heute dreimal laut. Laut ist das Geheimnis.",
+   "ar": "قولوا جملكم بصوت عالٍ ثلاث مرات اليوم. الصوت العالي هو السر.",
+   "start": 942.72,
+   "end": 948.24
+  },
+  {
+   "n": 208,
+   "speaker": "Anna",
+   "en": "Wenn einige Teile schwierig waren, hören Sie die Folge morgen noch einmal.",
+   "ar": "إذا كانت بعض الأجزاء صعبة، فاستمعوا إلى الحلقة مرة أخرى غداً.",
+   "start": 948.59,
+   "end": 954.11
+  },
+  {
+   "n": 209,
+   "speaker": "Anna",
+   "en": "In der nächsten Folge geht Anna zum Arzt und dann in die Apotheke.",
+   "ar": "في الحلقة القادمة، تذهب آنا إلى الطبيب ثم إلى الصيدلية.",
+   "start": 954.46,
+   "end": 959.74
+  },
+  {
+   "n": 210,
+   "speaker": "Anna",
+   "en": "Dieser Podcast ist Teil Ihrer Reise mit Ihren täglichen Videos.",
+   "ar": "هذا البودكاست جزء من رحلتكم مع فيديوهاتكم اليومية.",
+   "start": 960.09,
+   "end": 965.25
+  },
+  {
+   "n": 211,
+   "speaker": "Anna",
+   "en": "Sehen Sie Ihr Video jeden Tag, lernen Sie Ihre Sätze und hören Sie den Podcast.",
+   "ar": "شاهدوا فيديوكم كل يوم، واحفظوا جملكم، واستمعوا إلى البودكاست.",
+   "start": 965.6,
+   "end": 972.72
+  },
+  {
+   "n": 212,
+   "speaker": "Anna",
+   "en": "Stück für Stück, Tag für Tag werden Sie Deutsch sprechen.",
+   "ar": "شيئاً فشيئاً، ويوماً بعد يوم، ستتحدثون الألمانية.",
+   "start": 973.07,
+   "end": 978.19
+  },
+  {
+   "n": 213,
+   "speaker": "Anna",
+   "en": "Danke, dass Sie «Deutsch Einfach» gehört haben, Niveau A1.",
+   "ar": "شكراً لاستماعكم إلى «دويتش أينفاخ»، المستوى المبتدئ الأول.",
+   "start": 978.54,
+   "end": 984.54
+  },
+  {
+   "n": 214,
+   "speaker": "Anna",
+   "en": "Weiter üben, weiter lächeln, bis bald.",
+   "ar": "واصلوا التدريب، وواصلوا الابتسامة، وإلى لقاء قريب.",
+   "start": 984.89,
+   "end": 988.89
+  },
+  {
+   "n": 215,
+   "speaker": "Anna",
+   "en": "Ein letztes Mal unser Motto: hören, wiederholen, behalten.",
+   "ar": "مرة أخيرة، شعارنا: استمعوا، كرّروا، احفظوا.",
+   "start": 989.24,
+   "end": 994.48
+  },
+  {
+   "n": 216,
+   "speaker": "Anna",
+   "en": "Hören. Wiederholen. Behalten.",
+   "ar": "استمعوا. كرّروا. احفظوا.",
+   "start": 994.83,
+   "end": 998.75
+  },
+  {
+   "n": 217,
+   "speaker": "Anna",
+   "en": "Bis zur nächsten Folge bei «Deutsch Einfach».",
+   "ar": "إلى الحلقة القادمة على «دويتش أينفاخ».",
+   "start": 999.1,
+   "end": 1002.58
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/german-podcasts-a1/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 217,
+  "ver": "f87e93c6",
+  "prefix": "de-a1-ep03"
+ }
+}
